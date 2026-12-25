@@ -385,7 +385,7 @@ function pill(x, day) {
 }
 function goalCard(g) {
   const lv = M.goalLevel(g);
-  const met = (g.metrics || []).map(m => { const v = M.metricValue(g, m); return v !== null ? `${m.label}: ${m.source === 'ogs:rank' ? fmtOgs(v) : v}` : ''; }).filter(Boolean)[0];
+  const met = (g.metrics || []).map(m => { const v = M.metricValue(g, m); return v !== null ? `${m.label.replace(/\s*\(.*\)\s*/, '')}: ${m.source === 'ogs:rank' ? fmtOgs(v) : v}` : ''; }).filter(Boolean)[0];
   const nextTier = lv.achieved + 1;
   const frac = lv.cont - Math.floor(lv.cont);
   return `<div class="gcard" data-goal="${g.id}" style="${g.paused ? 'opacity:.5' : ''}">
