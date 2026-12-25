@@ -1,0 +1,1009 @@
+{
+ "id": "calisthenics",
+ "name": "Calisthenics and tricking",
+ "group": "Physical",
+ "glyph": "CT",
+ "comparison": "Compared with people who train regularly.",
+ "combine": "max",
+ "summary": "Free park-bar training with ~$100 of kit: since tier 1 is done (15 pull-ups), confirm it, lock in the L-sit for tier 2, then a 12-week muscle-up/tuck-planche block and a 14-week front-lever/HSPU block on a 3-day A/B/C rotation with measurable holds. Tricking runs alongside: 540 kick on grass, then a standing backflip learned only in coached, spotted classes and trampoline parks.",
+ "tracks": [
+  {
+   "id": "calisthenics",
+   "name": "Calisthenics",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "5 strict pull-ups, 20 push-ups",
+     "proof": "Video: 5 dead-hang strict pull-ups and 20 chest-to-fist push-ups."
+    },
+    {
+     "tier": 2,
+     "text": "12 strict pull-ups, 10-second L-sit",
+     "proof": "Video: 12 strict pull-ups unbroken, then a 10s full L-sit with heels clear of the floor."
+    },
+    {
+     "tier": 3,
+     "text": "Strict muscle-up, 5-second tuck planche",
+     "proof": "Side-on video: 1 strict bar muscle-up from dead hang without kip; 5s tuck planche with straight arms and hips at shoulder height."
+    },
+    {
+     "tier": 4,
+     "text": "5-second front lever, 5 freestanding handstand push-ups",
+     "proof": "Video: 5s full front lever horizontal; 5 freestanding HSPU, head to mat, full lockout, no wall."
+    },
+    {
+     "tier": 5,
+     "text": "5-second full planche",
+     "proof": "Side-on video: 5s full planche, legs together, body parallel to floor, arms straight."
+    },
+    {
+     "tier": 6,
+     "text": "Place at national competitions",
+     "proof": "Podium at a national street-workout/calisthenics competition (e.g. a JSWF-style national event).",
+     "workaround": "Out of reach in 2027; the full planche and statics line is the training proxy."
+    },
+    {
+     "tier": 7,
+     "text": "Win at world level",
+     "proof": "Win a world street-workout championship."
+    }
+   ]
+  },
+  {
+   "id": "tricking",
+   "name": "Tricking",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Cartwheel and forward roll",
+     "proof": "Video on grass: 3 straight-leg cartwheels each side and 3 forward rolls to standing without hands."
+    },
+    {
+     "tier": 2,
+     "text": "Macaco or a clean 540 kick",
+     "proof": "Video: 3 of 5 540 kicks landed on the kicking leg with the kick above waist height.",
+     "workaround": "Chose the 540 over the macaco: no inversion, trainable alone on grass with zero cost."
+    },
+    {
+     "tier": 3,
+     "text": "Standing backflip",
+     "proof": "Video: 3/3 standing backflips on a floor mat, no spot, coach present.",
+     "workaround": "Learned only in coached adult gymnastics/tricking classes and trampoline parks (~$250 total) — never self-taught on hard ground."
+    },
+    {
+     "tier": 4,
+     "text": "Backflip with a full twist",
+     "proof": "Video: full-twisting backflip on a floor mat, landed 3/5, coach present.",
+     "workaround": "Backlog: progression classes only after the backflip is consistent."
+    },
+    {
+     "tier": 5,
+     "text": "Double full twist inside a combo",
+     "proof": "Video: combo containing a double full landed cleanly."
+    },
+    {
+     "tier": 6,
+     "text": "Place at national competitions",
+     "proof": "Place at a national tricking/battle event."
+    },
+    {
+     "tier": 7,
+     "text": "Win at world level",
+     "proof": "Win a world-level tricking competition."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "cal-baseline",
+   "track": "calisthenics",
+   "tier": 1,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 60,
+   "title": "Baseline test: pull-ups, push-ups, L-sit, holds",
+   "outcome": "Record on video: max strict pull-ups (dead hang, chin over bar), max push-ups (chest to fist height), best L-sit/tuck L-sit hold, best tuck planche attempt, best chest-to-wall handstand. Pass tier 1 = ≥5 pull-ups AND ≥20 push-ups.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "Strict pull-up AMRAP (full dead hang, no kip), 5 min rest, then push-up AMRAP",
+     "learn": "Your true starting numbers; expect ~15 pull-ups."
+    },
+    {
+     "type": "drill",
+     "title": "Holds: L-sit on floor/parallettes, tuck planche lean, chest-to-wall handstand — best of 2 each",
+     "learn": "These set the starting rung for the L-sit, planche and handstand progressions below."
+    },
+    {
+     "type": "article",
+     "title": "r/bodyweightfitness Recommended Routine (progression charts)",
+     "url": "https://www.reddit.com/r/bodyweightfitness/wiki/kb/recommended_routine",
+     "learn": "Locate each test exercise on its progression ladder."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "cal-kit-1",
+   "track": "calisthenics",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 45,
+   "title": "Buy doorway pull-up bar + parallettes; first home session",
+   "outcome": "Install doorway bar (check frame load rating) and parallettes; do 3×10s support hold on parallettes + 3×10 scap pulls on the new bar without the bar moving.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Doorway pull-up bar (~¥3,500, or used on Mercari/2nd Street)",
+     "learn": "Pull volume on rainy days; park bars (e.g. Kamogawa riverside / neighbourhood park tetsubō) for normal days."
+    },
+    {
+     "type": "kit",
+     "title": "Low steel/wood parallettes (~¥4,000 or DIY PVC)",
+     "learn": "Neutral wrist for L-sits and planche work."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "cost": 55
+  },
+  {
+   "id": "cal-lsit-{n}",
+   "track": "calisthenics",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 55,
+   "title": "L-sit block {n}/8: {t}",
+   "outcome": "Hit every set at target; log holds. Progress to next session only if all sets met, otherwise repeat.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Shoulders pushed down, elbows locked, posterior pelvic tilt; compression strength is the limiter, not abs."
+    },
+    {
+     "type": "article",
+     "title": "r/bodyweightfitness Recommended Routine — L-sit progression",
+     "url": "https://www.reddit.com/r/bodyweightfitness/wiki/kb/recommended_routine",
+     "learn": "Foot-supported → one-leg bent → tuck → one-leg → full."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "each": [
+    {
+     "t": "Foot-supported L-sit",
+     "outcome": "5×15s foot-supported L-sit (heels on floor, shoulders depressed), 3×10 seated pike compression lifts, pull-ups 5×6 controlled 3s down, 3×12 dips on parallettes/bench."
+    },
+    {
+     "t": "Tuck L-sit intro",
+     "outcome": "5×8s tuck L-sit on parallettes, 3×10 compression lifts, 4×8 pull-ups (weighted with backpack 5 kg if easy), 3×10 dips."
+    },
+    {
+     "t": "Tuck L-sit volume",
+     "outcome": "Accumulate 60s tuck L-sit in ≤6 sets, 3×12 compression lifts, 4×8 pull-ups +5 kg, 3×12 dips."
+    },
+    {
+     "t": "One-leg L-sit",
+     "outcome": "5×8s one-leg-extended L-sit (alternate legs), 3×10 hanging knee-to-elbow raises, pull-ups 3×10 strict, 3×15 push-ups (2s pause at bottom)."
+    },
+    {
+     "t": "One-leg L-sit volume",
+     "outcome": "Accumulate 50s one-leg L-sit each leg, 3×10 pike compression with 1 kg ankle weight or bottle, pull-ups 4×8 +7.5 kg."
+    },
+    {
+     "t": "Full L-sit attempts",
+     "outcome": "6 attempts at full L-sit (legs straight, heels off floor) — best hold logged; tuck L-sit backoff 2×15s; 3×8 hanging leg raises to bar height."
+    },
+    {
+     "t": "Full L-sit build",
+     "outcome": "5×6s full L-sit on parallettes, 3×8 hanging leg raises, 3×12 pull-ups strict, 3×12 dips."
+    },
+    {
+     "t": "Full L-sit consolidate",
+     "outcome": "4×8s full L-sit; 1×max tuck L-sit; pull-up test set ≥12 strict."
+    }
+   ]
+  },
+  {
+   "id": "cal-t2-test",
+   "track": "calisthenics",
+   "tier": 2,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 45,
+   "title": "Tier 2 test: 12 strict pull-ups + 10s L-sit (video)",
+   "outcome": "Side-on video: 12 strict dead-hang pull-ups unbroken; after 5 min rest, a 10s full L-sit (heels clear floor, knees locked) on floor or parallettes.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "Pull-up set then L-sit hold, filmed side-on",
+     "learn": "Evidence clip saved to the log."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "cal-rings",
+   "track": "calisthenics",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 50,
+   "title": "Buy gymnastic rings; false-grip and ring support intro",
+   "outcome": "Hang rings from a park bar; achieve 3×30s ring support (RTO not required) and 3×15s false-grip hang.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Wooden gymnastic rings with straps (~¥3,500)",
+     "learn": "Ring dips, false-grip pulls, MU transitions; used outdoors on any park bar."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "cost": 25
+  },
+  {
+   "id": "cal-t3-{n}",
+   "track": "calisthenics",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 60,
+   "title": "Muscle-up & tuck planche block — {t}",
+   "outcome": "Complete prescribed sets.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Quality over reps: full ROM, locked elbows on straight-arm work, video one set per session to check form."
+    },
+    {
+     "type": "video",
+     "title": "FitnessFAQs — tuck planche progression / Antranik — muscle-up progression (YouTube)",
+     "learn": "Protraction + posterior pelvic tilt in planche; pull to sternum and fast transition for the muscle-up."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "each": [
+    {
+     "id": "cal-t3-w1a",
+     "t": "Week 1 Pull / muscle-up",
+     "outcome": "Chest-to-bar pull-ups 5×5; 3×3 slow muscle-up negatives (5s through transition) on low bar; ring dips 3×8. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w1b",
+     "t": "Week 1 Push / tuck planche",
+     "outcome": "Planche lean 3×20s (shoulders past hands); frog stand 3×20s; pseudo-planche push-ups 3×8. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w1c",
+     "t": "Week 1 Handstand / legs / core",
+     "outcome": "Chest-to-wall handstand 3×30s; kick-up practice 10 min (bail = cartwheel out); hollow body 3×30s; Bulgarian split squat 3×10/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w2a",
+     "t": "Week 2 Pull / muscle-up",
+     "outcome": "Chest-to-bar 5×5; explosive pull-ups to lower chest 4×3; MU negatives 3×3; ring dips 3×10. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w2b",
+     "t": "Week 2 Push / tuck planche",
+     "outcome": "Planche lean 3×25s; frog stand → tuck planche attempts 6×2s; PPPU 3×8. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w2c",
+     "t": "Week 2 Handstand / legs / core",
+     "outcome": "Chest-to-wall HS 3×35s; kick-ups 10 min; hollow 3×35s; assisted pistol 3×6/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w3a",
+     "t": "Week 3 Pull / muscle-up",
+     "outcome": "Chest-to-bar 5×6; explosive pulls to sternum 5×3; straight-bar dips 3×8 (deep); ring dips 3×10. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w3b",
+     "t": "Week 3 Push / tuck planche",
+     "outcome": "Planche lean 3×30s; tuck planche attempts on parallettes 6×3s; PPPU 3×10. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w3c",
+     "t": "Week 3 Handstand / legs / core",
+     "outcome": "Chest-to-wall HS 3×40s; toe-pulls off wall 5×5s; hollow 3×40s; pistol to box 3×6/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w4a",
+     "t": "Week 4 Pull / muscle-up",
+     "outcome": "Explosive pulls to waist-height 5×3; band-assisted (or jumping) MU 4×2; straight-bar dips 3×10. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w4b",
+     "t": "Week 4 Push / tuck planche",
+     "outcome": "Deload: planche lean 2×20s; frog stand 2×30s; push-ups 3×15. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w4c",
+     "t": "Week 4 Handstand / legs / core",
+     "outcome": "Chest-to-wall HS 3×45s; toe-pulls 5×8s; arch body 3×30s; pistol to box 3×8/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w5a",
+     "t": "Week 5 Pull / muscle-up",
+     "outcome": "Waist-height pulls 5×3; band-assisted MU 4×3; transition drill on low bar (feet on floor) 3×5. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w5b",
+     "t": "Week 5 Push / tuck planche",
+     "outcome": "Planche lean 3×35s; tuck planche 5×3s (hips at shoulder height); PPPU 3×10. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w5c",
+     "t": "Week 5 Handstand / legs / core",
+     "outcome": "Chest-to-wall HS 3×45s; freestanding kick-up attempts 15 min (log best hold); hollow 3×45s; pistols 3×5/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w6a",
+     "t": "Week 6 Pull / muscle-up",
+     "outcome": "Waist-height pulls 4×3; low-bar MU attempts 6 singles (feet off); straight-bar dips 3×12. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w6b",
+     "t": "Week 6 Push / tuck planche",
+     "outcome": "Planche lean 3×35s; tuck planche 6×3s; tuck planche push-up negatives 3×2. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w6c",
+     "t": "Week 6 Handstand / legs / core",
+     "outcome": "Wall HS shoulder taps 3×10; freestanding attempts 15 min; pike push-ups (feet on box) 3×8. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w7a",
+     "t": "Week 7 Pull / muscle-up",
+     "outcome": "Strict MU attempts 6 singles, full rest; false-grip ring rows 3×8; ring dips 3×12. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w7b",
+     "t": "Week 7 Push / tuck planche",
+     "outcome": "Planche lean 3×40s; tuck planche 5×4s; PPPU 3×12. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w7c",
+     "t": "Week 7 Handstand / legs / core",
+     "outcome": "Chest-to-wall HS 3×60s; freestanding 15 min; elevated pike PU 3×8; pistols 3×6/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w8a",
+     "t": "Week 8 Pull / muscle-up",
+     "outcome": "Strict MU attempts 6 singles; weighted pull-ups 4×5 +10 kg; straight-bar dips 3×12. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w8b",
+     "t": "Week 8 Push / tuck planche",
+     "outcome": "Deload: tuck planche 3×3s; leans 2×30s. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w8c",
+     "t": "Week 8 Handstand / legs / core",
+     "outcome": "Freestanding 15 min (target 5s holds); elevated pike PU 3×10; nordic negatives 3×3. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w9a",
+     "t": "Week 9 Pull / muscle-up",
+     "outcome": "Strict MU 5×1 (target ≥3 clean); weighted pull-ups 4×5 +12.5 kg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w9b",
+     "t": "Week 9 Push / tuck planche",
+     "outcome": "Planche lean 3×45s; tuck planche 5×4s; ring support turned out 3×20s. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w9c",
+     "t": "Week 9 Handstand / legs / core",
+     "outcome": "Freestanding 15 min (target 10s); wall HSPU negatives 3×3; pistols 3×8/leg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w10a",
+     "t": "Week 10 Pull / muscle-up",
+     "outcome": "Strict MU 5×1; ring MU transition negatives 3×3; ring dips 3×12. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w10b",
+     "t": "Week 10 Push / tuck planche",
+     "outcome": "Tuck planche 5×5s attempts; leans 3×45s; PPPU 3×12. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w10c",
+     "t": "Week 10 Handstand / legs / core",
+     "outcome": "Freestanding 15 min (target 10s ×3); wall HSPU negatives 3×4. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w11a",
+     "t": "Week 11 Pull / muscle-up",
+     "outcome": "Strict MU 3×2 (or 6 singles); weighted pull-ups 3×5 +15 kg. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w11b",
+     "t": "Week 11 Push / tuck planche",
+     "outcome": "Tuck planche 4×5s; band-assisted adv-tuck 3×3s preview. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w11c",
+     "t": "Week 11 Handstand / legs / core",
+     "outcome": "Freestanding 15 min (target 15s); wall HSPU partials 3×5. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w12a",
+     "t": "Week 12 Pull / muscle-up",
+     "outcome": "MU test: 1–3 strict reps on video; deload accessory volume. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w12b",
+     "t": "Week 12 Push / tuck planche",
+     "outcome": "Tuck planche test: best 5s hold on video, side-on. All sets hit → progress next week; missed → repeat week."
+    },
+    {
+     "id": "cal-t3-w12c",
+     "t": "Week 12 Handstand / legs / core",
+     "outcome": "Test: best freestanding hold + max wall HSPU negatives logged. All sets hit → progress next week; missed → repeat week."
+    }
+   ]
+  },
+  {
+   "id": "cal-t3-test",
+   "track": "calisthenics",
+   "tier": 3,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 45,
+   "title": "Tier 3 test: strict muscle-up + 5s tuck planche (video)",
+   "outcome": "Video side-on: 1 strict bar muscle-up from dead hang (no kip, no swing); 5s tuck planche, arms straight, back flat, hips ≥ shoulder height.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "MU then tuck planche, filmed",
+     "learn": "Evidence clip in log."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "cal-t4-{n}",
+   "track": "calisthenics",
+   "tier": 4,
+   "mode": "body",
+   "kind": "practice",
+   "min": 60,
+   "title": "Front lever & HSPU block — {t}",
+   "outcome": "Complete prescribed sets.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Scaps depressed and retracted in the lever; stacked line (ribs in, glutes squeezed) in the handstand."
+    },
+    {
+     "type": "book",
+     "title": "Steven Low — Overcoming Gravity (2nd ed.), front lever & handstand push-up progression charts",
+     "learn": "Which rung to train next and how to set hold/rep targets (3–6 sets in the 5–10s range)."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "each": [
+    {
+     "id": "cal-t4-w1a",
+     "t": "Week 1 Front lever",
+     "outcome": "Tuck front lever 6×8s; FL raises tuck 3×5; weighted pull-ups 4×5. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w1b",
+     "t": "Week 1 Handstand push-up",
+     "outcome": "Freestanding HS 10 min accumulate; wall HSPU (back-to-wall) 3×3; pike PU on box 3×10. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w1c",
+     "t": "Week 1 Planche maintenance / core",
+     "outcome": "Planche lean 3×45s; adv-tuck planche 5×3s; L-sit 3×15s; pistols 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w2a",
+     "t": "Week 2 Front lever",
+     "outcome": "Tuck FL 6×10s; ice-cream makers 3×5; weighted pull-ups 4×5. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w2b",
+     "t": "Week 2 Handstand push-up",
+     "outcome": "Freestanding HS 10 min; wall HSPU 3×4; deficit pike PU 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w2c",
+     "t": "Week 2 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×4s; V-sit progression: L-sit with 45° raise 3×5s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w3a",
+     "t": "Week 3 Front lever",
+     "outcome": "Advanced tuck FL 6×5s; tuck FL raises 3×6; inverted rows on rings 3×10. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w3b",
+     "t": "Week 3 Handstand push-up",
+     "outcome": "Freestanding HS 10 min (target 20s); wall HSPU 4×4. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w3c",
+     "t": "Week 3 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×5s; dragon-flag negatives 3×4. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w4a",
+     "t": "Week 4 Front lever",
+     "outcome": "Adv tuck FL 6×7s; FL negatives from inverted hang 3×3. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w4b",
+     "t": "Week 4 Handstand push-up",
+     "outcome": "Freestanding 10 min; wall HSPU 3×5; HSPU eccentric 5s 3×2. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w4c",
+     "t": "Week 4 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×6s; pistols weighted 3×5 +5 kg. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w5a",
+     "t": "Week 5 Front lever",
+     "outcome": "Adv tuck FL 5×10s; one-leg FL 4×3s/leg. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w5b",
+     "t": "Week 5 Handstand push-up",
+     "outcome": "Freestanding 10 min (target 30s); wall HSPU 4×5. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w5c",
+     "t": "Week 5 Planche maintenance / core",
+     "outcome": "Planche lean 3×45s; adv-tuck planche 5×3s; L-sit 3×15s; pistols 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w6a",
+     "t": "Week 6 Front lever",
+     "outcome": "Deload: adv tuck 3×8s; scap pulls in tuck lever 3×5. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w6b",
+     "t": "Week 6 Handstand push-up",
+     "outcome": "Deload: freestanding 8 min; wall HSPU 2×5. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w6c",
+     "t": "Week 6 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×4s; V-sit progression: L-sit with 45° raise 3×5s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w7a",
+     "t": "Week 7 Front lever",
+     "outcome": "One-leg FL 5×5s/leg; adv-tuck FL raises 3×5. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w7b",
+     "t": "Week 7 Handstand push-up",
+     "outcome": "Freestanding 10 min; deficit wall HSPU (parallettes) 3×3; freestanding HSPU negatives 3×2. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w7c",
+     "t": "Week 7 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×5s; dragon-flag negatives 3×4. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w8a",
+     "t": "Week 8 Front lever",
+     "outcome": "Half-lay (both knees bent 90°) 5×5s; one-leg FL 3×6s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w8b",
+     "t": "Week 8 Handstand push-up",
+     "outcome": "Freestanding HS 30s ×3; deficit wall HSPU 3×4; FS negatives 3×3. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w8c",
+     "t": "Week 8 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×6s; pistols weighted 3×5 +5 kg. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w9a",
+     "t": "Week 9 Front lever",
+     "outcome": "Straddle FL 6×3s; half-lay 3×8s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w9b",
+     "t": "Week 9 Handstand push-up",
+     "outcome": "FS HS line drills; deficit wall HSPU 3×5; FS HSPU partials (half range) 3×3. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w9c",
+     "t": "Week 9 Planche maintenance / core",
+     "outcome": "Planche lean 3×45s; adv-tuck planche 5×3s; L-sit 3×15s; pistols 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w10a",
+     "t": "Week 10 Front lever",
+     "outcome": "Straddle FL 6×5s; FL negatives full 3×3. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w10b",
+     "t": "Week 10 Handstand push-up",
+     "outcome": "FS HSPU partials 4×3; wall HSPU 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w10c",
+     "t": "Week 10 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×4s; V-sit progression: L-sit with 45° raise 3×5s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w11a",
+     "t": "Week 11 Front lever",
+     "outcome": "Straddle FL 5×6s; full FL attempts 5×1-2s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w11b",
+     "t": "Week 11 Handstand push-up",
+     "outcome": "FS HSPU attempts 5×1 (full range to head touch); wall HSPU 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w11c",
+     "t": "Week 11 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×5s; dragon-flag negatives 3×4. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w12a",
+     "t": "Week 12 Front lever",
+     "outcome": "Deload: straddle 3×5s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w12b",
+     "t": "Week 12 Handstand push-up",
+     "outcome": "Deload: FS hold 3×30s; wall HSPU 2×6. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w12c",
+     "t": "Week 12 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×6s; pistols weighted 3×5 +5 kg. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w13a",
+     "t": "Week 13 Front lever",
+     "outcome": "Full FL attempts 6×3s; straddle 3×6s. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w13b",
+     "t": "Week 13 Handstand push-up",
+     "outcome": "FS HSPU 5×1–2; deficit wall HSPU 3×6. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w13c",
+     "t": "Week 13 Planche maintenance / core",
+     "outcome": "Planche lean 3×45s; adv-tuck planche 5×3s; L-sit 3×15s; pistols 3×8. Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w14a",
+     "t": "Week 14 Front lever",
+     "outcome": "Front lever test: best full hold on video (target 5s). Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w14b",
+     "t": "Week 14 Handstand push-up",
+     "outcome": "HSPU test: max freestanding HSPU on video (target 5). Progress only when all sets are clean; log best hold/rep."
+    },
+    {
+     "id": "cal-t4-w14c",
+     "t": "Week 14 Planche maintenance / core",
+     "outcome": "Adv-tuck planche 5×4s; V-sit progression: L-sit with 45° raise 3×5s. Progress only when all sets are clean; log best hold/rep."
+    }
+   ]
+  },
+  {
+   "id": "cal-t4-test",
+   "track": "calisthenics",
+   "tier": 4,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 45,
+   "title": "Tier 4 test: 5s front lever + 5 freestanding HSPU (video)",
+   "outcome": "Video: 5s full front lever (body horizontal, hips and legs in line, arms straight); 5 freestanding handstand push-ups, head touches mat, full lockout, no wall.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "Front lever then HSPU set, filmed",
+     "learn": "Evidence clips in log."
+    }
+   ],
+   "grants": 4
+  },
+  {
+   "id": "cal-t5-planche-{n}",
+   "track": "calisthenics",
+   "tier": 5,
+   "mode": "body",
+   "kind": "practice",
+   "min": 60,
+   "title": "Straddle → full planche cycle {n}",
+   "outcome": "Straddle planche 6×5s → full planche attempts; log best hold. Advance to full-planche negatives only once straddle 10s is clean.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Warm-up: 5 min joint circles + wrist prep (10 palm/finger pulses, 10 rocks each direction) + scap pulls 2×8 + scap push-ups 2×8",
+     "learn": "Wrists and scapulae warm before any straight-arm loading; stop if wrist pain >3/10."
+    },
+    {
+     "type": "drill",
+     "title": "Straddle planche holds + planche lean 3×60s + PPPU 3×10",
+     "learn": "Lean angle and protraction carry over to the full planche."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "repeat": 12
+  },
+  {
+   "id": "trk-t1-test",
+   "track": "tricking",
+   "tier": 1,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 45,
+   "title": "Tier 1 test: cartwheel + forward roll on grass (video)",
+   "outcome": "On grass (e.g. Kyoto Gyoen / Kamogawa riverbank): 3 cartwheels each side passing through vertical with straight legs, and 3 forward rolls ending on feet without hands.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Cartwheel along a straight line, hand-hand-foot-foot",
+     "learn": "Hips over hands; if this fails, do 3 extra sessions of lunge-cartwheel drills."
+    },
+    {
+     "type": "drill",
+     "title": "Forward roll: tuck chin, roll across the back of shoulders, stand without hands",
+     "learn": "Never roll on the neck."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "trk-t2-{n}",
+   "track": "tricking",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 55,
+   "title": "540 kick progression {n}/6: {t}",
+   "outcome": "Complete prescribed reps on grass; log landed/attempted.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Spot the landing, chamber knee high, land on the kicking leg."
+    },
+    {
+     "type": "video",
+     "title": "Tricking tutorial: tornado kick → 540 kick (e.g. Tricks Tutorials / Loopkicks on YouTube)",
+     "learn": "Setup step, arm swing, where to look during rotation."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "each": [
+    {
+     "t": "Mobility + kick base",
+     "outcome": "Hip mobility 15 min (90/90, frog, pancake); crescent kicks 3×10/leg; outside-in kicks 3×10/leg; one-hand cartwheel 5/side."
+    },
+    {
+     "t": "Tornado kick drill",
+     "outcome": "Tornado (360 crescent) kick 5×5 on grass, landing on two feet; jump-spin 360 with arms 3×5; mobility 10 min."
+    },
+    {
+     "t": "Tornado clean",
+     "outcome": "10 tornado kicks with kick above waist and balanced landing; 540 step-through drill (walk-through, no jump) 3×5."
+    },
+    {
+     "t": "540 on mat/grass",
+     "outcome": "540 attempts 4×5 (land on kicking leg); film every set; mobility 10 min."
+    },
+    {
+     "t": "540 height",
+     "outcome": "Tuck jumps 4×5 for pop; 540 attempts 5×4; target 3 of last 5 landed balanced."
+    },
+    {
+     "t": "540 consistency",
+     "outcome": "540 kick 5×4; 2 kicks into combo (tornado→540 as separate reps); target 4/5 landed."
+    }
+   ]
+  },
+  {
+   "id": "trk-t2-test",
+   "track": "tricking",
+   "tier": 2,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 30,
+   "title": "Tier 2 test: clean 540 kick (video)",
+   "outcome": "Video: 3 of 5 540 kicks landing on the kicking leg, kick above waist height, no stumble.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "5 filmed 540 attempts",
+     "learn": "Evidence clip."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "trk-t3-class-{n}",
+   "track": "tricking",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 150,
+   "title": "Adult gymnastics / tricking class {n}/8 (backflip progression, spotted)",
+   "outcome": "Attend a coached adult gymnastics or parkour/tricking class (Kyoto or Osaka). Per class, coach-signed progression: back roll to push-through → bridge/back extension rolls → backflip on trampoline/air track → spotted floor backflip → unspotted on soft mat. Log which stage the coach cleared.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Adult gymnastics / parkour gym, Kyoto or Osaka (search: 大人の体操教室 京都, パルクール ジム 大阪)",
+     "learn": "Only attempt backflip stages the coach approves, with a spotter and mats."
+    },
+    {
+     "type": "drill",
+     "title": "Set drill: jump straight up arms to vertical, chest up — 3×5 before every flip",
+     "learn": "Height before rotation: the #1 cause of under-rotation is throwing back instead of up."
+    }
+   ],
+   "cost": 20,
+   "repeat": 8
+  },
+  {
+   "id": "trk-t3-home-{n}",
+   "track": "tricking",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 45,
+   "title": "Backflip prep at home/park {n}/6",
+   "outcome": "Tuck jumps 5×5 (knees to chest), backward rolls 3×5, bridge holds 3×20s, box jumps 3×5 at max height, 10 set-drill jumps; log best tuck-jump height.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Tuck jumps + back rolls + bridges",
+     "learn": "Builds pop and comfort going backwards; NO unspotted flips outside class."
+    },
+    {
+     "type": "tool",
+     "title": "Training log (phone note or spreadsheet)",
+     "learn": "Write sets×reps/holds and RPE for every exercise; next session's target comes from this line."
+    }
+   ],
+   "repeat": 6
+  },
+  {
+   "id": "trk-tramp-{n}",
+   "track": "tricking",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 120,
+   "title": "Trampoline park session {n}/3",
+   "outcome": "Back drops → backflips on the trampoline into foam pit; 10 backflips with consistent set and same landing spot.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Trampoline park in Kyoto/Osaka (e.g. search トランポリンパーク 京都)",
+     "learn": "Rotation awareness with a soft landing; respect staff rules and pit-only flips."
+    }
+   ],
+   "cost": 15,
+   "repeat": 3
+  },
+  {
+   "id": "trk-t3-test",
+   "track": "tricking",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 120,
+   "title": "Tier 3 test: standing backflip on a floor mat (video, coach present)",
+   "outcome": "In class, on a floor mat (no trampoline, no spot): 3 of 3 standing backflips landed on feet, coach present.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "3 filmed standing backflips",
+     "learn": "Evidence clip; coach confirms safe enough to train unspotted on mats."
+    }
+   ],
+   "cost": 20,
+   "grants": 3
+  },
+  {
+   "id": "trk-t4-{n}",
+   "track": "tricking",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 150,
+   "title": "Full-twist progression class {n}/6",
+   "outcome": "With coach: backflip → back half-twist → full on trampoline → full on air track → spotted floor full. Log stage reached.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Adult gymnastics / tricking class",
+     "learn": "Twist only after a consistent, high backflip; set first, twist late."
+    }
+   ],
+   "cost": 20,
+   "repeat": 6
+  }
+ ]
+}

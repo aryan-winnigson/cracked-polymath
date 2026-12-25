@@ -1,0 +1,498 @@
+{
+ "id": "economics",
+ "name": "Economics",
+ "group": "Intellectual",
+ "glyph": "¥",
+ "comparison": "Compared with adults who follow economics.",
+ "combine": "max",
+ "summary": "For tier 1, use MRU videos and CORE's free 'The Economy' to explain inflation, interest rates and opportunity cost through published explainers built on real Japanese data (CPI, the BoJ's 2024 exit from negative rates). For tier 2, take MIT 14.01 (Gruber) to a timed final, and cover macro with MRU, CORE and AP Macro FRQs ahead of a 14.02 final. Varian and Mastering 'Metrics start the intermediate path and tie in with the maths and experimental-design goals.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Economics",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Explain inflation, interest rates and opportunity cost with real examples",
+     "proof": "Three 1-page explainers (inflation, interest rates, opportunity cost) each built on a real dataset (Japan CPI from the Statistics Bureau, BoJ policy-rate history incl. the March 2024 exit from negative rates, a personal decision) published on the blog, plus ≥80% on a set of 20 AP Macroeconomics multiple-choice-style questions on those topics.",
+     "workaround": "No exam exists for 'explain': public written explainers with real numbers + a quiz make it checkable."
+    },
+    {
+     "tier": 2,
+     "text": "Pass introductory micro and macro finals",
+     "proof": "Self-proctored MIT 14.01 (Fall 2018) final ≥70% and an MIT 14.02 OCW final ≥70%, each timed and marked with official solutions; backup macro proof: three most recent AP Macroeconomics released FRQ sets scored with College Board guidelines at ≥70%."
+    },
+    {
+     "tier": 3,
+     "text": "Pass intermediate micro, macro and econometrics",
+     "proof": "Timed MIT 14.03/14.04 (intermediate micro), 14.05 (intermediate macro) and 14.32 (econometrics) OCW exams ≥60% with solutions."
+    },
+    {
+     "tier": 4,
+     "text": "Replicate a published empirical paper from its data",
+     "proof": "Public repo reproducing the main tables of a paper from its replication package (e.g. an AEA Data Editor-verified package) with differences explained."
+    },
+    {
+     "tier": 5,
+     "text": "Pass PhD core exams",
+     "proof": "Timed past PhD micro/macro core exams (e.g. MIT 14.121/14.451) at passing level."
+    },
+    {
+     "tier": 6,
+     "text": "Publish in a top-five journal",
+     "proof": "Accepted paper in AER, QJE, JPE, Econometrica or REStud."
+    },
+    {
+     "tier": 7,
+     "text": "Found a branch of the field",
+     "proof": "A new subfield traceable to your work."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "eco-oc",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Opportunity cost and comparative advantage",
+   "outcome": "Write 3 real opportunity-cost calculations from your own 2027 choices (e.g. Kyoto rent vs commute time, an hour of maths vs freelance rate); then answer the MRU practice questions for both videos with ≥80% correct.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Marginal Revolution University — Principles of Microeconomics: 'Opportunity Cost' and 'Comparative Advantage' videos (mru.org)",
+     "learn": "Opportunity cost = value of the best forgone alternative (including time); comparative vs absolute advantage via the 'Ricardo' example."
+    },
+    {
+     "type": "book",
+     "title": "CORE Econ — The Economy, Unit 3 (Scarcity, work and choice)",
+     "url": "https://www.core-econ.org/the-economy/",
+     "learn": "Feasible frontier, marginal rate of transformation = opportunity cost."
+    }
+   ]
+  },
+  {
+   "id": "eco-sd",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Supply, demand and prices as signals",
+   "outcome": "Explain with a sketched graph the 2023 Japanese egg price spike (avian flu culls) or the 2024–25 rice price surge: which curve shifted and why; then 10 MRU practice questions ≥8 correct.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MRU Microeconomics — 'The Demand Curve', 'The Supply Curve', 'Equilibrium' videos",
+     "learn": "Shifts vs movements along; equilibrium as where plans coincide."
+    },
+    {
+     "type": "book",
+     "title": "CORE The Economy, Unit 8 (Supply and demand: price-taking and competitive markets)",
+     "url": "https://www.core-econ.org/the-economy/",
+     "learn": "Price-taking, market clearing, the bakery example."
+    }
+   ]
+  },
+  {
+   "id": "eco-infl-1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Inflation: measurement and causes",
+   "outcome": "Download Japan CPI (Statistics Bureau 'Consumer Price Index' all items and core) 1990–2026; compute yearly inflation in a spreadsheet/pandas; identify the deflation era and the 2022–24 rise; write 150 words on causes (import prices, yen, energy).",
+   "items": [
+    {
+     "type": "course",
+     "title": "MRU Macroeconomics — 'Defining and Measuring Inflation', 'Quantity Theory of Money', 'Causes of Inflation' videos",
+     "learn": "CPI basket mechanics; MV = PY; supply shocks vs money growth."
+    },
+    {
+     "type": "tool",
+     "title": "Statistics Bureau of Japan / e-Stat CPI tables",
+     "learn": "Real series to compute from."
+    }
+   ]
+  },
+  {
+   "id": "eco-infl-2",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Costs of inflation and deflation; Japan's lost decades",
+   "outcome": "Write 200 words: why moderate inflation was the BoJ target (2%) and what deflation did to debt and wages in Japan; checked against the readings — every claim sourced.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MRU Macroeconomics — 'Costs of Inflation' and 'Deflation' videos",
+     "learn": "Price confusion, redistribution, menu costs; debt-deflation."
+    },
+    {
+     "type": "book",
+     "title": "CORE The Economy, Unit 15 (Inflation, unemployment and monetary policy) sections on inflation",
+     "url": "https://www.core-econ.org/the-economy/",
+     "learn": "Phillips curve and inflation targeting."
+    }
+   ]
+  },
+  {
+   "id": "eco-rates-1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Interest rates: nominal vs real, Fisher effect, time value",
+   "outcome": "Compute real rates for Japan and the US from policy rate − CPI inflation for 2015, 2020, 2023, 2026; compute PV of ¥1,000,000 in 10 years at 1% and 5%; all correct.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MRU Macroeconomics — 'The Fisher Effect' / 'Nominal vs Real Interest Rates' and 'Present Value' videos",
+     "learn": "r ≈ i − π; discounting; why rates move bond prices inversely."
+    },
+    {
+     "type": "book",
+     "title": "CORE The Economy, Unit 10 (Banks, money and the credit market)",
+     "url": "https://www.core-econ.org/the-economy/",
+     "learn": "Borrowing, lending, how banks create money."
+    }
+   ]
+  },
+  {
+   "id": "eco-rates-2",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Central banks: how the BoJ and Fed set rates",
+   "outcome": "Write a 1-page timeline of BoJ policy 2013–2026 (QQE, negative rates 2016, yield-curve control, March 2024 exit, later hikes) with the stated reason for each move, sourced from BoJ statements.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MRU Macroeconomics — 'The Federal Reserve' / monetary policy videos",
+     "learn": "Policy rate, open-market operations, transmission to loans and the exchange rate."
+    },
+    {
+     "type": "article",
+     "title": "Bank of Japan — Statements on Monetary Policy (boj.or.jp)",
+     "learn": "Primary-source reasons for each decision."
+    }
+   ]
+  },
+  {
+   "id": "eco-expl-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Explainer {n}: {t}",
+   "outcome": "Publish a ≤600-word explainer on {t} built around one real chart you made; checked against a 5-point rubric (definition correct, mechanism, real data, a common misconception corrected, sources) — 5/5.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Your blog/Substack post",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "inflation (Japan CPI)",
+     "learn": "Turning understanding into a precise public explanation."
+    },
+    {
+     "t": "interest rates (BoJ 2024 exit)",
+     "learn": "Explaining transmission from policy rate to mortgages and the yen."
+    },
+    {
+     "t": "opportunity cost (a personal decision)",
+     "learn": "Making an abstract concept concrete with your own numbers."
+    }
+   ]
+  },
+  {
+   "id": "eco-t1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone T1: 3 explainers live + 20-question quiz ≥80%",
+   "outcome": "All three explainers published and rubric 5/5; 20 AP-Macro-style MCQs on inflation, interest rates, opportunity cost (from AP Macro practice materials / MRU quizzes), ≥16 correct → tier 1.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "AP Macroeconomics practice MCQs (College Board course description sample questions) + MRU quizzes",
+     "learn": "Proof of tier 1."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "eco-1401-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 50,
+   "title": "MIT 14.01 (Gruber): {t}",
+   "outcome": "Watch the lecture(s) on {t} at 1.5×; do the matching question(s) from the 14.01 problem set; ≥80% vs official solutions.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 14.01 Principles of Microeconomics, Fall 2018 (Jonathan Gruber) — {t}",
+     "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "supply and demand, elasticities",
+     "learn": "Price elasticity formula, incidence of a tax depends on relative elasticities."
+    },
+    {
+     "t": "preferences, utility and budget constraints",
+     "learn": "Indifference curves, MRS, budget line; utility maximisation MRS = Px/Py."
+    },
+    {
+     "t": "demand curves, income and substitution effects",
+     "learn": "Deriving demand from utility max; Slutsky decomposition graphically."
+    },
+    {
+     "t": "production and costs",
+     "learn": "Production functions, MP/AP, short- vs long-run cost curves, MC crosses AC at its minimum."
+    },
+    {
+     "t": "perfect competition and supply",
+     "learn": "P = MC, shutdown rule, long-run zero profit."
+    },
+    {
+     "t": "welfare, deadweight loss and taxes",
+     "learn": "Consumer/producer surplus; DWL triangles from taxes and price controls."
+    },
+    {
+     "t": "monopoly",
+     "learn": "MR = MC, markup rule (P−MC)/P = −1/ε, DWL of monopoly, price discrimination."
+    },
+    {
+     "t": "oligopoly and game theory",
+     "learn": "Cournot and Bertrand outcomes; collusion as a repeated prisoner's dilemma (links to game theory goal)."
+    },
+    {
+     "t": "factor markets: labour and capital",
+     "learn": "Labour demand = MRP; minimum wage analysis; intertemporal choice."
+    },
+    {
+     "t": "externalities and public goods",
+     "learn": "Pigouvian tax, Coase theorem, free-rider problem."
+    }
+   ]
+  },
+  {
+   "id": "eco-1401-ps",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "14.01 problem set under exam conditions",
+   "outcome": "One full 14.01 problem set closed-book in 60 min; ≥75% vs official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 14.01 Fall 2018 problem set with solutions",
+     "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/",
+     "learn": "Speed + graph precision."
+    }
+   ]
+  },
+  {
+   "id": "eco-1401-final-a",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "14.01 final, part A (90 min)",
+   "outcome": "First half of a 14.01 final exam timed; mark with official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 14.01 final exam with solutions (OCW)",
+     "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/",
+     "learn": "Exam conditions."
+    }
+   ]
+  },
+  {
+   "id": "eco-1401-final-b",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "14.01 final, part B (90 min)",
+   "outcome": "Second half the same weekend; combined ≥70% counts as the micro half of tier 2.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 14.01 final exam with solutions (OCW)",
+     "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/",
+     "learn": "Exam conditions."
+    }
+   ]
+  },
+  {
+   "id": "eco-mac-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 50,
+   "title": "Macro: {t}",
+   "outcome": "Study the listed sources; then solve 2 released AP Macroeconomics FRQs on this topic and score with the official scoring guidelines; ≥80% of points.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MRU Principles of Macroeconomics — {t} section",
+     "learn": "{learn}"
+    },
+    {
+     "type": "book",
+     "title": "CORE The Economy — matching unit",
+     "url": "https://www.core-econ.org/the-economy/",
+     "learn": "Model + data perspective."
+    }
+   ],
+   "each": [
+    {
+     "t": "GDP and its measurement",
+     "learn": "Expenditure approach C+I+G+NX; real vs nominal GDP; GDP deflator."
+    },
+    {
+     "t": "economic growth (Solow model)",
+     "learn": "Capital accumulation with diminishing returns; ideas/TFP as the long-run driver; catch-up growth."
+    },
+    {
+     "t": "unemployment and the labour market",
+     "learn": "Frictional, structural, cyclical; natural rate; Japan's low unemployment vs labour-force participation."
+    },
+    {
+     "t": "aggregate demand and aggregate supply",
+     "learn": "AD–AS shocks; short vs long run; stagflation case."
+    },
+    {
+     "t": "money, banking and the money multiplier",
+     "learn": "Reserves, money creation, why the multiplier broke after 2008 (excess reserves)."
+    },
+    {
+     "t": "monetary policy and the zero lower bound",
+     "learn": "Policy rate tools, QE, forward guidance; liquidity trap applied to Japan."
+    },
+    {
+     "t": "fiscal policy, multipliers and debt",
+     "learn": "Multiplier, crowding out, Japan's debt/GDP ≈ 250% and why yields stayed low."
+    },
+    {
+     "t": "open economy: exchange rates and trade balance",
+     "learn": "Nominal/real exchange rate, interest-rate differentials and the yen 2022–24."
+    }
+   ]
+  },
+  {
+   "id": "eco-frq",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "AP Macroeconomics FRQ set under time",
+   "outcome": "One full released AP Macro FRQ section (3 questions, 60 min); score with College Board scoring guidelines ≥70%.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "AP Macroeconomics past exam free-response questions + scoring guidelines (AP Central)",
+     "learn": "Graph-drawing and causal-chain answers under time."
+    }
+   ]
+  },
+  {
+   "id": "eco-1402-final-a",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "14.02 final, part A (90 min)",
+   "outcome": "First half of an MIT 14.02 Principles of Macroeconomics OCW final, timed; mark with solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 14.02 Principles of Macroeconomics — OCW final exam with solutions",
+     "learn": "Exam conditions."
+    }
+   ]
+  },
+  {
+   "id": "eco-t2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T2: 14.02 final part B + micro ≥70%",
+   "outcome": "Second half; combined 14.02 ≥70% (or 3 AP Macro FRQ sets ≥70% if no 14.02 solutions are available) AND 14.01 final ≥70% → tier 2.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 14.02 OCW final exam (second half) with solutions",
+     "learn": "Proof of tier 2."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "eco-int-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 50,
+   "title": "Intermediate path: {t}",
+   "outcome": "Do the chapter's end-of-chapter problems (≥6); ≥75% correct vs available solutions.",
+   "items": [
+    {
+     "type": "book",
+     "title": "{t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Varian, Intermediate Microeconomics ch. 5–6 (choice, demand) with Workouts",
+     "learn": "Calculus-based utility maximisation, Lagrangians (uses math goal)."
+    },
+    {
+     "t": "Varian ch. 8–9 (Slutsky equation, buying and selling)",
+     "learn": "Algebraic Slutsky decomposition; endowment income effect."
+    },
+    {
+     "t": "Angrist & Pischke, Mastering 'Metrics ch. 1–2 (randomised trials, regression)",
+     "learn": "Potential outcomes, selection bias, regression as control — overlaps with experimental design goal."
+    },
+    {
+     "t": "Angrist & Pischke, Mastering 'Metrics ch. 3–5 (IV, RD, DiD)",
+     "learn": "Instrumental variables, regression discontinuity, differences-in-differences with replication datasets (masteringmetrics.com)."
+    }
+   ]
+  }
+ ]
+}

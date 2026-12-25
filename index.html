@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Polymath 2027</title>
+<meta name="description" content="A 2027 daily calendar for 27 goals: precise sessions, live levels, notes and a knowledge graph.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1e1e1e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Polymath">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><span class="logo">◈</span><div><b>Polymath</b><small>2027 · 27 goals</small></div></div>
+    <nav class="nav" id="nav">
+      <button data-v="today"><span>☀</span>Today</button>
+      <button data-v="week"><span>▤</span>Week</button>
+      <button data-v="month"><span>▦</span>Month</button>
+      <button data-v="year"><span>▩</span>Year</button>
+      <button data-v="goals"><span>◎</span>Goals</button>
+      <button data-v="graph"><span>✳</span>Graph</button>
+      <button data-v="notes"><span>✎</span>Notes</button>
+      <button data-v="settings"><span>⚙</span>Settings</button>
+    </nav>
+    <div class="side-foot">
+      <button class="sync-pill" id="syncPill" title="Sync status"><i></i><span>This device only</span></button>
+      <button class="theme-btn" id="themeBtn" title="Switch theme">◐</button>
+    </div>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="drawer-scrim" id="scrim" hidden></div>
+<section class="drawer" id="drawer" aria-hidden="true"></section>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

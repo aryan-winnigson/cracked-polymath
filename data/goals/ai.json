@@ -1,0 +1,3971 @@
+{
+  "id": "ai",
+  "name": "AI and robotics",
+  "group": "Intellectual",
+  "glyph": "AI",
+  "comparison": "Compared with people who build with machine learning.",
+  "combine": "max",
+  "summary": "Top priority, aimed at a research-engineer offer from a frontier lab: sprint through tier 1–2 (fast.ai/Kaggle, then all of Karpathy's Zero to Hero, CS231n and rebuilding micrograd and a GPT from blank files), and spend most of 2027 on tier 3–4 work that hiring managers actually read — a public reproduction of Nanda's grokking result plus superposition/IOI/SAE work via ARENA and TransformerLens, PPO/DQN from scratch matched against CleanRL, CS336 assignments 1–2 (BPE, Transformer, AdamW, FlashAttention in Triton) and the scaling book. Everything runs on the MacBook (MPS/MLX, MuJoCo, Genesis) with free Kaggle/Colab GPUs for CUDA; the only purchase is a ~$230 SO-101 arm so LeRobot ACT can satisfy 'policy on a real robot', while the paper-extension library becomes the seed of a workshop paper → main-track submission for tier 5.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "AI and robotics",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Train and evaluate a classifier with a library",
+          "proof": "Spaceship Titanic pipeline with 5-fold CV ≥0.80 and public LB ≥0.795, plus a fine-tuned image classifier on your own phone photos with held-out test accuracy ≥90%; both reproducible from a clean clone with READMEs covering split strategy, metrics and failure analysis.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Write backpropagation and a small GPT from scratch",
+          "proof": "Closed-book and recorded: micrograd-style autograd in ≤60 min whose gradients match PyTorch on 3 random expressions, and a GPT written in ≤90 min that reaches char-level tiny-shakespeare val loss ≤1.75 on the MacBook (MPS).",
+          "workaround": ""
+        },
+        {
+          "tier": 3,
+          "text": "Reproduce a published interpretability or RL result",
+          "proof": "Public repo + write-up reproducing ≥3 headline figures of one published result (Nanda et al. 2023 grokking, Toy Models of Superposition, or PPO on 2 MuJoCo envs within CleanRL's seed range), one-command runnable, with a discrepancy section, and confirmed by one outside person.",
+          "workaround": ""
+        },
+        {
+          "tier": 4,
+          "text": "Extend a paper and release code others use, or train a policy that works on a real robot",
+          "proof": "Either a library extending a published method with ≥25 GitHub stars and ≥2 independent users after 2 months, or a LeRobot policy on a self-built SO-101 arm with ≥70% success over 20 consecutive randomised pick-and-place trials, uncut video, dataset and checkpoint public.",
+          "workaround": "Real robot = a ~$230 open-source SO-101 arm rather than lab hardware; the same LeRobot ACT/Diffusion pipeline is used on research arms, so success on randomised trials signals the same sim-to-real and imitation-learning competence."
+        },
+        {
+          "tier": 5,
+          "text": "Be first author at NeurIPS, ICML or ICLR",
+          "proof": "OpenReview acceptance of a main-track NeurIPS/ICML/ICLR paper with you as first author.",
+          "workaround": ""
+        },
+        {
+          "tier": 6,
+          "text": "Lead several highly cited papers",
+          "proof": "≥3 papers as first or senior author with ≥150 citations each on Google Scholar.",
+          "workaround": ""
+        },
+        {
+          "tier": 7,
+          "text": "Redirect the field, as the transformer paper did",
+          "proof": "A paper or method with ≥10,000 citations or adopted as a default across frontier labs.",
+          "workaround": ""
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "t1-setup",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Mac ML workstation: uv, PyTorch-MPS, Jupyter, Colab/Kaggle accounts",
+      "outcome": "torch.backends.mps.is_available() is True; a notebook times a 4096x4096 float32 matmul on CPU vs MPS (MPS faster) and the same notebook runs on a free Kaggle T4/P100 with CUDA.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "uv + PyTorch (MPS backend) install",
+          "learn": "Create a project venv with uv, install torch/torchvision/numpy/pandas/matplotlib/scikit-learn/jupyter; know that torch.mps.synchronize() is needed before timing.",
+          "url": "https://pytorch.org/docs/stable/notes/mps.html"
+        },
+        {
+          "type": "tool",
+          "title": "Kaggle notebooks (free GPU quota ~30 h/week) and Google Colab",
+          "learn": "Phone-verify Kaggle to unlock GPU; enable accelerator; note the weekly quota so CUDA-only work is batched there."
+        }
+      ]
+    },
+    {
+      "id": "t1-fastai-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "fast.ai Practical Deep Learning — {t}",
+      "outcome": "Run the lesson's notebook end to end on MPS or Kaggle and answer every question in the matching fastbook chapter questionnaire; ≥80% right when checked against the text.",
+      "items": [
+        {
+          "type": "course",
+          "title": "Practical Deep Learning for Coders 2022 — {t}",
+          "learn": "{learn}",
+          "url": "https://course.fast.ai/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Lesson 1: Getting started (is it a bird?)",
+          "learn": "Transfer learning workflow: DataBlock, vision_learner, fine_tune; why a pretrained ResNet needs only a few hundred images."
+        },
+        {
+          "t": "Lesson 2: Deployment",
+          "learn": "Data cleaning with the trained model (plot_top_losses, ImageClassifierCleaner); exporting a learner and serving it in a Gradio app."
+        },
+        {
+          "t": "Lesson 3: Neural net foundations",
+          "learn": "A model is a function with parameters fitted by SGD; ReLU sums approximate any function; the loss vs metric distinction."
+        },
+        {
+          "t": "Lesson 5: From-scratch model",
+          "learn": "Build a linear model and a 1-hidden-layer net on Titanic tabular data with only tensors; normalisation and dummy variables."
+        },
+        {
+          "t": "Lesson 6: Random forests",
+          "learn": "Bagging and decision trees, out-of-bag error, feature importance, partial dependence; why GBMs beat nets on many tabular tasks."
+        }
+      ]
+    },
+    {
+      "id": "t1-kaggle-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Kaggle Learn: {t}",
+      "outcome": "Finish every exercise notebook in the micro-course with all checks green (the course certificate is issued).",
+      "items": [
+        {
+          "type": "course",
+          "title": "Kaggle Learn — {t}",
+          "learn": "{learn}",
+          "url": "https://www.kaggle.com/learn"
+        }
+      ],
+      "each": [
+        {
+          "t": "Intro to Machine Learning",
+          "learn": "train/validation split, decision tree vs random forest, under/overfitting via max_leaf_nodes, MAE."
+        },
+        {
+          "t": "Intermediate Machine Learning",
+          "learn": "Missing values (drop/impute/indicator), categorical encodings (ordinal/one-hot), Pipelines, cross_val_score, XGBoost early stopping, target and train-test leakage."
+        }
+      ]
+    },
+    {
+      "id": "t1-metrics",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Classification metrics: thresholds, confusion matrix, precision/recall, ROC-AUC, calibration",
+      "outcome": "From scratch in NumPy, compute accuracy, precision, recall, F1, ROC curve and AUC for a given score vector and match sklearn.metrics to 1e-6; explain in two sentences when you would optimise recall over precision.",
+      "items": [
+        {
+          "type": "course",
+          "title": "Google ML Crash Course — Classification module",
+          "learn": "Threshold choice, confusion matrix, precision vs recall trade-off, ROC and AUC, prediction bias.",
+          "url": "https://developers.google.com/machine-learning/crash-course"
+        },
+        {
+          "type": "article",
+          "title": "scikit-learn User Guide 3.4 Metrics and scoring",
+          "learn": "Which sklearn scorer corresponds to each metric; stratified k-fold for imbalanced classes; CalibrationDisplay.",
+          "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        }
+      ]
+    },
+    {
+      "id": "t1-titanic-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "Tabular classifier project (Kaggle Spaceship Titanic) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "Kaggle competition: Spaceship Titanic",
+          "learn": "Binary classification on 8.7k passengers; leaderboard metric is accuracy.",
+          "url": "https://www.kaggle.com/competitions/spaceship-titanic"
+        }
+      ],
+      "each": [
+        {
+          "t": "EDA and baseline",
+          "learn": "Notebook with missing-value table, 3 plots, and a LogisticRegression Pipeline baseline with 5-fold CV accuracy reported (pass: CV ≥0.77)."
+        },
+        {
+          "t": "Features and gradient boosting",
+          "learn": "Engineer Cabin deck/side and group-size features; tune HistGradientBoosting/XGBoost with CV (pass: CV accuracy ≥0.80)."
+        },
+        {
+          "t": "Error analysis and submission",
+          "learn": "Confusion matrix + 20 misclassified rows inspected with a written hypothesis; submit (pass: public LB ≥0.795)."
+        }
+      ]
+    },
+    {
+      "id": "t1-vision-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "Image classifier on your own phone photos — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "timm + PyTorch on MPS",
+          "learn": "Load a pretrained convnext_tiny or resnet50 with timm.create_model(pretrained=True, num_classes=k); standard ImageNet normalisation.",
+          "url": "https://github.com/huggingface/pytorch-image-models"
+        }
+      ],
+      "each": [
+        {
+          "t": "Collect and split data",
+          "learn": "≥150 Android photos per class for 3 classes you meet daily in Kyoto (e.g. shrine torii / temple gate / ordinary house); stratified train/val/test split saved as folders with no near-duplicate leakage (pass: split script + counts)."
+        },
+        {
+          "t": "Fine-tune",
+          "learn": "Fine-tune with frozen backbone for 3 epochs then unfreeze with discriminative LR (pass: val accuracy ≥90%)."
+        },
+        {
+          "t": "Evaluate honestly",
+          "learn": "Report test accuracy once, per-class precision/recall, confusion matrix and the 10 worst errors with a fix you'd try (pass: README with all four)."
+        }
+      ]
+    },
+    {
+      "id": "t1-milestone",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 1 proof: train and evaluate a classifier with a library",
+      "outcome": "Public GitHub repo containing (a) the Spaceship Titanic pipeline with 5-fold CV ≥0.80 and public LB ≥0.795, and (b) the phone-photo classifier with held-out test accuracy ≥90%, each with a README stating split strategy, metrics and failure analysis. Reproduce both from a clean clone in under 30 minutes.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "GitHub repo with README per project",
+          "learn": "Reproducibility: pinned requirements, seed, one command to train and evaluate."
+        }
+      ],
+      "grants": 1
+    },
+    {
+      "id": "t2-3b1b-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "3Blue1Brown Neural Networks ch{n}: {t}",
+      "outcome": "Without notes, write the answer to the chapter's core question in ≤5 sentences and one equation; check against the video.",
+      "items": [
+        {
+          "type": "video",
+          "title": "3Blue1Brown — Neural networks series, chapter {n}: {t}",
+          "learn": "{learn}",
+          "url": "https://www.3blue1brown.com/topics/neural-networks"
+        }
+      ],
+      "each": [
+        {
+          "t": "But what is a neural network?",
+          "learn": "Layers as weighted sums + nonlinearity; a 784-16-16-10 net has ~13k parameters; weights as edge detectors is a hope, not a guarantee."
+        },
+        {
+          "t": "Gradient descent, how neural networks learn",
+          "learn": "Cost as a function of all weights; the negative gradient as the direction of steepest descent; why MNIST nets don't learn what you'd hope."
+        },
+        {
+          "t": "Backpropagation, intuitively",
+          "learn": "Each training example 'nudges' weights proportional to activation and desired change; averaging nudges over a minibatch = SGD."
+        },
+        {
+          "t": "Backpropagation calculus",
+          "learn": "Chain rule on a 1-neuron-per-layer net: dC/dw = a_prev · σ'(z) · 2(a−y); how this generalises to sums over the next layer."
+        }
+      ]
+    },
+    {
+      "id": "t2-matcalc",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "ML maths inline: shapes-first matrix calculus for backprop",
+      "outcome": "Derive by hand dL/dW, dL/db, dL/dX for Y = XW + b given dL/dY (shapes N×D, D×M) and dL/dlogits = softmax − onehot for softmax cross-entropy; verify both numerically with torch.autograd.gradcheck in a notebook.",
+      "items": [
+        {
+          "type": "article",
+          "title": "CS231n handout: Derivatives, Backpropagation, and Vectorization (Justin Johnson)",
+          "learn": "Generalised Jacobians; the rule 'gradient has the shape of the variable'; never materialise the Jacobian of a matmul."
+        },
+        {
+          "type": "article",
+          "title": "CS231n notes: Backpropagation, Intuitions",
+          "learn": "Gates as local gradients: add distributes, max routes, multiply swaps; staged computation; gradients add at forks.",
+          "url": "https://cs231n.github.io/optimization-2/"
+        }
+      ]
+    },
+    {
+      "id": "t2-micrograd-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Karpathy Zero to Hero #1 micrograd — {t}",
+      "outcome": "{learn} Pass: your notebook reproduces the video's numbers at this stage.",
+      "items": [
+        {
+          "type": "video",
+          "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+          "learn": "Watch the stated segment while typing every line yourself; pause and predict each gradient before it is shown.",
+          "url": "https://www.youtube.com/watch?v=VMj-3S1tku0"
+        }
+      ],
+      "each": [
+        {
+          "t": "0:00–0:50 derivatives and the Value class",
+          "learn": "Numerical derivative of a scalar function; Value with data, _prev, _op; draw_dot graph."
+        },
+        {
+          "t": "0:50–1:25 manual backprop through an expression and a neuron",
+          "learn": "Local derivative × upstream gradient; backprop by hand through tanh neuron and check gradients numerically."
+        },
+        {
+          "t": "1:25–1:55 backward(), topological sort, accumulation bug",
+          "learn": "Implement _backward closures and topo-sorted backward(); fix the a+a bug with += gradient accumulation."
+        },
+        {
+          "t": "1:55–2:25 Neuron/Layer/MLP, loss and training loop, PyTorch parity",
+          "learn": "Build MLP class, MSE loss on 4 examples, zero_grad bug, compare gradients with torch to 1e-6."
+        }
+      ]
+    },
+    {
+      "id": "t2-micrograd-rebuild",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 60,
+      "title": "micrograd from a blank file (no video, no notes)",
+      "outcome": "In ≤60 min write Value (+, *, **, tanh, exp, relu, backward) and an MLP; a pytest file asserts gradients equal PyTorch's on 3 random expressions and the MLP fits the 4-point toy set to loss <0.01.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "karpathy/micrograd repo (only after finishing, to diff)",
+          "learn": "Compare your implementation with test/test_engine.py; note anything you missed.",
+          "url": "https://github.com/karpathy/micrograd"
+        }
+      ]
+    },
+    {
+      "id": "t2-makemore1-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Zero to Hero #2 makemore (bigrams) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "The spelled-out intro to language modeling: building makemore",
+          "learn": "Type along; names.txt dataset.",
+          "url": "https://www.youtube.com/watch?v=PaCmpygFfXo"
+        }
+      ],
+      "each": [
+        {
+          "t": "count-based bigram model, sampling, NLL",
+          "learn": "Pass: your counts model samples names and reports average NLL ≈2.45 on the full set."
+        },
+        {
+          "t": "neural bigram: one-hot, softmax, gradient descent",
+          "learn": "Pass: the single-layer net converges to the same ≈2.45 loss; explain why regularising W toward 0 = smoothing counts."
+        },
+        {
+          "t": "exercises E01–E03 from the video description",
+          "learn": "Trigram model (pass: loss below bigram), train/dev/test 80/10/10 split, tune smoothing strength on dev."
+        },
+        {
+          "t": "exercises E04–E06 from the video description",
+          "learn": "Index rows instead of one-hot matmul, use F.cross_entropy, and a short note on why it's preferred (numerical stability, fused)."
+        }
+      ]
+    },
+    {
+      "id": "t2-bengio",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Paper: Bengio et al. 2003, A Neural Probabilistic Language Model",
+      "outcome": "Write a 10-line summary covering the embedding table C, the concatenated context, tanh hidden layer, softmax output and the reported perplexity gain over n-grams; sketch the architecture diagram from memory.",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Bengio, Ducharme, Vincent, Jauvin — A Neural Probabilistic Language Model (JMLR 2003)",
+          "learn": "Section 2 architecture and why distributed representations beat counts on unseen n-grams."
+        }
+      ]
+    },
+    {
+      "id": "t2-makemore2-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Zero to Hero #3 makemore (MLP) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "Building makemore Part 2: MLP",
+          "learn": "Type along.",
+          "url": "https://karpathy.ai/zero-to-hero.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "embedding lookup, hidden layer, minibatches, learning-rate finder",
+          "learn": "Pass: train MLP with block_size 3, emb 2 → visualise the 2-D embedding of characters (vowels cluster)."
+        },
+        {
+          "t": "splits, scaling up and beating the baseline",
+          "learn": "Pass: dev loss ≤2.15 with your own choice of emb dim / hidden / block size / LR schedule, logged in a table of ≥5 runs."
+        }
+      ]
+    },
+    {
+      "id": "t2-makemore3-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Zero to Hero #4 makemore (activations, gradients, BatchNorm) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
+          "learn": "Type along.",
+          "url": "https://karpathy.ai/zero-to-hero.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "initial loss and tanh saturation",
+          "learn": "Pass: fix init so step-0 loss ≈ −ln(1/27)=3.29 and the tanh-saturation histogram shows <5% |h|>0.99."
+        },
+        {
+          "t": "Kaiming init and BatchNorm",
+          "learn": "Implement BatchNorm1d with running stats from scratch; explain gain 5/3 for tanh; pass: same dev loss without hand-tuned init scales."
+        },
+        {
+          "t": "diagnostic plots: activations, gradients, update:data ratio",
+          "learn": "Pass: produce the 4 diagnostic plots and state the target update/data ratio ≈1e-3 and what a higher value means."
+        }
+      ]
+    },
+    {
+      "id": "t2-ninja-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Zero to Hero #5 Becoming a Backprop Ninja — {t}",
+      "outcome": "Every gradient you write matches PyTorch via the notebook's cmp() helper (exact or approximate True) — no loss.backward() for your parts.",
+      "items": [
+        {
+          "type": "video",
+          "title": "Building makemore Part 4: Becoming a Backprop Ninja",
+          "learn": "Attempt each exercise before watching its solution segment.",
+          "url": "https://karpathy.ai/zero-to-hero.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "Exercise 1a: backprop through cross-entropy, logits, and the output layer"
+        },
+        {
+          "t": "Exercise 1b: backprop through tanh, BatchNorm (all intermediates), embedding lookup"
+        },
+        {
+          "t": "Exercise 2: cross-entropy backward in one line (softmax − onehot)/n"
+        },
+        {
+          "t": "Exercise 3: BatchNorm backward in one expression, derived on paper first"
+        },
+        {
+          "t": "Exercise 4: full training loop with only manual gradients, reaching the same dev loss"
+        }
+      ]
+    },
+    {
+      "id": "t2-wavenet",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Zero to Hero #6 makemore WaveNet: hierarchical model and torch.nn-style modules",
+      "outcome": "Re-implement Linear/BatchNorm1d/Tanh/Embedding/FlattenConsecutive/Sequential classes and the WaveNet-style tree; pass: dev loss ≤2.00 with block_size 8 and the BatchNorm 3-D bug fixed.",
+      "items": [
+        {
+          "type": "video",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "learn": "Why FlattenConsecutive mirrors dilated causal convs; BatchNorm over dims (0,1) for 3-D input.",
+          "url": "https://karpathy.ai/zero-to-hero.html"
+        },
+        {
+          "type": "paper",
+          "title": "van den Oord et al. 2016 — WaveNet: A Generative Model for Raw Audio, Figure 3",
+          "learn": "Dilated causal convolution stack; receptive field doubling."
+        }
+      ]
+    },
+    {
+      "id": "t2-probml-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "ML maths inline: {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Deisenroth, Faisal, Ong — Mathematics for Machine Learning (free PDF) + Murphy, Probabilistic Machine Learning: An Introduction (free PDF)",
+          "learn": "Only the sections needed for the stated derivation.",
+          "url": "https://mml-book.github.io/"
+        }
+      ],
+      "each": [
+        {
+          "t": "maximum likelihood = minimising cross-entropy; softmax as a Gibbs distribution",
+          "learn": "Pass: derive on paper that minimising average NLL of a categorical model equals minimising cross-entropy H(p_data, q) and that softmax is invariant to adding a constant to logits."
+        },
+        {
+          "t": "entropy, KL divergence, perplexity",
+          "learn": "Pass: compute by hand H, KL(p‖q) and KL(q‖p) for two 3-outcome distributions, show KL is asymmetric, and convert a 2.0-nat loss into perplexity (e^2≈7.39)."
+        },
+        {
+          "t": "Gaussians, MSE as Gaussian NLL, and the reparameterisation trick",
+          "learn": "Pass: derive MSE from Gaussian likelihood with fixed σ and write the VAE reparameterisation z=μ+σ·ε with why gradients flow."
+        }
+      ]
+    },
+    {
+      "id": "t2-momentum",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Optimisation intuition: Why Momentum Really Works + Adam",
+      "outcome": "Reproduce the distill article's 1-D quadratic experiment in NumPy showing gradient descent vs momentum convergence for condition number 100; write Adam's update with bias correction from memory.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Gabriel Goh — Why Momentum Really Works (Distill 2017)",
+          "learn": "Condition number controls GD speed; momentum gives a square-root speedup; the critical damping picture.",
+          "url": "https://distill.pub/2017/momentum/"
+        },
+        {
+          "type": "paper",
+          "title": "Kingma & Ba 2014 — Adam (arXiv 1412.6980), Algorithm 1",
+          "learn": "First/second moment estimates and bias correction.",
+          "url": "https://arxiv.org/abs/1412.6980"
+        }
+      ]
+    },
+    {
+      "id": "t2-arena0-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "ARENA chapter 0 fundamentals — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 0 (Fundamentals)",
+          "learn": "Exercise notebooks with tests; run on MPS or Colab.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "[0.2] CNNs & ResNets: build Conv2d, MaxPool, BatchNorm2d, ResNet34 modules",
+          "learn": "Pass: your ResNet34 loads torchvision weights and classifies the sample images identically."
+        },
+        {
+          "t": "[0.2] fine-tune your ResNet on CIFAR-10 / ImageNet subset",
+          "learn": "Pass: training loop with validation reaches the notebook's target accuracy."
+        },
+        {
+          "t": "[0.3] Optimisation: implement SGD, RMSprop, Adam and compare on Rosenbrock; wandb sweeps",
+          "learn": "Pass: optimiser tests pass; one wandb sweep over LR and batch size run."
+        },
+        {
+          "t": "[0.4] Backprop: build a NumPy autograd with Tensor, backward functions, topological sort",
+          "learn": "Pass: tests through the 'end of part 3' checkpoint pass."
+        },
+        {
+          "t": "[0.4] Backprop: nn.Module-like API and training an MLP on MNIST with your autograd",
+          "learn": "Pass: your library trains MNIST to ≥95% test accuracy."
+        },
+        {
+          "t": "[0.5] VAEs & GANs: autoencoder and VAE on MNIST/CelebA",
+          "learn": "Pass: VAE samples recognisable digits; latent-space interpolation plot saved."
+        },
+        {
+          "t": "[0.5] VAEs & GANs: DCGAN",
+          "learn": "Pass: DCGAN produces non-collapsed samples after training on Colab; explain one failure mode (mode collapse)."
+        }
+      ]
+    },
+    {
+      "id": "t2-llmdeep-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Karpathy — Deep Dive into LLMs like ChatGPT, {t}",
+      "outcome": "Write 5 precise claims from the segment you could defend in an interview (with a number or mechanism each); check against the video.",
+      "items": [
+        {
+          "type": "video",
+          "title": "Andrej Karpathy — Deep Dive into LLMs like ChatGPT (3.5 h)",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "pretraining: data (FineWeb), tokenisation, neural net I/O, inference",
+          "learn": "How web data is filtered; tokens vs bytes; what a base model is."
+        },
+        {
+          "t": "GPT-2 training and Llama 3.1 base model inference",
+          "learn": "Loss curves, compute budget, base model as 'internet document simulator'."
+        },
+        {
+          "t": "post-training: SFT, hallucinations, tool use, models need tokens to think",
+          "learn": "Conversation format/special tokens; why hallucinations happen; spreading computation over tokens."
+        },
+        {
+          "t": "RL: DeepSeek-R1, AlphaGo analogy, RLHF limits",
+          "learn": "Verifiable-reward RL vs RLHF; reward hacking of reward models."
+        }
+      ]
+    },
+    {
+      "id": "t2-cs231n-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "CS231n assignment work — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "CS231n assignments (run in Colab or locally)",
+          "learn": "Use the assignment's gradient-check utilities; vectorised code only.",
+          "url": "https://cs231n.github.io/"
+        }
+      ],
+      "each": [
+        {
+          "t": "A1 softmax classifier: naive and vectorised loss/gradient",
+          "learn": "Pass: gradient check relative error <1e-7 and vectorised version ≥10× faster; CIFAR-10 val accuracy ≥0.35."
+        },
+        {
+          "t": "A1 two-layer net with modular affine/relu layers",
+          "learn": "Pass: val accuracy ≥0.48 after hyperparameter search; first-layer weight visualisation saved."
+        },
+        {
+          "t": "A2 fully connected nets: arbitrary depth, SGD+momentum, RMSProp, Adam",
+          "learn": "Pass: optim.py update rules pass the notebook's relative-error checks; Adam converges faster than SGD on the 5-layer net plot."
+        },
+        {
+          "t": "A2 batch normalisation and layer normalisation forward/backward",
+          "learn": "Pass: both backward passes pass gradient checks; plot of BN robustness to weight-init scale reproduced."
+        },
+        {
+          "t": "A2 dropout and convolution (naive forward/backward, max-pool)",
+          "learn": "Pass: conv_backward_naive gradient check <1e-8; explain inverted dropout scaling in one sentence."
+        },
+        {
+          "t": "A2 PyTorch section: three API levels and a CIFAR-10 CNN",
+          "learn": "Pass: your own CNN reaches ≥70% val accuracy within 10 epochs on MPS or Colab."
+        },
+        {
+          "t": "A3 RNN image captioning: vanilla RNN step forward/backward",
+          "learn": "Pass: rnn_step_backward and rnn_backward gradient checks pass; overfit small COCO captioning data."
+        },
+        {
+          "t": "A3 Transformer captioning: multi-head attention and positional encoding",
+          "learn": "Pass: attention tests pass; the captioning transformer overfits the small dataset."
+        },
+        {
+          "t": "A3 self-supervised learning (SimCLR) or GAN notebook",
+          "learn": "Pass: SimCLR-pretrained features beat random init on the linear-probe test in the notebook."
+        }
+      ]
+    },
+    {
+      "id": "t2-tensorpuzzles-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Sasha Rush Tensor Puzzles — {t}",
+      "outcome": "Solve the stated puzzles in one-line broadcasting code (no loops, only allowed primitives); all puzzle tests pass.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "srush/Tensor-Puzzles",
+          "learn": "Broadcasting, arange/where tricks — fluency needed for attention masks and indexing.",
+          "url": "https://github.com/srush/Tensor-Puzzles"
+        }
+      ],
+      "each": [
+        {
+          "t": "puzzles 1–11 (ones … diag/eye/triu/cumsum/diff/vstack)"
+        },
+        {
+          "t": "puzzles 12–21 (roll, flip, compress, pad_to, sequence_mask, bincount, scatter_add, flatten, linspace, heaviside…)"
+        }
+      ]
+    },
+    {
+      "id": "t2-3b1b-tf-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "3Blue1Brown transformers ch{t}",
+      "outcome": "Draw from memory the data flow of the chapter's block with tensor shapes (batch, seq, d_model, d_head); check against video.",
+      "items": [
+        {
+          "type": "video",
+          "title": "3Blue1Brown — Neural networks series, chapter {t}",
+          "learn": "{learn}",
+          "url": "https://www.3blue1brown.com/topics/neural-networks"
+        }
+      ],
+      "each": [
+        {
+          "t": "5: Transformers, the tech behind LLMs",
+          "learn": "Embedding, unembedding, softmax with temperature, why next-token prediction yields a sampler."
+        },
+        {
+          "t": "6: Attention in transformers, step-by-step",
+          "learn": "Queries/keys/values, causal masking, multi-head, the 'value matrix as low-rank down/up projection' view, parameter counting for GPT-3."
+        },
+        {
+          "t": "7: How might LLMs store facts",
+          "learn": "MLP block as key–value memory; superposition via nearly-orthogonal directions (Johnson–Lindenstrauss)."
+        }
+      ]
+    },
+    {
+      "id": "t2-aiayn",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Paper: Vaswani et al. 2017, Attention Is All You Need",
+      "outcome": "Answer from memory: why the 1/√d_k scale, what masking does in the decoder, how sinusoidal positions work, base-model hyperparameters (N=6, d_model=512, h=8, d_ff=2048); 4/4 correct against the paper.",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Attention Is All You Need (arXiv 1706.03762)",
+          "learn": "Sections 3.2–3.5 and Table 3; the paper is encoder–decoder, GPT keeps only the decoder stack.",
+          "url": "https://arxiv.org/abs/1706.03762"
+        }
+      ]
+    },
+    {
+      "id": "t2-gpt-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Zero to Hero #7 Let's build GPT — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "Let's build GPT: from scratch, in code, spelled out",
+          "learn": "Type along with tiny-shakespeare.",
+          "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+        },
+        {
+          "type": "tool",
+          "title": "karpathy/nanoGPT",
+          "learn": "Reference after each segment; config/train_shakespeare_char.py hyperparameters.",
+          "url": "https://github.com/karpathy/nanoGPT"
+        }
+      ],
+      "each": [
+        {
+          "t": "data, batching, bigram baseline (0:00–0:40)",
+          "learn": "Pass: bigram model trains to val loss ≈2.5 on tiny-shakespeare."
+        },
+        {
+          "t": "the mathematical trick in self-attention (0:40–1:10)",
+          "learn": "Pass: implement weighted aggregation three ways (loops, tril matmul, masked softmax) and assert they're equal."
+        },
+        {
+          "t": "single head → multi-head, feed-forward, residuals, LayerNorm (1:10–1:40)",
+          "learn": "Pass: explain pre-norm vs post-norm and why residual streams help optimisation, in writing."
+        },
+        {
+          "t": "scale up, dropout, train on MPS (1:40–end)",
+          "learn": "Pass: a 6-layer, 384-d char model trains on MPS; val loss ≤1.75 and samples saved."
+        }
+      ]
+    },
+    {
+      "id": "t2-gpt-rebuild-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "GPT from a blank file — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Your own repo: mygpt/ (model.py, train.py)",
+          "learn": "No looking at nanoGPT until the session's pass check is done."
+        }
+      ],
+      "each": [
+        {
+          "t": "model.py from memory",
+          "learn": "Pass: CausalSelfAttention, MLP, Block, GPT with weight tying written in ≤45 min; a shape test passes for B=4, T=64."
+        },
+        {
+          "t": "train.py from memory",
+          "learn": "Pass: AdamW, cosine LR with warmup, eval loop, checkpointing; overfits a 1-batch sanity test to loss <0.1."
+        },
+        {
+          "t": "train and sample",
+          "learn": "Pass: char-level tiny-shakespeare val loss ≤1.75 on MPS within 60 min; diff vs nanoGPT notes written."
+        }
+      ]
+    },
+    {
+      "id": "t2-tokenizer-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Zero to Hero #8 Let's build the GPT Tokenizer — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "Let's build the GPT Tokenizer",
+          "learn": "Type along.",
+          "url": "https://www.youtube.com/watch?v=zduSFxRajkE"
+        },
+        {
+          "type": "problem",
+          "title": "karpathy/minbpe exercise.md",
+          "learn": "Progressive steps to a GPT-4-compatible tokenizer.",
+          "url": "https://github.com/karpathy/minbpe"
+        }
+      ],
+      "each": [
+        {
+          "t": "UTF-8, byte-level BPE training and merges",
+          "learn": "Pass: minbpe exercise step 1 — BasicTokenizer train/encode/decode round-trips Taylor Swift Wikipedia text."
+        },
+        {
+          "t": "regex pre-splitting and GPT-2/4 patterns",
+          "learn": "Pass: step 2 — RegexTokenizer with the GPT-4 split pattern, special tokens handled."
+        },
+        {
+          "t": "matching tiktoken cl100k_base",
+          "learn": "Pass: step 3 — GPT4Tokenizer encodes 5 test strings identically to tiktoken (byte-shuffle detail handled); list 5 LLM failure modes caused by tokenisation."
+        }
+      ]
+    },
+    {
+      "id": "t2-gpt2-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Zero to Hero #9 Reproduce GPT-2 (124M) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "Let's reproduce GPT-2 (124M)",
+          "learn": "Follow segment; use build-nanogpt commits as checkpoints.",
+          "url": "https://www.youtube.com/watch?v=l8pRSuU81PU"
+        },
+        {
+          "type": "tool",
+          "title": "karpathy/build-nanogpt",
+          "learn": "Commit-by-commit reference.",
+          "url": "https://github.com/karpathy/build-nanogpt"
+        }
+      ],
+      "each": [
+        {
+          "t": "GPT-2 module that loads HF weights and samples",
+          "learn": "Pass: your GPT class loads gpt2 from transformers and generates coherent text from 'Hello, I'm a language model,'."
+        },
+        {
+          "t": "data loader, loss sanity, weight tying, init",
+          "learn": "Pass: step-0 loss ≈ ln(50257)≈10.8; std 0.02 init and 1/√(2·n_layer) residual scaling implemented."
+        },
+        {
+          "t": "speed: TF32/bf16 autocast, torch.compile, flash attention, nice numbers",
+          "learn": "Pass: on a Kaggle GPU log tokens/sec before and after each change in a table (≥3× total speedup)."
+        },
+        {
+          "t": "optimiser details: AdamW betas, clipping, cosine schedule, weight-decay groups, grad accumulation",
+          "learn": "Pass: implement gradient accumulation to a 0.5M-token effective batch and explain why loss must be divided by grad_accum_steps."
+        },
+        {
+          "t": "DDP and FineWeb-Edu (read through, simulate with 1 process)",
+          "learn": "Pass: explain in writing what DDP all-reduces and when (require_backward_grad_sync), and shard 100M tokens of FineWeb-Edu sample."
+        },
+        {
+          "t": "train a small run and evaluate HellaSwag",
+          "learn": "Pass: a 6-layer/384-d model trains ≥1 h on Kaggle; val loss curve decreasing and your HellaSwag evaluator scores the HF gpt2 checkpoint at ≈0.29 acc_norm."
+        }
+      ]
+    },
+    {
+      "id": "t2-milestone",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 150,
+      "title": "Tier 2 proof: backprop and a small GPT from scratch",
+      "outcome": "Closed-book, timed, in a fresh repo: (1) micrograd-style autograd in ≤60 min with pytest checks against PyTorch gradients on 3 random expressions; (2) a GPT (attention, MLP, LayerNorm, residuals, AdamW, cosine LR) in ≤90 min that reaches char-level tiny-shakespeare val loss ≤1.75 on MPS. Record the screen; commit history shows no copy-paste.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Screen recording + fresh GitHub repo",
+          "learn": "Proof the code was written from memory under time."
+        }
+      ],
+      "grants": 2
+    },
+    {
+      "id": "t3-arena-tf-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "ARENA [1.1] Transformer from scratch — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1.1 Transformer from Scratch",
+          "learn": "Exercises with tests; uses TransformerLens' GPT-2 small as the reference.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "LayerNorm, Embed, PosEmbed, Attention, MLP, Unembed in ARENA's naming",
+          "learn": "Pass: all component tests pass and your DemoTransformer's logits match GPT-2 small to 1e-4."
+        },
+        {
+          "t": "training a small model and sampling (temperature, top-k, top-p, beam search, KV cache)",
+          "learn": "Pass: sampling tests pass; KV-cache sampling ≥3× faster than naive for 100 tokens."
+        }
+      ]
+    },
+    {
+      "id": "t3-framework-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Paper: A Mathematical Framework for Transformer Circuits — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Elhage et al. 2021 — A Mathematical Framework for Transformer Circuits",
+          "learn": "Read the named sections with pen; keep a glossary.",
+          "url": "https://transformer-circuits.pub/2021/framework/index.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "residual stream, virtual weights, attention heads as independent additive",
+          "learn": "Pass: from memory, write W_OV = W_V W_O and W_QK = W_Q^T W_K with shapes, and state why heads read/write linearly to the residual stream."
+        },
+        {
+          "t": "zero- and one-layer attention-only transformers: bigrams and skip-trigrams",
+          "learn": "Pass: explain the 'keep … in mind' skip-trigram bug example and the eigenvalue copying heuristic."
+        },
+        {
+          "t": "two-layer models: Q-, K-, V-composition and induction heads",
+          "learn": "Pass: draw the induction circuit (previous-token head → K-composition → induction head) and say which composition it uses."
+        }
+      ]
+    },
+    {
+      "id": "t3-arena-intro-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "ARENA [1.2] Intro to Mech Interp (TransformerLens) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1.2 Intro to Mechanistic Interpretability",
+          "learn": "Exercises in TransformerLens on GPT-2 small and a 2-layer attn-only model.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        },
+        {
+          "type": "tool",
+          "title": "TransformerLens",
+          "learn": "HookedTransformer, run_with_cache, hook names (blocks.L.attn.hook_pattern), FactoredMatrix.",
+          "url": "https://github.com/TransformerLensOrg/TransformerLens"
+        }
+      ],
+      "each": [
+        {
+          "t": "TransformerLens basics: caching, hooks, visualising attention with circuitsvis",
+          "learn": "Pass: write a function that classifies heads as current-token / previous-token / first-token by attention pattern and matches the reference."
+        },
+        {
+          "t": "finding induction heads on repeated random tokens",
+          "learn": "Pass: induction-score heatmap identifies the same heads as the solution (1.4, 1.10 in the 2L model)."
+        },
+        {
+          "t": "hooks: ablations and the logit attribution of heads",
+          "learn": "Pass: direct logit attribution plot reproduced; zero-ablating induction heads raises loss on repeated tokens."
+        },
+        {
+          "t": "reverse-engineering induction circuits: OV and QK circuits, K-composition scores",
+          "learn": "Pass: full OV-circuit top-1 accuracy computed for the induction head; composition-score heatmap reproduced."
+        }
+      ]
+    },
+    {
+      "id": "t3-sb-a{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Sutton & Barto — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Sutton & Barto, Reinforcement Learning: An Introduction (2nd ed., free PDF)",
+          "learn": "Read the named chapter; ML-specific maths (expectations, Bellman equations) is learned here.",
+          "url": "http://incompleteideas.net/book/the-book-2nd.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 2 Multi-armed bandits",
+          "learn": "Pass: reproduce Figure 2.2 (ε-greedy ε=0, 0.01, 0.1 on the 10-armed testbed, 2000 runs) in NumPy."
+        },
+        {
+          "t": "Ch 3 Finite MDPs",
+          "learn": "Pass: write Bellman expectation and optimality equations for v and q from memory; solve Exercises 3.12–3.13 (v in terms of q and vice versa)."
+        },
+        {
+          "t": "Ch 4 Dynamic programming",
+          "learn": "Pass: policy iteration and value iteration on Gymnasium FrozenLake-v1 (4×4) converge to the same optimal policy; reproduce Example 4.1 gridworld values."
+        }
+      ]
+    },
+    {
+      "id": "t3-induction-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Paper: In-context Learning and Induction Heads — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Olsson et al. 2022 — In-context Learning and Induction Heads",
+          "learn": "Read named arguments.",
+          "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "the phase change and the in-context-learning score",
+          "learn": "Pass: define ICL score (loss at token 500 minus token 50) and sketch the bump in the loss curve."
+        },
+        {
+          "t": "the six arguments and their strength by model size",
+          "learn": "Pass: list arguments 1–6 and mark which are causal vs correlational for small vs large models."
+        }
+      ]
+    },
+    {
+      "id": "t3-weekly-a{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Weekly arXiv paper {t}: structured read",
+      "outcome": "Pick one new paper from the week (Alignment Forum / transformer-circuits / cs.LG trending) and fill the template: claim, method, strongest evidence, weakest link, one experiment you'd run; ≤300 words, posted to your notes repo.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Keshav — How to Read a Paper (three-pass method)",
+          "learn": "First pass 10 min for category/context/correctness/contributions/clarity; second pass for figures; third only if you'll build on it."
+        }
+      ],
+      "each": [
+        {
+          "t": "1"
+        },
+        {
+          "t": "2"
+        },
+        {
+          "t": "3"
+        },
+        {
+          "t": "4"
+        }
+      ]
+    },
+    {
+      "id": "t3-superpos-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Toy Models of Superposition: read and reproduce — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Elhage et al. 2022 — Toy Models of Superposition",
+          "learn": "Read the stated section before coding.",
+          "url": "https://transformer-circuits.pub/2022/toy_model/index.html"
+        },
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1 — Superposition & Sparse Autoencoders exercises",
+          "learn": "Batched toy-model training across instances; use as a check, not a crib.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "sections 1–3: setup, linear vs ReLU output models",
+          "learn": "Pass: train n=5 features into m=2 dims with importance 0.9^i; reproduce the sparsity sweep (0 → 0.9 → 0.99) where the ReLU model starts storing >2 features."
+        },
+        {
+          "t": "section 4: superposition as a phase change",
+          "learn": "Pass: reproduce the 2-feature phase diagram (relative importance × density) with ≥20×20 grid, coloured by 'not represented / dedicated / superposition'."
+        },
+        {
+          "t": "section 5: geometry — dimensionality per feature and polytopes",
+          "learn": "Pass: plot 'dimensions per feature' vs 1/(1−S) showing sticky plateaus at 1/2, 2/5 (pentagon) etc. for n=400 features, m=30."
+        },
+        {
+          "t": "write-up",
+          "learn": "Pass: a public notebook/blog post with the three reproduced figures side by side with the paper's and one honest discrepancy note."
+        }
+      ]
+    },
+    {
+      "id": "t3-su-a{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Spinning Up in Deep RL — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "OpenAI Spinning Up — {t}",
+          "learn": "Read the named page fully.",
+          "url": "https://spinningup.openai.com/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Part 1: Key Concepts in RL",
+          "learn": "Pass: define return, value, Q, advantage, and the on-/off-policy distinction without notes."
+        },
+        {
+          "t": "Part 2: Kinds of RL Algorithms",
+          "learn": "Pass: place DQN, PPO, SAC, DDPG, MBPO in the taxonomy tree and give one trade-off per branch."
+        },
+        {
+          "t": "Part 3: Intro to Policy Optimization (derivation + reward-to-go)",
+          "learn": "Pass: implement simple_pg.py-style vanilla PG on CartPole-v1 from scratch; average return ≥450 over the last 20 episodes."
+        }
+      ]
+    },
+    {
+      "id": "t3-ioi-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 50,
+      "title": "ARENA Indirect Object Identification — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1 — Indirect Object Identification exercises",
+          "learn": "Reproduce Wang et al. on GPT-2 small.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        },
+        {
+          "type": "paper",
+          "title": "Wang et al. 2022 — Interpretability in the Wild: a Circuit for IOI in GPT-2 small (arXiv 2211.00593)",
+          "learn": "Figure 2 circuit diagram and the head classes.",
+          "url": "https://arxiv.org/abs/2211.00593"
+        }
+      ],
+      "each": [
+        {
+          "t": "logit difference and direct logit attribution through the residual stream",
+          "learn": "Pass: logit-diff per layer and per head plots match the reference; name-mover heads 9.6, 9.9, 10.0 identified."
+        },
+        {
+          "t": "activation patching (residual stream, per head, per position)",
+          "learn": "Pass: implement patching with hooks from scratch and reproduce the per-head patching heatmap."
+        },
+        {
+          "t": "path patching: S-inhibition and induction/duplicate-token heads",
+          "learn": "Pass: path-patching result shows S-inhibition heads 7.3, 7.9, 8.6, 8.10 feeding name movers."
+        },
+        {
+          "t": "paper replication: circuit faithfulness and backup name movers",
+          "learn": "Pass: compute faithfulness of the full circuit (≈87% of logit diff in the paper) within ±10 points."
+        }
+      ]
+    },
+    {
+      "id": "t3-patching-guide",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Activation patching best practice: noising vs denoising, metrics, attribution patching",
+      "outcome": "Write a one-page checklist: corrupted-prompt design, logit difference vs probability metric, noising vs denoising interpretation, when attribution patching approximates patching; apply it to critique one IOI plot you made.",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Heimersheim & Nanda 2024 — How to use and interpret activation patching",
+          "learn": "Sufficiency vs necessity; why metric choice changes conclusions."
+        },
+        {
+          "type": "article",
+          "title": "Neel Nanda — Attribution Patching: Activation Patching At Industrial Scale",
+          "learn": "Linear approximation via gradients; when it fails (saturated attention/LayerNorm)."
+        }
+      ]
+    },
+    {
+      "id": "t3-sb-b{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Sutton & Barto — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Sutton & Barto, Reinforcement Learning: An Introduction (2nd ed., free PDF)",
+          "learn": "Read the named chapter; ML-specific maths (expectations, Bellman equations) is learned here.",
+          "url": "http://incompleteideas.net/book/the-book-2nd.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 5 Monte Carlo methods",
+          "learn": "Pass: first-visit MC prediction on Gymnasium Blackjack-v1 reproduces the shape of Figure 5.1 (500k episodes)."
+        },
+        {
+          "t": "Ch 6 Temporal-difference learning",
+          "learn": "Pass: reproduce Example 6.6 Cliff Walking — Sarsa takes the safe path, Q-learning the optimal edge path; plot sum of rewards per episode."
+        },
+        {
+          "t": "Ch 7 n-step bootstrapping (§7.1–7.2) and Ch 9 §9.1–9.4 function approximation",
+          "learn": "Pass: explain the bias–variance trade-off of n and why semi-gradient TD is not true gradient descent, in ≤8 sentences."
+        },
+        {
+          "t": "Ch 13 Policy gradient methods (§13.1–13.5)",
+          "learn": "Pass: derive the policy gradient theorem's REINFORCE estimator and the baseline's unbiasedness on paper; check against §13.4."
+        }
+      ]
+    },
+    {
+      "id": "t3-weekly-b{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Weekly arXiv paper {t}: structured read",
+      "outcome": "Pick one new paper from the week (Alignment Forum / transformer-circuits / cs.LG trending) and fill the template: claim, method, strongest evidence, weakest link, one experiment you'd run; ≤300 words, posted to your notes repo.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Keshav — How to Read a Paper (three-pass method)",
+          "learn": "First pass 10 min for category/context/correctness/contributions/clarity; second pass for figures; third only if you'll build on it."
+        }
+      ],
+      "each": [
+        {
+          "t": "5"
+        },
+        {
+          "t": "6"
+        },
+        {
+          "t": "7"
+        },
+        {
+          "t": "8"
+        }
+      ]
+    },
+    {
+      "id": "t3-sae-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 50,
+      "title": "Sparse autoencoders — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Bricken et al. 2023 — Towards Monosemanticity",
+          "learn": "Dictionary learning setup, L1 penalty, dead neurons, feature interpretability rubric.",
+          "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+        },
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1 — SAE exercises (SAELens)",
+          "learn": "Training and analysing SAEs on real models.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "read Towards Monosemanticity: problem setup and evaluation",
+          "learn": "Pass: from memory, write the SAE loss, list 3 metrics (L0, reconstruction CE loss recovered, dead fraction) and one failure mode (feature splitting)."
+        },
+        {
+          "t": "implement an SAE on the toy-model activations",
+          "learn": "Pass: your SAE recovers ≥4/5 ground-truth features (cosine >0.9) from the n=5, m=2 superposed toy model."
+        },
+        {
+          "t": "train an SAE with SAELens on GPT-2 small layer-8 residual (Colab GPU)",
+          "learn": "Pass: L0 between 20–80 and CE loss recovered ≥80%, logged to wandb."
+        },
+        {
+          "t": "interpret features with Neuronpedia-style dashboards",
+          "learn": "Pass: hand-label 20 random live features; report fraction you'd call monosemantic with examples."
+        },
+        {
+          "t": "read Scaling Monosemanticity: features as steering vectors",
+          "learn": "Pass: replicate a steering experiment by clamping one of your features and show 3 generations that change as predicted."
+        }
+      ]
+    },
+    {
+      "id": "t3-su-b{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Spinning Up in Deep RL — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "OpenAI Spinning Up — {t}",
+          "learn": "Read the named page fully.",
+          "url": "https://spinningup.openai.com/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Algorithms docs: VPG with GAE",
+          "learn": "Pass: add a learned value baseline and GAE(λ) to your PG; plot shows faster learning than reward-to-go alone."
+        },
+        {
+          "t": "Algorithms docs: PPO (clip objective) + Schulman et al. 2017",
+          "learn": "Pass: write the clipped surrogate objective and explain what happens when the ratio exceeds 1+ε with positive vs negative advantage."
+        },
+        {
+          "t": "Algorithms docs: DDPG, TD3, SAC",
+          "learn": "Pass: list the three TD3 tricks and SAC's entropy term; state why SAC is the default for continuous control in robotics."
+        }
+      ]
+    },
+    {
+      "id": "t3-grok-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Reproduce Nanda et al. 'Progress measures for grokking' — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Nanda, Chan, Lieberum, Smith, Steinhardt 2023 — Progress measures for grokking via mechanistic interpretability (arXiv 2301.05217)",
+          "learn": "Read the section tied to this step.",
+          "url": "https://arxiv.org/abs/2301.05217"
+        },
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1 — Grokking & Modular Arithmetic exercises",
+          "learn": "Only for checking after your own attempt.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "read Power et al. 2022 and Nanda §1–3",
+          "learn": "Pass: state the training setup (p=113, 1-layer, d_model=128, 4 heads, 30% train fraction, AdamW wd=1, full batch) and the claimed algorithm (DFT → trig identities → argmax cos(w(a+b−c)))."
+        },
+        {
+          "t": "train the model on MPS and see grokking",
+          "learn": "Pass: train/test loss on log scale shows memorisation then test loss collapse after ~10k epochs; checkpoints every 100 epochs saved."
+        },
+        {
+          "t": "Fourier basis of the embedding",
+          "learn": "Pass: plot the norm of W_E in the Fourier basis; ≤6 key frequencies carry most of the norm."
+        },
+        {
+          "t": "neurons cluster by frequency; logits as cos(w(a+b−c))",
+          "learn": "Pass: ≥85% of MLP neurons explained by a single frequency; logits fit by the cos sum with R² ≥0.9."
+        },
+        {
+          "t": "ablations: removing key frequencies vs others",
+          "learn": "Pass: ablating key frequencies destroys accuracy; ablating all others leaves loss nearly unchanged."
+        },
+        {
+          "t": "progress measures: restricted and excluded loss",
+          "learn": "Pass: reproduce the restricted/excluded loss curves over training and identify the three phases (memorisation, circuit formation, cleanup)."
+        },
+        {
+          "t": "weight decay ablation and seeds",
+          "learn": "Pass: run wd=0 and 3 seeds; report whether grokking still happens and when."
+        },
+        {
+          "t": "write-up and release",
+          "learn": "Pass: public repo + blog post with ≥5 figures side by side with the paper, runnable in one command; post link in the Open Source Mech Interp Slack or LessWrong."
+        }
+      ]
+    },
+    {
+      "id": "t3-quick-a{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Mini research sprint {t} (one session, one question)",
+      "outcome": "In one session, answer one tiny interp/RL question (e.g. 'does head X in GPT-2 small also do Y on dataset Z?') with one figure and a 3-sentence conclusion committed to your notes repo.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 200 Concrete Open Problems in Mechanistic Interpretability (LessWrong sequence)",
+          "learn": "Choose problems tagged as starter-level; scope down until it fits 45 minutes."
+        }
+      ],
+      "each": [
+        {
+          "t": "1"
+        },
+        {
+          "t": "2"
+        },
+        {
+          "t": "3"
+        },
+        {
+          "t": "4"
+        }
+      ]
+    },
+    {
+      "id": "t3-ppo-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "PPO from scratch, then reproduce a benchmark — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Huang et al. — The 37 Implementation Details of Proximal Policy Optimization (ICLR blog track 2022)",
+          "learn": "The 13 core details plus the 9 continuous-action details.",
+          "url": "https://iclr-blog-track.github.io/2022/03/25/ppo-implementation-details/"
+        },
+        {
+          "type": "tool",
+          "title": "CleanRL single-file implementations (ppo.py, ppo_continuous_action.py)",
+          "learn": "Reference only after your own attempt; Open RL Benchmark curves are the target.",
+          "url": "https://github.com/vwxyzjn/cleanrl"
+        }
+      ],
+      "each": [
+        {
+          "t": "read the 37 details: the 13 core ones",
+          "learn": "Pass: checklist of the 13 details with one sentence each on why it matters (e.g. advantage normalisation, value clipping, orthogonal init)."
+        },
+        {
+          "t": "single-file PPO for discrete actions (CartPole)",
+          "learn": "Pass: your ppo.py solves CartPole-v1 (return 500) in ≤500k steps in 3 of 3 seeds."
+        },
+        {
+          "t": "continuous actions: Gaussian policy, obs/reward normalisation, clipping",
+          "learn": "Pass: same file with ppo-continuous details runs on MuJoCo Hopper-v4 in Gymnasium on Mac CPU."
+        },
+        {
+          "t": "benchmark run: HalfCheetah-v4 and Hopper-v4, 3 seeds × 1M steps",
+          "learn": "Pass: runs logged to wandb/tensorboard; jobs scripted so they run overnight."
+        },
+        {
+          "t": "compare with Open RL Benchmark / CleanRL reported curves",
+          "learn": "Pass: your mean final return lies within the seed range of CleanRL's ppo_continuous_action for both envs, or you identify the missing detail and rerun."
+        },
+        {
+          "t": "write-up",
+          "learn": "Pass: blog post 'PPO from scratch: reproducing CleanRL on MuJoCo' with curves, the details that mattered, and the repo."
+        }
+      ]
+    },
+    {
+      "id": "t3-cs336-a{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Stanford CS336 Assignment 1 (basics) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Stanford CS336 Language Modeling from Scratch (Spring 2025) — Assignment 1",
+          "learn": "Handout + test suite in stanford-cs336/assignment1-basics; lecture videos on YouTube.",
+          "url": "https://stanford-cs336.github.io/spring2025/"
+        },
+        {
+          "type": "tool",
+          "title": "stanford-cs336/assignment1-basics",
+          "learn": "Run uv run pytest for each adapter.",
+          "url": "https://github.com/stanford-cs336/assignment1-basics"
+        }
+      ],
+      "each": [
+        {
+          "t": "Lectures 1–2: overview, tokenisation, PyTorch resource accounting (FLOPs, memory)",
+          "learn": "Pass: compute training FLOPs ≈6·N·D for a 124M model on 10B tokens and the AdamW memory per parameter (16 bytes in fp32 with grads+2 moments)."
+        },
+        {
+          "t": "BPE training (pre-tokenisation, merges, special tokens)",
+          "learn": "Pass: tests for train_bpe pass, including the speed test."
+        },
+        {
+          "t": "BPE: parallel pre-tokenisation and training on TinyStories",
+          "learn": "Pass: train a 10k vocab on TinyStories in <2 min (multiprocessing), report longest token and compression ratio."
+        },
+        {
+          "t": "Tokenizer encode/decode with streaming encode_iterable",
+          "learn": "Pass: tokenizer tests pass; memory-flat encoding of a 1 GB file."
+        },
+        {
+          "t": "Linear, Embedding, RMSNorm, SwiGLU modules",
+          "learn": "Pass: tests pass using einsum/einops only (no nn.Linear)."
+        },
+        {
+          "t": "RoPE, scaled dot-product attention, causal multi-head attention",
+          "learn": "Pass: RoPE and attention tests pass; explain RoPE as a rotation making q·k depend on relative position."
+        }
+      ]
+    },
+    {
+      "id": "t3-arena-more-a{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "ARENA chapter 1 — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1 exercises: {t}",
+          "learn": "Do exercises before reading solutions; keep a log of what surprised you.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "Function Vectors & Model Steering: extracting a function vector (Todd et al.)",
+          "learn": "Pass: reproduce the antonym-task function vector on GPT-J/nnsight (or the notebook's smaller model) and show zero-shot accuracy lift."
+        },
+        {
+          "t": "Function Vectors & Model Steering: activation steering (steering vectors)",
+          "learn": "Pass: a contrastive steering vector shifts sentiment in ≥7/10 sampled completions."
+        },
+        {
+          "t": "Function Vectors & Model Steering: remote execution with nnsight",
+          "learn": "Pass: one intervention run through nnsight on a model too big for the Mac (or locally on a small one), explained."
+        },
+        {
+          "t": "Balanced Bracket Classifier: model setup and moving backwards from the output",
+          "learn": "Pass: identify the direction in the final residual stream that predicts 'unbalanced'."
+        },
+        {
+          "t": "Balanced Bracket Classifier: total elevation and the anywhere-negative circuit",
+          "learn": "Pass: show which heads/MLPs compute total elevation and 'ever negative', with attribution plots."
+        },
+        {
+          "t": "Balanced Bracket Classifier: adversarial examples from the mechanism",
+          "learn": "Pass: construct ≥3 inputs the model misclassifies, predicted from your understanding of the circuit."
+        }
+      ]
+    },
+    {
+      "id": "t3-dqn-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "DQN — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Mnih et al. 2013 — Playing Atari with Deep Reinforcement Learning (arXiv 1312.5602)",
+          "learn": "Experience replay, target network (2015 Nature version), ε-schedule, frame stacking.",
+          "url": "https://arxiv.org/abs/1312.5602"
+        },
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 2 — Q-learning and DQN exercises",
+          "learn": "Check implementation details after your attempt.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "tabular Q-learning to DQN: replay buffer and target network",
+          "learn": "Pass: DQN solves CartPole-v1 (avg ≥475 over 100 episodes) in a single file."
+        },
+        {
+          "t": "Atari Pong on Kaggle GPU with CleanRL-style wrappers",
+          "learn": "Pass: Pong reaches positive average score (>0) within Kaggle's time budget; wrappers (NoopReset, MaxAndSkip, EpisodicLife, FireReset, WarpFrame) explained in comments."
+        },
+        {
+          "t": "Double DQN and why overestimation happens",
+          "learn": "Pass: plot Q-value estimates vs true returns for DQN vs Double DQN on CartPole and explain the gap."
+        }
+      ]
+    },
+    {
+      "id": "t3-weekly-c{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Weekly arXiv paper {t}: structured read",
+      "outcome": "Pick one new paper from the week (Alignment Forum / transformer-circuits / cs.LG trending) and fill the template: claim, method, strongest evidence, weakest link, one experiment you'd run; ≤300 words, posted to your notes repo.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Keshav — How to Read a Paper (three-pass method)",
+          "learn": "First pass 10 min for category/context/correctness/contributions/clarity; second pass for figures; third only if you'll build on it."
+        }
+      ],
+      "each": [
+        {
+          "t": "9"
+        },
+        {
+          "t": "10"
+        },
+        {
+          "t": "11"
+        },
+        {
+          "t": "12"
+        }
+      ]
+    },
+    {
+      "id": "t3-cs336-b{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Stanford CS336 Assignment 1 (basics) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Stanford CS336 Language Modeling from Scratch (Spring 2025) — Assignment 1",
+          "learn": "Handout + test suite in stanford-cs336/assignment1-basics; lecture videos on YouTube.",
+          "url": "https://stanford-cs336.github.io/spring2025/"
+        },
+        {
+          "type": "tool",
+          "title": "stanford-cs336/assignment1-basics",
+          "learn": "Run uv run pytest for each adapter.",
+          "url": "https://github.com/stanford-cs336/assignment1-basics"
+        }
+      ],
+      "each": [
+        {
+          "t": "full Transformer LM and cross-entropy with log-sum-exp stability",
+          "learn": "Pass: transformer_lm and cross_entropy tests pass."
+        },
+        {
+          "t": "AdamW from scratch, cosine schedule with warmup, gradient clipping",
+          "learn": "Pass: optimiser tests pass; your AdamW matches torch.optim.AdamW on a toy problem."
+        },
+        {
+          "t": "data loader with np.memmap, checkpointing, training script",
+          "learn": "Pass: training script resumes from checkpoint with identical loss curve."
+        },
+        {
+          "t": "experiments on TinyStories (MPS): LR sweep and divergence",
+          "learn": "Pass: LR sweep of ≥5 values, find edge of stability; best model reaches val loss ≤1.6 (or the handout's MPS target)."
+        },
+        {
+          "t": "ablations: no RMSNorm, post-norm, NoPE, SiLU vs SwiGLU",
+          "learn": "Pass: one plot per ablation with a 1-sentence conclusion each."
+        },
+        {
+          "t": "generation: temperature and top-p decoding; write-up",
+          "learn": "Pass: samples coherent TinyStories; writeup.pdf answers the handout's written questions."
+        }
+      ]
+    },
+    {
+      "id": "t3-indtrain-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Reproduce the induction-head phase change in a model you train — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Olsson et al. 2022 — In-context Learning and Induction Heads (small attention-only models section)",
+          "learn": "Training setup and how the phase change is measured.",
+          "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "train 1-layer and 2-layer attention-only models on TinyStories/OpenWebText subset (Colab)",
+          "learn": "Pass: both trained with checkpoints every 50 steps for 3k+ steps."
+        },
+        {
+          "t": "measure ICL score and induction score over checkpoints",
+          "learn": "Pass: 2-layer model shows a loss bump and ICL-score jump; 1-layer does not."
+        },
+        {
+          "t": "align the phase change with prefix-matching heads",
+          "learn": "Pass: induction score of the top head rises in the same window (plot both curves on one axis)."
+        },
+        {
+          "t": "write-up",
+          "learn": "Pass: short post with the three plots and comparison with the paper's Figure for small models."
+        }
+      ]
+    },
+    {
+      "id": "t3-rl-more-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "RL depth — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "{t}",
+          "learn": "Extract the algorithmic idea and the experiment that convinced people.",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "Sutton & Barto Ch 8 Planning and learning (Dyna-Q)",
+          "learn": "Pass: implement Dyna-Q on the Dyna maze (Example 8.1) and reproduce the planning-steps comparison plot.",
+          "url": "http://incompleteideas.net/book/the-book-2nd.html"
+        },
+        {
+          "t": "Schulman et al. 2015 — Trust Region Policy Optimization",
+          "learn": "Pass: explain the KL trust region, the surrogate objective and why PPO replaced the conjugate-gradient machinery.",
+          "url": "https://arxiv.org/abs/1502.05477"
+        },
+        {
+          "t": "Haarnoja et al. 2018 — Soft Actor-Critic",
+          "learn": "Pass: write the soft Bellman backup and the automatic temperature tuning loss; run CleanRL sac_continuous_action on HalfCheetah for 300k steps on Mac CPU.",
+          "url": "https://arxiv.org/abs/1801.01290"
+        },
+        {
+          "t": "Hafner et al. — DreamerV3 (Mastering Diverse Domains through World Models)",
+          "learn": "Pass: diagram world model (RSSM), actor and critic trained in imagination; list the robustness tricks (symlog, free bits)."
+        },
+        {
+          "t": "Silver et al. — AlphaZero and Schrittwieser et al. — MuZero",
+          "learn": "Pass: explain MCTS with a learned policy/value prior and what MuZero learns instead of the rules."
+        },
+        {
+          "t": "Spinning Up — 'Spinning Up as a Deep RL Researcher' essay",
+          "learn": "Pass: write your own 5-point checklist for RL debugging (seeds, sanity envs, logging, hyperparameter sensitivity) from it.",
+          "url": "https://spinningup.openai.com/"
+        }
+      ]
+    },
+    {
+      "id": "t3-quick-b{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Mini research sprint {t} (one session, one question)",
+      "outcome": "In one session, answer one tiny interp/RL question (e.g. 'does head X in GPT-2 small also do Y on dataset Z?') with one figure and a 3-sentence conclusion committed to your notes repo.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 200 Concrete Open Problems in Mechanistic Interpretability (LessWrong sequence)",
+          "learn": "Choose problems tagged as starter-level; scope down until it fits 45 minutes."
+        }
+      ],
+      "each": [
+        {
+          "t": "5"
+        },
+        {
+          "t": "6"
+        },
+        {
+          "t": "7"
+        },
+        {
+          "t": "8"
+        }
+      ]
+    },
+    {
+      "id": "t3-interp-papers-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Interp paper club: {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "{t}",
+          "learn": "Extract method, key result, and one replicable claim.",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "Olah et al. 2020 — Zoom In: An Introduction to Circuits (Distill)",
+          "learn": "Pass: state the three speculative claims (features, circuits, universality) and give the curve-detector example.",
+          "url": "https://distill.pub/2020/circuits/zoom-in/"
+        },
+        {
+          "t": "Templeton et al. 2024 — Scaling Monosemanticity",
+          "learn": "Pass: summarise feature splitting with dictionary size, the Golden Gate feature steering demo, and safety-relevant features found.",
+          "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+        },
+        {
+          "t": "Marks et al. 2024 — Sparse Feature Circuits",
+          "learn": "Pass: explain how SAE features + attribution patching give circuits, and the SHIFT debiasing result."
+        },
+        {
+          "t": "Arditi et al. 2024 — Refusal in Language Models Is Mediated by a Single Direction",
+          "learn": "Pass: reproduce the difference-in-means refusal direction on a small chat model (e.g. Qwen2.5-0.5B-Instruct) and ablate it on 10 harmless/harmful prompts."
+        },
+        {
+          "t": "Zou et al. 2023 — Representation Engineering",
+          "learn": "Pass: contrast RepE reading vectors with linear probes and steering in ≤8 sentences."
+        },
+        {
+          "t": "Lindsey et al. 2025 — On the Biology of a Large Language Model (attribution graphs)",
+          "learn": "Pass: explain cross-layer transcoders, the replacement model, and one case study (multi-step reasoning or planning in poems).",
+          "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+        },
+        {
+          "t": "Bills et al. 2023 — Language models can explain neurons in language models",
+          "learn": "Pass: describe the explain–simulate–score loop and why scores are low; relate to auto-interp in SAELens."
+        },
+        {
+          "t": "Conmy et al. 2023 — Towards Automated Circuit Discovery (ACDC)",
+          "learn": "Pass: run or read ACDC on IOI/docstring and compare the circuit to your manual IOI result."
+        }
+      ]
+    },
+    {
+      "id": "t3-arena-more-b{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "ARENA chapter 1 — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 1 exercises: {t}",
+          "learn": "Do exercises before reading solutions; keep a log of what surprised you.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "OthelloGPT: model, board state probes (Li et al. / Nanda's linear probe)",
+          "learn": "Pass: linear probe for mine/theirs/empty reaches ≥90% accuracy on a middle layer."
+        },
+        {
+          "t": "OthelloGPT: probe-based interventions on the residual stream",
+          "learn": "Pass: flipping a square's probe direction changes predicted legal moves as expected in ≥3 examples."
+        },
+        {
+          "t": "OthelloGPT: neuron interpretability with probes",
+          "learn": "Pass: find one neuron whose output weights align with a board-state pattern and plot its activation."
+        },
+        {
+          "t": "OthelloGPT: training a probe from scratch and a write-up",
+          "learn": "Pass: 1-page note on what 'emergent world model' means here and its limits."
+        }
+      ]
+    },
+    {
+      "id": "t3-arena-ppo-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 50,
+      "title": "ARENA chapter 2 — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 2 (Reinforcement Learning)",
+          "learn": "Compare against your own from-scratch PPO.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "each": [
+        {
+          "t": "PPO on Atari Breakout (Kaggle GPU) with shared CNN trunk",
+          "learn": "Pass: Breakout episodic return >30 within Kaggle's time budget."
+        },
+        {
+          "t": "PPO on MuJoCo with reward shaping exercise",
+          "learn": "Pass: shaped-reward variant (e.g. CartPole spin or Hopper speed) learns the intended behaviour, recorded as a video."
+        }
+      ]
+    },
+    {
+      "id": "t3-rlhf-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Post-training: RLHF/GRPO on small LMs — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Ouyang et al. 2022 — Training language models to follow instructions with human feedback (InstructGPT, arXiv 2203.02155)",
+          "learn": "SFT → reward model → PPO with KL penalty; Figure 2.",
+          "url": "https://arxiv.org/abs/2203.02155"
+        },
+        {
+          "type": "paper",
+          "title": "Rafailov et al. 2023 — Direct Preference Optimization (arXiv 2305.18290)",
+          "learn": "The DPO loss derived from the KL-constrained RL objective.",
+          "url": "https://arxiv.org/abs/2305.18290"
+        }
+      ],
+      "each": [
+        {
+          "t": "ARENA RLHF exercise: PPO on GPT-2 with a toy reward (e.g. reward periods)",
+          "learn": "Pass: reward rises while KL to the reference stays bounded; you can say what the KL coefficient trades off."
+        },
+        {
+          "t": "derive and implement DPO",
+          "learn": "Pass: derive the DPO loss on paper from the Bradley–Terry model; implement it and fine-tune a small model (e.g. Qwen2.5-0.5B on Colab) on 1k preference pairs with rising implicit reward margin."
+        },
+        {
+          "t": "GRPO on a verifiable task (CS336 assignment 5 style, GSM8K subset)",
+          "learn": "Pass: group-relative advantages implemented; accuracy on 200 held-out GSM8K problems improves over the SFT/base model."
+        }
+      ]
+    },
+    {
+      "id": "t3-paper-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Paper club: {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "{t}",
+          "learn": "Extract the stated result and reproduce one number in a notebook.",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "Kaplan et al. 2020 — Scaling Laws for Neural Language Models",
+          "learn": "Pass: fit L(N) = (N_c/N)^α to 5 of your own TinyStories runs (different sizes) and report your α vs the paper's ≈0.076.",
+          "url": "https://arxiv.org/abs/2001.08361"
+        },
+        {
+          "t": "Hoffmann et al. 2022 — Training Compute-Optimal LLMs (Chinchilla)",
+          "learn": "Pass: compute the compute-optimal N and D for 1e21 FLOPs with C≈6ND and D≈20N; explain why Kaplan's conclusion differed (LR schedule).",
+          "url": "https://arxiv.org/abs/2203.15556"
+        },
+        {
+          "t": "Brown et al. 2020 — Language Models are Few-Shot Learners (GPT-3)",
+          "learn": "Pass: reproduce GPT-3 175B parameter count from Table 2.1 hyperparameters (12·n_layer·d_model² approximation).",
+          "url": "https://arxiv.org/abs/2005.14165"
+        },
+        {
+          "t": "Hu et al. 2021 — LoRA",
+          "learn": "Pass: implement a LoRA Linear wrapper; fine-tune a small model with mlx-lm or PEFT on Mac and report trainable-parameter fraction.",
+          "url": "https://arxiv.org/abs/2106.09685"
+        },
+        {
+          "t": "Dao et al. 2022 — FlashAttention",
+          "learn": "Pass: compute HBM reads/writes for naive vs tiled attention for N=4096, d=64 and explain online softmax with a 10-line NumPy demo matching softmax exactly.",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "t": "Radford et al. 2019 — Language Models are Unsupervised Multitask Learners (GPT-2)",
+          "learn": "Pass: list the architecture changes from GPT-1 (pre-LN, final LN, init scaling, 1024 context) and the WebText filtering heuristic."
+        },
+        {
+          "t": "Touvron et al. 2023 — LLaMA / Llama 2 architecture choices",
+          "learn": "Pass: table of RMSNorm, SwiGLU, RoPE, GQA with the motivation for each; match your CS336 implementation to it.",
+          "url": "https://arxiv.org/abs/2302.13971"
+        },
+        {
+          "t": "Bai et al. 2022 — Constitutional AI",
+          "learn": "Pass: diagram the SL-CAI and RL-CAI stages and explain RLAIF vs RLHF in ≤6 sentences.",
+          "url": "https://arxiv.org/abs/2212.08073"
+        }
+      ]
+    },
+    {
+      "id": "t3-weekly-d{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Weekly arXiv paper {t}: structured read",
+      "outcome": "Pick one new paper from the week (Alignment Forum / transformer-circuits / cs.LG trending) and fill the template: claim, method, strongest evidence, weakest link, one experiment you'd run; ≤300 words, posted to your notes repo.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Keshav — How to Read a Paper (three-pass method)",
+          "learn": "First pass 10 min for category/context/correctness/contributions/clarity; second pass for figures; third only if you'll build on it."
+        }
+      ],
+      "each": [
+        {
+          "t": "13"
+        },
+        {
+          "t": "14"
+        },
+        {
+          "t": "15"
+        },
+        {
+          "t": "16"
+        }
+      ]
+    },
+    {
+      "id": "t3-evals-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "LLM evals with Inspect — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "UK AISI Inspect",
+          "learn": "Task, dataset, solver, scorer abstractions; running against API and local models.",
+          "url": "https://inspect.aisi.org.uk/"
+        },
+        {
+          "type": "course",
+          "title": "ARENA 3.0 chapter 3 — LLM Evaluations",
+          "learn": "Threat-model-first eval design; dataset generation with LLMs; running evals with Inspect.",
+          "url": "https://github.com/callummcdougall/ARENA_3.0"
+        }
+      ],
+      "cost": 0,
+      "each": [
+        {
+          "t": "design: threat model and a 50-item MCQ dataset",
+          "learn": "Pass: a written spec of what the eval measures and 50 items, 10 hand-written, 40 model-generated and filtered with a rubric."
+        },
+        {
+          "t": "run on two models and analyse",
+          "learn": "Pass: Inspect log for two models (one local via MLX/Ollama, one cheap API ≤$3), with accuracy, CI and 5 failure examples in a short report."
+        }
+      ]
+    },
+    {
+      "id": "t3-quick-c{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Mini research sprint {t} (one session, one question)",
+      "outcome": "In one session, answer one tiny interp/RL question (e.g. 'does head X in GPT-2 small also do Y on dataset Z?') with one figure and a 3-sentence conclusion committed to your notes repo.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 200 Concrete Open Problems in Mechanistic Interpretability (LessWrong sequence)",
+          "learn": "Choose problems tagged as starter-level; scope down until it fits 45 minutes."
+        }
+      ],
+      "each": [
+        {
+          "t": "9"
+        },
+        {
+          "t": "10"
+        },
+        {
+          "t": "11"
+        },
+        {
+          "t": "12"
+        }
+      ]
+    },
+    {
+      "id": "t3-milestone",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "title": "Tier 3 proof: reproduce a published interpretability or RL result",
+      "outcome": "A public repo + write-up reproducing ≥3 headline figures of one published result — Nanda et al. 2023 grokking (Fourier key frequencies, ablations, restricted/excluded-loss phases), or Toy Models of Superposition (sparsity sweep, phase diagram, dimensions-per-feature plot), or PPO on 2 MuJoCo envs within CleanRL's seed range — runnable with one command from a clean clone, with a discrepancy section. One outside person (Slack/Discord/LessWrong commenter) confirms they ran it or that the figures match.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Public repo + blog/LessWrong post",
+          "learn": "Reproducibility and honest comparison are the proof."
+        }
+      ],
+      "grants": 3
+    },
+    {
+      "id": "t4-brrr",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Making Deep Learning Go Brrrr From First Principles (Horace He)",
+      "outcome": "Classify 5 ops (matmul 4096², LayerNorm, GELU, softmax, attention at T=2048) as compute-, memory-bandwidth- or overhead-bound using arithmetic intensity, and verify two with torch.profiler on a Kaggle GPU.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Horace He — Making Deep Learning Go Brrrr From First Principles",
+          "learn": "Compute vs memory bandwidth vs overhead; operator fusion; why elementwise ops are memory-bound.",
+          "url": "https://horace.io/brrr_intro.html"
+        }
+      ]
+    },
+    {
+      "id": "t4-mr-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Modern Robotics (Lynch & Park) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Modern Robotics: Mechanics, Planning, and Control (free PDF + Coursera videos)",
+          "learn": "Read the chapter and watch its short videos; use the modern_robotics Python library to check answers.",
+          "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 2 Configuration space: DOF, Grübler's formula, task space",
+          "learn": "Pass: compute DOF of a 5-bar linkage and the SO-101 arm with Grübler's formula."
+        },
+        {
+          "t": "Ch 3 Rigid-body motions: SO(3), SE(3), exponential coordinates, twists",
+          "learn": "Pass: implement MatrixExp3/MatrixLog3 yourself and match the library on 5 random rotations."
+        },
+        {
+          "t": "Ch 4 Forward kinematics: product of exponentials",
+          "learn": "Pass: write the screw axes and M for a 5-DOF arm (SO-101 dimensions) and match MuJoCo's site pose to 1 mm."
+        }
+      ]
+    },
+    {
+      "id": "t4-so101-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Real robot: SO-101 arm with LeRobot — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "kit",
+          "title": "SO-ARM100/SO-101 open-source arm (leader + follower), Feetech STS3215 servos, 2 bus-servo driver boards",
+          "learn": "BOM, 3D-print files and assembly videos in the repo; LeRobot's SO-101 docs for calibration/teleop/recording.",
+          "url": "https://github.com/TheRobotStudio/SO-ARM100"
+        },
+        {
+          "type": "tool",
+          "title": "LeRobot SO-101 tutorial",
+          "learn": "Motor ID setup, calibration, teleoperation, record, train, evaluate commands.",
+          "url": "https://github.com/huggingface/lerobot"
+        }
+      ],
+      "each": [
+        {
+          "t": "order parts",
+          "learn": "Pass: order a leader+follower servo kit (Seeed/WowRobo/AliExpress) and printed parts — print at a Kyoto makerspace or JLC3DP; total ≤$230; use the Android phone as a USB/IP webcam (no camera purchase).",
+          "cost": 230
+        }
+      ]
+    },
+    {
+      "id": "t4-scaling-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "How to Scale Your Model (DeepMind scaling book) — {t}",
+      "outcome": "Do the chapter's worked problems at the end before reading answers; ≥70% correct.",
+      "items": [
+        {
+          "type": "book",
+          "title": "How To Scale Your Model — {t}",
+          "learn": "{learn}",
+          "url": "https://jax-ml.github.io/scaling-book/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Rooflines",
+          "learn": "Arithmetic intensity, the roofline plot, when a matmul becomes compute-bound (batch ≳ peak FLOPs / bandwidth)."
+        },
+        {
+          "t": "How to think about TPUs/GPUs (hardware chapter)",
+          "learn": "HBM vs VMEM/SRAM, systolic arrays vs tensor cores, ICI/NVLink bandwidth numbers to memorise."
+        },
+        {
+          "t": "Sharded matrices and how to multiply them",
+          "learn": "Notation A[I_X, J]; all-gather, reduce-scatter, all-reduce costs; which collective each sharded matmul needs."
+        },
+        {
+          "t": "All the transformer math you need",
+          "learn": "FLOPs and parameter counts per layer, KV-cache size, attention FLOPs vs MLP FLOPs."
+        }
+      ]
+    },
+    {
+      "id": "t4-mujoco-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "MuJoCo hands-on — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "MuJoCo Python bindings + documentation (Overview, Modeling/MJCF, Python)",
+          "learn": "mjModel vs mjData, mj_step, actuators, sensors, the passive viewer on macOS (mjpython).",
+          "url": "https://mujoco.readthedocs.io/"
+        },
+        {
+          "type": "tool",
+          "title": "MuJoCo Menagerie (robot models incl. SO-ARM100)",
+          "learn": "Ready-made MJCF models.",
+          "url": "https://github.com/google-deepmind/mujoco_menagerie"
+        }
+      ],
+      "each": [
+        {
+          "t": "MJCF basics: build a 2-link arm from scratch",
+          "learn": "Pass: your XML loads, joints/actuators/sites defined; gravity-compensated arm holds pose."
+        },
+        {
+          "t": "load SO-ARM100 from Menagerie, drive joints with position actuators",
+          "learn": "Pass: scripted pick of a cube by hand-coded waypoints + your IK succeeds in sim."
+        },
+        {
+          "t": "rendering and cameras for vision policies",
+          "learn": "Pass: offscreen renderer produces 96×96 wrist and top camera images at ≥100 fps."
+        }
+      ]
+    },
+    {
+      "id": "t4-gpupuzzles-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "GPU programming puzzles — {t}",
+      "outcome": "All puzzles in the range pass their tests in the notebook (Colab GPU).",
+      "items": [
+        {
+          "type": "problem",
+          "title": "{t}",
+          "learn": "{learn}",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "srush/GPU-Puzzles 1–7 (map, zip, guards, 2-D blocks, broadcast)",
+          "learn": "Thread/block indexing and guards in Numba CUDA.",
+          "url": "https://github.com/srush/GPU-Puzzles"
+        },
+        {
+          "t": "srush/GPU-Puzzles 8–14 (shared memory, pooling, dot product, 1-D conv, prefix sum, axis sum, matmul)",
+          "learn": "Shared-memory tiling and syncthreads; why tiled matmul cuts global memory reads.",
+          "url": "https://github.com/srush/GPU-Puzzles"
+        }
+      ]
+    },
+    {
+      "id": "t4-so101-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Real robot: SO-101 arm with LeRobot — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "kit",
+          "title": "SO-ARM100/SO-101 open-source arm (leader + follower), Feetech STS3215 servos, 2 bus-servo driver boards",
+          "learn": "BOM, 3D-print files and assembly videos in the repo; LeRobot's SO-101 docs for calibration/teleop/recording.",
+          "url": "https://github.com/TheRobotStudio/SO-ARM100"
+        },
+        {
+          "type": "tool",
+          "title": "LeRobot SO-101 tutorial",
+          "learn": "Motor ID setup, calibration, teleoperation, record, train, evaluate commands.",
+          "url": "https://github.com/huggingface/lerobot"
+        }
+      ],
+      "each": [
+        {
+          "t": "set motor IDs and assemble the follower arm",
+          "learn": "Pass: all 6 servos respond; follower assembled per the video with cable routing that allows full range."
+        },
+        {
+          "t": "assemble the leader arm",
+          "learn": "Pass: leader assembled with the gear-reduced servos specified for it; joints move freely."
+        },
+        {
+          "t": "calibrate both arms and teleoperate",
+          "learn": "Pass: follower tracks the leader smoothly for 2 minutes with no jitter or over-current errors."
+        }
+      ]
+    },
+    {
+      "id": "t4-mr-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Modern Robotics (Lynch & Park) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Modern Robotics: Mechanics, Planning, and Control (free PDF + Coursera videos)",
+          "learn": "Read the chapter and watch its short videos; use the modern_robotics Python library to check answers.",
+          "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 5 Velocity kinematics: space and body Jacobians, singularities",
+          "learn": "Pass: numeric Jacobian vs analytic body Jacobian agree; find a singular configuration of your arm."
+        },
+        {
+          "t": "Ch 6 Inverse kinematics: Newton–Raphson numerical IK",
+          "learn": "Pass: IK reaches 20 random reachable targets within 1 mm in MuJoCo."
+        },
+        {
+          "t": "Ch 11 Robot control: PD, computed torque, task-space control (§11.1–11.4)",
+          "learn": "Pass: tune a joint PD controller in MuJoCo with step-response overshoot <10%."
+        }
+      ]
+    },
+    {
+      "id": "t4-mlcode-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "ML coding-interview drill {t}",
+      "outcome": "Implement the drill's target from a blank file in ≤35 min with a correctness test passing; log time and bugs.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Rotate through: multi-head attention with mask; LayerNorm fwd+bwd in NumPy; BPE merge loop; k-means; beam search; top-p sampling; Adam step; conv2d naive; KV-cache decode loop; logistic regression with SGD",
+          "learn": "Speed and correctness under time — the format used by research-engineer interviews."
+        }
+      ],
+      "each": [
+        {
+          "t": "1"
+        },
+        {
+          "t": "2"
+        },
+        {
+          "t": "3"
+        },
+        {
+          "t": "4"
+        }
+      ]
+    },
+    {
+      "id": "t4-scaling-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "How to Scale Your Model (DeepMind scaling book) — {t}",
+      "outcome": "Do the chapter's worked problems at the end before reading answers; ≥70% correct.",
+      "items": [
+        {
+          "type": "book",
+          "title": "How To Scale Your Model — {t}",
+          "learn": "{learn}",
+          "url": "https://jax-ml.github.io/scaling-book/"
+        }
+      ],
+      "each": [
+        {
+          "t": "How to parallelise a transformer for training",
+          "learn": "Data, FSDP/ZeRO, tensor and pipeline parallelism; when each becomes communication-bound."
+        },
+        {
+          "t": "Training LLaMA 3 on TPUs (worked example)",
+          "learn": "Choose a sharding for a 70B model and estimate step time and MFU."
+        },
+        {
+          "t": "All about transformer inference",
+          "learn": "Prefill vs decode, memory-bound decode, batching, KV-cache sharding, latency vs throughput."
+        }
+      ]
+    },
+    {
+      "id": "t4-mujoco-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "MuJoCo hands-on — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "MuJoCo Python bindings + documentation (Overview, Modeling/MJCF, Python)",
+          "learn": "mjModel vs mjData, mj_step, actuators, sensors, the passive viewer on macOS (mjpython).",
+          "url": "https://mujoco.readthedocs.io/"
+        },
+        {
+          "type": "tool",
+          "title": "MuJoCo Menagerie (robot models incl. SO-ARM100)",
+          "learn": "Ready-made MJCF models.",
+          "url": "https://github.com/google-deepmind/mujoco_menagerie"
+        }
+      ],
+      "each": [
+        {
+          "t": "Gymnasium env wrapper for your SO-ARM reach/push task",
+          "learn": "Pass: env passes gymnasium.utils.env_checker; random policy runs."
+        },
+        {
+          "t": "train SAC (CleanRL or Stable-Baselines3) on your reach task",
+          "learn": "Pass: ≥90% reach success in sim over 100 episodes."
+        },
+        {
+          "t": "domain randomisation: masses, friction, damping, camera pose, lighting",
+          "learn": "Pass: policy trained with randomisation keeps ≥80% success on a held-out perturbed sim; read Tobin et al. 2017 Domain Randomization for Sim-to-Real Transfer."
+        }
+      ]
+    },
+    {
+      "id": "t4-gpupuzzles-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "GPU programming puzzles — {t}",
+      "outcome": "All puzzles in the range pass their tests in the notebook (Colab GPU).",
+      "items": [
+        {
+          "type": "problem",
+          "title": "{t}",
+          "learn": "{learn}",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "srush/Triton-Puzzles 1–6",
+          "learn": "Triton block programming model: tl.load/store with masks, program_id, broadcasting.",
+          "url": "https://github.com/srush/Triton-Puzzles"
+        },
+        {
+          "t": "srush/Triton-Puzzles 7–12 (long sum, softmax, flash attention, conv, matmul, quantised matmul)",
+          "learn": "Online softmax in Triton; block-level flash attention.",
+          "url": "https://github.com/srush/Triton-Puzzles"
+        }
+      ]
+    },
+    {
+      "id": "t4-il-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Imitation learning for manipulation — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "{t}",
+          "learn": "Read method + experiments; extract the trick that makes it work on cheap hardware."
+        }
+      ],
+      "each": [
+        {
+          "t": "Ross, Gordon, Bagnell 2011 — DAgger (A Reduction of Imitation Learning…)",
+          "learn": "Pass: implement BC and DAgger on your MuJoCo reach task with a scripted expert; plot compounding error for BC vs DAgger."
+        },
+        {
+          "t": "Zhao et al. 2023 — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ACT)",
+          "learn": "Pass: explain action chunking, temporal ensembling and the CVAE objective; why chunking reduces compounding error."
+        },
+        {
+          "t": "Chi et al. 2023 — Diffusion Policy",
+          "learn": "Pass: explain DDPM denoising over action sequences, receding-horizon control, and why it handles multimodal demos better than MSE BC."
+        },
+        {
+          "t": "Black et al. 2024 — π0 / or Octo / OpenVLA (pick one VLA)",
+          "learn": "Pass: one-page summary: data mix, action head, fine-tuning recipe, and whether it fits a free Colab GPU."
+        }
+      ]
+    },
+    {
+      "id": "t4-ext-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Extend a paper, release code others use — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 200 Concrete Open Problems in Mechanistic Interpretability (LessWrong sequence)",
+          "learn": "Choose a problem marked approachable that builds on your tier-3 reproduction (grokking/superposition/SAEs)."
+        },
+        {
+          "type": "tool",
+          "title": "TransformerLens / SAELens / nnsight",
+          "learn": "Build on the community stack so others can use your code.",
+          "url": "https://github.com/TransformerLensOrg/TransformerLens"
+        }
+      ],
+      "each": [
+        {
+          "t": "choose the extension and write a 1-page plan",
+          "learn": "Pass: question, hypothesis, minimal experiment, what figure would change your mind; posted to a mentor or the OSMI Slack for feedback."
+        },
+        {
+          "t": "sprint 1: minimal experiment",
+          "learn": "Pass: first figure answering the question at smallest scale."
+        },
+        {
+          "t": "sprint 2: controls and baselines",
+          "learn": "Pass: at least one control experiment that could have falsified the result."
+        }
+      ]
+    },
+    {
+      "id": "t4-lerobot-sim-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "LeRobot in simulation — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "huggingface/lerobot (docs + examples)",
+          "learn": "LeRobotDataset format, policies (ACT, Diffusion, SmolVLA), train/eval scripts.",
+          "url": "https://github.com/huggingface/lerobot"
+        }
+      ],
+      "each": [
+        {
+          "t": "install, visualise lerobot/pusht and aloha sim datasets",
+          "learn": "Pass: visualize_dataset shows episodes; explain the dataset's observation/action keys and fps."
+        },
+        {
+          "t": "train Diffusion Policy on PushT (Colab/Kaggle GPU)",
+          "learn": "Pass: eval success rate within 10 points of the model card's reported value."
+        },
+        {
+          "t": "train ACT on gym-aloha transfer-cube sim",
+          "learn": "Pass: success ≥60% over 50 eval episodes."
+        },
+        {
+          "t": "convert your MuJoCo SO-ARM scripted demos into a LeRobotDataset and train ACT",
+          "learn": "Pass: 50 scripted demos → ACT policy ≥70% success in your sim task."
+        }
+      ]
+    },
+    {
+      "id": "t4-cs336a2-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "CS336 Assignment 2 (systems) on Colab GPU — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Stanford CS336 Assignment 2: Systems",
+          "learn": "Handout and tests in stanford-cs336/assignment2-systems.",
+          "url": "https://stanford-cs336.github.io/spring2025/"
+        }
+      ],
+      "each": [
+        {
+          "t": "benchmarking and profiling your A1 model (timeit, nsys/torch.profiler, mixed precision)",
+          "learn": "Pass: table of forward/backward time per size; identify the dominant kernels."
+        },
+        {
+          "t": "FlashAttention-2 forward in pure PyTorch (tiled, online softmax)",
+          "learn": "Pass: matches reference attention to 1e-3 in tests."
+        },
+        {
+          "t": "FlashAttention-2 forward kernel in Triton",
+          "learn": "Pass: Triton test passes and beats the PyTorch naive version at T≥1024."
+        },
+        {
+          "t": "FlashAttention-2 backward (recompute strategy)",
+          "learn": "Pass: gradient tests pass (Triton or torch.compile'd PyTorch backward)."
+        },
+        {
+          "t": "distributed data parallel with torch.distributed (gloo on CPU, 2–4 processes)",
+          "learn": "Pass: naive DDP and bucketed overlapped DDP produce identical weights to single-process training."
+        }
+      ]
+    },
+    {
+      "id": "t4-so101-c{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Real robot: SO-101 arm with LeRobot — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "kit",
+          "title": "SO-ARM100/SO-101 open-source arm (leader + follower), Feetech STS3215 servos, 2 bus-servo driver boards",
+          "learn": "BOM, 3D-print files and assembly videos in the repo; LeRobot's SO-101 docs for calibration/teleop/recording.",
+          "url": "https://github.com/TheRobotStudio/SO-ARM100"
+        },
+        {
+          "type": "tool",
+          "title": "LeRobot SO-101 tutorial",
+          "learn": "Motor ID setup, calibration, teleoperation, record, train, evaluate commands.",
+          "url": "https://github.com/huggingface/lerobot"
+        }
+      ],
+      "each": [
+        {
+          "t": "camera setup and dataset recording rig",
+          "learn": "Pass: phone camera + fixed top view streaming at 30 fps into lerobot record; a 3-episode test dataset uploaded to your HF account."
+        },
+        {
+          "t": "record 50 pick-and-place episodes (cube → bowl, randomised start)",
+          "learn": "Pass: 50 clean episodes recorded; positions span a 20×20 cm area; bad episodes deleted."
+        },
+        {
+          "t": "train ACT on Colab/Kaggle GPU",
+          "learn": "Pass: training loss converges; checkpoint pushed to the HF Hub."
+        },
+        {
+          "t": "evaluate 20 trials on the Mac",
+          "learn": "Pass: success rate recorded with video; failure modes tallied (grasp miss, drop, wrong place)."
+        }
+      ]
+    },
+    {
+      "id": "t4-ext-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Extend a paper, release code others use — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 200 Concrete Open Problems in Mechanistic Interpretability (LessWrong sequence)",
+          "learn": "Choose a problem marked approachable that builds on your tier-3 reproduction (grokking/superposition/SAEs)."
+        },
+        {
+          "type": "tool",
+          "title": "TransformerLens / SAELens / nnsight",
+          "learn": "Build on the community stack so others can use your code.",
+          "url": "https://github.com/TransformerLensOrg/TransformerLens"
+        }
+      ],
+      "each": [
+        {
+          "t": "sprint 3: scale up (more seeds / bigger model)",
+          "learn": "Pass: result holds across ≥3 seeds or 2 model sizes, or is documented as not holding."
+        },
+        {
+          "t": "sprint 4: surprising-result follow-up",
+          "learn": "Pass: one follow-up experiment chosen from what sprint 3 revealed."
+        },
+        {
+          "t": "package: pip-installable library with tests and type hints",
+          "learn": "Pass: pip install from GitHub works; CI runs pytest on push."
+        }
+      ]
+    },
+    {
+      "id": "t4-llmc",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "Read llm.c: layernorm and attention forward/backward in plain C",
+      "outcome": "Hand-derive layernorm backward and confirm it equals layernorm_backward in train_gpt2.c line by line; compile train_gpt2.c on the Mac and run its tiny-shakespeare steps.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "karpathy/llm.c — train_gpt2.c and doc/layernorm/layernorm.md",
+          "learn": "Memory layout (B,T,C), why llm.c caches mean and rstd, and how the C mirrors PyTorch reference.",
+          "url": "https://github.com/karpathy/llm.c"
+        }
+      ]
+    },
+    {
+      "id": "t4-genesis",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Genesis simulator on Apple Silicon (Metal backend): parallel envs",
+      "outcome": "Run Genesis' Franka or Go2 locomotion example with ≥1000 parallel envs on the Mac GPU backend and log steps/sec vs MuJoCo CPU for your reach task. (Isaac Sim/Lab needs NVIDIA — skipped on purpose.)",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Genesis-Embodied-AI/Genesis",
+          "learn": "gs.init(backend=gs.metal); batched scenes; where it is faster than MuJoCo and where less mature.",
+          "url": "https://github.com/Genesis-Embodied-AI/Genesis"
+        }
+      ]
+    },
+    {
+      "id": "t4-manip-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "MIT 6.4210 Robotic Manipulation (Tedrake, free online text) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Russ Tedrake — Robotic Manipulation: Perception, Planning, and Control (course notes)",
+          "learn": "Read the chapter and run its Deepnote/Colab examples (Drake).",
+          "url": "https://manipulation.csail.mit.edu/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Basic Pick and Place: spatial algebra, kinematic frames, differential IK",
+          "learn": "Pass: implement differential IK with a pseudo-inverse Jacobian in MuJoCo for your SO-ARM model and explain joint-limit/singularity handling."
+        },
+        {
+          "t": "Geometric Pose Estimation: point clouds and ICP",
+          "learn": "Pass: implement point-to-point ICP in NumPy aligning a cube model to a noisy synthetic depth point cloud (<5 mm error)."
+        },
+        {
+          "t": "Motion planning: RRT and trajectory optimisation",
+          "learn": "Pass: RRT in a 2-D configuration space with obstacles finds a path in <1 s; smooth it with shortcutting."
+        }
+      ]
+    },
+    {
+      "id": "t4-so101-d{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Real robot: SO-101 arm with LeRobot — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "kit",
+          "title": "SO-ARM100/SO-101 open-source arm (leader + follower), Feetech STS3215 servos, 2 bus-servo driver boards",
+          "learn": "BOM, 3D-print files and assembly videos in the repo; LeRobot's SO-101 docs for calibration/teleop/recording.",
+          "url": "https://github.com/TheRobotStudio/SO-ARM100"
+        },
+        {
+          "type": "tool",
+          "title": "LeRobot SO-101 tutorial",
+          "learn": "Motor ID setup, calibration, teleoperation, record, train, evaluate commands.",
+          "url": "https://github.com/huggingface/lerobot"
+        }
+      ],
+      "each": [
+        {
+          "t": "iterate: more data at failure positions, augmentation, chunk size",
+          "learn": "Pass: second policy improves success over the first on the same 20 test positions."
+        },
+        {
+          "t": "try SmolVLA or Diffusion Policy on the same data",
+          "learn": "Pass: comparison table ACT vs second policy, same 20 positions."
+        },
+        {
+          "t": "robustness: lighting change, distractor objects, new cube colour",
+          "learn": "Pass: success under each perturbation reported (5 trials each)."
+        },
+        {
+          "t": "release dataset, policy and write-up",
+          "learn": "Pass: HF dataset + model card + blog/video showing ≥70% success over 20 randomised trials."
+        }
+      ]
+    },
+    {
+      "id": "t4-mlcode-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "ML coding-interview drill {t}",
+      "outcome": "Implement the drill's target from a blank file in ≤35 min with a correctness test passing; log time and bugs.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Rotate through: multi-head attention with mask; LayerNorm fwd+bwd in NumPy; BPE merge loop; k-means; beam search; top-p sampling; Adam step; conv2d naive; KV-cache decode loop; logistic regression with SGD",
+          "learn": "Speed and correctness under time — the format used by research-engineer interviews."
+        }
+      ],
+      "each": [
+        {
+          "t": "5"
+        },
+        {
+          "t": "6"
+        },
+        {
+          "t": "7"
+        },
+        {
+          "t": "8"
+        }
+      ]
+    },
+    {
+      "id": "t4-infer-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Build a mini LLM inference engine — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Kwon et al. 2023 — Efficient Memory Management for LLM Serving with PagedAttention (vLLM)",
+          "learn": "Paged KV cache blocks, block tables, continuous batching.",
+          "url": "https://arxiv.org/abs/2309.06180"
+        },
+        {
+          "type": "paper",
+          "title": "Leviathan et al. 2023 — Fast Inference from Transformers via Speculative Decoding",
+          "learn": "Draft-then-verify with rejection sampling that preserves the target distribution.",
+          "url": "https://arxiv.org/abs/2211.17192"
+        }
+      ],
+      "each": [
+        {
+          "t": "KV cache for your GPT and prefill/decode split",
+          "learn": "Pass: decode cost per token flat in sequence length; outputs identical to no-cache generation."
+        },
+        {
+          "t": "paged KV cache with a block table",
+          "learn": "Pass: 8 concurrent sequences of different lengths share a fixed block pool with zero fragmentation beyond one block each."
+        },
+        {
+          "t": "continuous batching scheduler",
+          "learn": "Pass: throughput (tokens/s) vs static batching measured on a synthetic arrival trace."
+        }
+      ]
+    },
+    {
+      "id": "t4-ext-c{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Extend a paper, release code others use — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 200 Concrete Open Problems in Mechanistic Interpretability (LessWrong sequence)",
+          "learn": "Choose a problem marked approachable that builds on your tier-3 reproduction (grokking/superposition/SAEs)."
+        },
+        {
+          "type": "tool",
+          "title": "TransformerLens / SAELens / nnsight",
+          "learn": "Build on the community stack so others can use your code.",
+          "url": "https://github.com/TransformerLensOrg/TransformerLens"
+        }
+      ],
+      "each": [
+        {
+          "t": "docs and a Colab demo notebook",
+          "learn": "Pass: README quickstart in ≤10 lines + Colab that runs top to bottom on free GPU."
+        },
+        {
+          "t": "write-up on LessWrong / Alignment Forum / blog",
+          "learn": "Pass: post with figures, limitations and the library link published."
+        },
+        {
+          "t": "outreach and support",
+          "learn": "Pass: share in OSMI Slack, EleutherAI Discord, and X; respond to every issue within 48 h for a month."
+        },
+        {
+          "t": "adoption check",
+          "learn": "Pass: record stars, forks, issues opened by others, and any downstream use; fix the top 3 reported problems."
+        }
+      ]
+    },
+    {
+      "id": "t4-oss-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Upstream contribution to the stack you use — {t}",
+      "outcome": "Open a PR that fixes a labelled good-first-issue or a bug you hit; pass = PR merged (or approved with requested changes done).",
+      "items": [
+        {
+          "type": "tool",
+          "title": "{t}",
+          "learn": "{learn}",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "TransformerLens",
+          "learn": "Model support, hook bugs, docs; read CONTRIBUTING and run the test suite locally.",
+          "url": "https://github.com/TransformerLensOrg/TransformerLens"
+        },
+        {
+          "t": "LeRobot",
+          "learn": "SO-101 docs, dataset tooling, policy bugs you met on the real arm.",
+          "url": "https://github.com/huggingface/lerobot"
+        },
+        {
+          "t": "CleanRL",
+          "learn": "New env variant, docs or benchmark fix.",
+          "url": "https://github.com/vwxyzjn/cleanrl"
+        }
+      ]
+    },
+    {
+      "id": "t4-mlx",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Port your GPT to Apple MLX and compare to PyTorch-MPS",
+      "outcome": "Your GPT in MLX trains the same char model to the same val loss; table of tokens/sec MLX vs MPS for 3 model sizes.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "ml-explore/mlx and mlx-examples (transformer_lm)",
+          "learn": "Lazy evaluation, mx.eval, unified memory; value_and_grad functional style.",
+          "url": "https://github.com/ml-explore/mlx"
+        }
+      ]
+    },
+    {
+      "id": "t4-infer-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Build a mini LLM inference engine — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Kwon et al. 2023 — Efficient Memory Management for LLM Serving with PagedAttention (vLLM)",
+          "learn": "Paged KV cache blocks, block tables, continuous batching.",
+          "url": "https://arxiv.org/abs/2309.06180"
+        },
+        {
+          "type": "paper",
+          "title": "Leviathan et al. 2023 — Fast Inference from Transformers via Speculative Decoding",
+          "learn": "Draft-then-verify with rejection sampling that preserves the target distribution.",
+          "url": "https://arxiv.org/abs/2211.17192"
+        }
+      ],
+      "each": [
+        {
+          "t": "speculative decoding with a small draft model",
+          "learn": "Pass: acceptance rate and speedup reported; a statistical test shows the output distribution unchanged."
+        },
+        {
+          "t": "int8 weight-only quantisation (absmax / per-channel)",
+          "learn": "Pass: perplexity change <2% on tiny-shakespeare with 2× smaller weights."
+        },
+        {
+          "t": "int4 group-wise quantisation and comparison with MLX's quantize",
+          "learn": "Pass: table of size/perplexity/speed for fp16, int8, int4 (yours) and MLX 4-bit."
+        }
+      ]
+    },
+    {
+      "id": "t4-scaling2-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "How to Scale Your Model — {t}",
+      "outcome": "Do the chapter's worked problems before reading answers; ≥70% correct.",
+      "items": [
+        {
+          "type": "book",
+          "title": "How To Scale Your Model — {t}",
+          "learn": "{learn}",
+          "url": "https://jax-ml.github.io/scaling-book/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Serving LLaMA 3-70B (applied inference chapter)",
+          "learn": "Pick batch size, sharding and quantisation for a latency target; compute tokens/s/chip."
+        },
+        {
+          "t": "How to profile TPU/GPU programs",
+          "learn": "Reading a profiler trace: compute vs collectives vs idle; finding the bottleneck op."
+        },
+        {
+          "t": "Programming in JAX: jit, shard_map, collectives",
+          "learn": "Express data and tensor parallelism with shard_map; run a toy on the Mac CPU with fake devices (XLA_FLAGS host device count)."
+        }
+      ]
+    },
+    {
+      "id": "t4-locomotion-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 50,
+      "title": "RL locomotion and dexterity in sim — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "MuJoCo Playground (MJX, JAX) on Colab GPU",
+          "learn": "GPU-parallel envs; PPO training of quadrupeds and manipulators in minutes.",
+          "url": "https://github.com/google-deepmind/mujoco_playground"
+        }
+      ],
+      "each": [
+        {
+          "t": "train a Go1/Go2 joystick locomotion policy",
+          "learn": "Pass: policy walks to commanded velocities in the Colab rollout video; reward curve saved."
+        },
+        {
+          "t": "domain randomisation and sim-to-real design notes",
+          "learn": "Pass: list the randomised parameters in the Playground config and which real-world gaps each addresses (read Akkaya et al. 2019 'Solving Rubik's Cube with a Robot Hand' ADR section)."
+        }
+      ]
+    },
+    {
+      "id": "t4-muon",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 50,
+      "title": "Study modded-nanogpt speedrun: Muon optimiser and the record log",
+      "outcome": "List the 8 biggest speedrun improvements with their measured gain; implement Muon (Newton–Schulz orthogonalisation) in your GPT and beat your AdamW baseline val loss at equal steps on tiny-shakespeare.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "KellerJordan/modded-nanogpt (README record history)",
+          "learn": "Which architectural/optimiser tricks gave the largest wall-clock wins.",
+          "url": "https://github.com/KellerJordan/modded-nanogpt"
+        }
+      ]
+    },
+    {
+      "id": "t4-cs336-more-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "CS336 Assignments 3–4 — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Stanford CS336 Assignments 3 (scaling) and 4 (data)",
+          "learn": "Handouts on the course site.",
+          "url": "https://stanford-cs336.github.io/spring2025/"
+        }
+      ],
+      "each": [
+        {
+          "t": "A3: fit scaling laws from the provided training-run API/data (IsoFLOP curves)",
+          "learn": "Pass: fit compute-optimal N(C) and D(C) with the IsoFLOP method and predict loss at a held-out budget."
+        },
+        {
+          "t": "A3: compare your fit with Chinchilla's exponents and write limitations",
+          "learn": "Pass: writeup answers the handout questions with plots."
+        },
+        {
+          "t": "A4: Common Crawl WARC/WET extraction, language ID and PII masking",
+          "learn": "Pass: extraction + fastText lang-ID + email/phone masking functions pass tests."
+        },
+        {
+          "t": "A4: quality filters (Gopher rules) and harmful-content classifiers",
+          "learn": "Pass: Gopher quality rules implemented; sample 50 filtered docs and report precision by hand."
+        },
+        {
+          "t": "A4: deduplication: exact line dedup and MinHash LSH fuzzy dedup",
+          "learn": "Pass: MinHash dedup test passes; explain bands×rows trade-off."
+        }
+      ]
+    },
+    {
+      "id": "t4-oss-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Upstream contribution to the stack you use — {t}",
+      "outcome": "Open a PR that fixes a labelled good-first-issue or a bug you hit; pass = PR merged (or approved with requested changes done).",
+      "items": [
+        {
+          "type": "tool",
+          "title": "{t}",
+          "learn": "{learn}",
+          "url": "{url}"
+        }
+      ],
+      "each": [
+        {
+          "t": "MLX / mlx-examples",
+          "learn": "Missing op, example fix or model port.",
+          "url": "https://github.com/ml-explore/mlx"
+        },
+        {
+          "t": "SAELens or nnsight",
+          "learn": "Training/analysis feature you needed for your extension project."
+        },
+        {
+          "t": "Inspect evals",
+          "learn": "Port a published benchmark into inspect_evals.",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_evals"
+        }
+      ]
+    },
+    {
+      "id": "t4-mlcode-c{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "ML coding-interview drill {t}",
+      "outcome": "Implement the drill's target from a blank file in ≤35 min with a correctness test passing; log time and bugs.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Rotate through: multi-head attention with mask; LayerNorm fwd+bwd in NumPy; BPE merge loop; k-means; beam search; top-p sampling; Adam step; conv2d naive; KV-cache decode loop; logistic regression with SGD",
+          "learn": "Speed and correctness under time — the format used by research-engineer interviews."
+        }
+      ],
+      "each": [
+        {
+          "t": "9"
+        },
+        {
+          "t": "10"
+        },
+        {
+          "t": "11"
+        },
+        {
+          "t": "12"
+        }
+      ]
+    },
+    {
+      "id": "t4-mlsd-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "ML systems design mock: {t}",
+      "outcome": "Talk through a 40-minute design aloud (record on the phone), then score yourself against a rubric: requirements, back-of-envelope numbers, bottleneck, failure modes, evaluation (≥4/5).",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Mock prompt: {t}",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "train a 7B model on 256 GPUs in 2 weeks",
+          "learn": "Pick DP/FSDP/TP sizes, estimate tokens/day and MFU, checkpointing and failure recovery."
+        },
+        {
+          "t": "serve a 70B chat model at 1k requests/s",
+          "learn": "KV-cache memory, batching, quantisation, GPU count, p99 latency."
+        },
+        {
+          "t": "build an eval pipeline that catches regressions in a new checkpoint",
+          "learn": "Contamination, variance across seeds, statistical tests, dashboarding."
+        }
+      ]
+    },
+    {
+      "id": "t4-career-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Frontier-lab application — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Anthropic / OpenAI / Google DeepMind careers pages (Research Engineer roles)",
+          "learn": "Read 3 current RE job posts and map each requirement to evidence in your portfolio."
+        }
+      ],
+      "each": [
+        {
+          "t": "portfolio page",
+          "learn": "Pass: one page linking the grokking reproduction, PPO write-up, CS336 work, inference engine, robot video and upstream PRs, each with a 2-line 'what I did'."
+        },
+        {
+          "t": "one-page CV tailored to research engineering",
+          "learn": "Pass: every bullet has a measurable result; reviewed by one engineer at an AI company."
+        },
+        {
+          "t": "referral outreach",
+          "learn": "Pass: 5 personalised messages to people you've interacted with via OSS/Slack/LessWrong, sharing specific work."
+        },
+        {
+          "t": "take-home practice: 3-hour research-engineering task",
+          "learn": "Pass: complete a self-set task (e.g. 'find and fix why this training run diverges') in 3 h with a written report."
+        },
+        {
+          "t": "behavioural and research-taste interview prep",
+          "learn": "Pass: 6 STAR stories written (including a failed experiment and a disagreement) and one mock interview recorded."
+        }
+      ]
+    },
+    {
+      "id": "t4-milestone",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "title": "Tier 4 proof: extended a paper with code others use, or a policy that works on a real robot",
+      "outcome": "Either (A) a public library/repo extending a published method, with docs and Colab demo, that has ≥25 GitHub stars and at least 2 independent users (issues/PRs/forks with use or a citation) after 2 months; or (B) a LeRobot policy on your SO-101 arm achieving ≥70% success over 20 consecutive randomised pick-and-place trials, filmed uncut, with dataset and checkpoint public on the HF Hub.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "GitHub insights / uncut trial video",
+          "learn": "External adoption or physical success rate is the evidence."
+        }
+      ],
+      "grants": 4
+    },
+    {
+      "id": "t5-research-a{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "First-author paper path — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 'How to become a mechanistic interpretability researcher' and his research-process posts",
+          "learn": "Explore → understand → distil cycle; red-teaming your own results."
+        },
+        {
+          "type": "tool",
+          "title": "OpenReview / arXiv",
+          "learn": "Workshop and conference submission mechanics; arXiv may require an endorsement for first-time cs.LG submitters.",
+          "url": "https://openreview.net/"
+        }
+      ],
+      "each": [
+        {
+          "t": "choose a research question with headroom (from tier-4 work)",
+          "learn": "Pass: a 2-page proposal with related work (≥8 papers), the novel claim, and the decisive experiment; one experienced researcher replies with feedback."
+        },
+        {
+          "t": "apply to a mentored programme (MATS, Anthropic Fellows, SPAR, LASR)",
+          "learn": "Pass: application submitted with your tier-3/4 write-ups as evidence.",
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "t": "literature deep-dive: 5 closest papers reproduced at minimal scale or read in full",
+          "learn": "Pass: table of what each does that yours doesn't."
+        }
+      ]
+    },
+    {
+      "id": "t5-sprint-a{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Research sprint {t} (backlog for the main-track paper)",
+      "outcome": "Dated lab-notebook entry: hypothesis, experiment run, figure, conclusion, next step. Pass = figure committed and next step written.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Research loop: hypothesis → smallest experiment → figure → update",
+          "learn": "Keep each sprint to one falsifiable question; log negative results."
+        }
+      ],
+      "each": [
+        {
+          "t": "1"
+        },
+        {
+          "t": "2"
+        },
+        {
+          "t": "3"
+        },
+        {
+          "t": "4"
+        },
+        {
+          "t": "5"
+        }
+      ]
+    },
+    {
+      "id": "t5-reading-a{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Research reading {t}: close-to-your-topic paper",
+      "outcome": "Read one paper adjacent to your project in full and add an entry to the related-work table: claim, method, how your work differs, whether to cite.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Related-work table in your paper repo",
+          "learn": "By submission time every cited paper has been read, not skimmed."
+        }
+      ],
+      "each": [
+        {
+          "t": "1"
+        },
+        {
+          "t": "2"
+        },
+        {
+          "t": "3"
+        },
+        {
+          "t": "4"
+        },
+        {
+          "t": "5"
+        }
+      ]
+    },
+    {
+      "id": "t5-research-b{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "First-author paper path — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 'How to become a mechanistic interpretability researcher' and his research-process posts",
+          "learn": "Explore → understand → distil cycle; red-teaming your own results."
+        },
+        {
+          "type": "tool",
+          "title": "OpenReview / arXiv",
+          "learn": "Workshop and conference submission mechanics; arXiv may require an endorsement for first-time cs.LG submitters.",
+          "url": "https://openreview.net/"
+        }
+      ],
+      "each": [
+        {
+          "t": "experiment sprint A",
+          "learn": "Pass: dated lab-notebook entry with figure and conclusion."
+        },
+        {
+          "t": "experiment sprint B",
+          "learn": "Pass: dated lab-notebook entry with figure and conclusion."
+        },
+        {
+          "t": "experiment sprint C",
+          "learn": "Pass: dated lab-notebook entry with figure and conclusion."
+        },
+        {
+          "t": "experiment sprint D: baselines everyone will ask about",
+          "learn": "Pass: baseline table complete."
+        },
+        {
+          "t": "experiment sprint E: robustness across models/seeds",
+          "learn": "Pass: error bars on all main results."
+        },
+        {
+          "t": "red-team your own claims",
+          "learn": "Pass: list of 5 alternative explanations, each addressed by an experiment or stated as a limitation."
+        }
+      ]
+    },
+    {
+      "id": "t5-sprint-b{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Research sprint {t} (backlog for the main-track paper)",
+      "outcome": "Dated lab-notebook entry: hypothesis, experiment run, figure, conclusion, next step. Pass = figure committed and next step written.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Research loop: hypothesis → smallest experiment → figure → update",
+          "learn": "Keep each sprint to one falsifiable question; log negative results."
+        }
+      ],
+      "each": [
+        {
+          "t": "6"
+        },
+        {
+          "t": "7"
+        },
+        {
+          "t": "8"
+        },
+        {
+          "t": "9"
+        },
+        {
+          "t": "10"
+        }
+      ]
+    },
+    {
+      "id": "t5-reading-b{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Research reading {t}: close-to-your-topic paper",
+      "outcome": "Read one paper adjacent to your project in full and add an entry to the related-work table: claim, method, how your work differs, whether to cite.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Related-work table in your paper repo",
+          "learn": "By submission time every cited paper has been read, not skimmed."
+        }
+      ],
+      "each": [
+        {
+          "t": "6"
+        },
+        {
+          "t": "7"
+        },
+        {
+          "t": "8"
+        },
+        {
+          "t": "9"
+        },
+        {
+          "t": "10"
+        }
+      ]
+    },
+    {
+      "id": "t5-research-c{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "First-author paper path — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 'How to become a mechanistic interpretability researcher' and his research-process posts",
+          "learn": "Explore → understand → distil cycle; red-teaming your own results."
+        },
+        {
+          "type": "tool",
+          "title": "OpenReview / arXiv",
+          "learn": "Workshop and conference submission mechanics; arXiv may require an endorsement for first-time cs.LG submitters.",
+          "url": "https://openreview.net/"
+        }
+      ],
+      "each": [
+        {
+          "t": "write a 4-page workshop paper (NeurIPS/ICML workshop format)",
+          "learn": "Pass: complete draft with abstract, figures, related work.",
+          "months": [
+            4,
+            5,
+            6,
+            8,
+            9
+          ]
+        },
+        {
+          "t": "get feedback from 2 researchers and revise",
+          "learn": "Pass: written feedback addressed point by point."
+        },
+        {
+          "t": "submit to a workshop + arXiv preprint with reproducible code",
+          "learn": "Pass: OpenReview submission ID and arXiv ID; repo reproduces every figure.",
+          "months": [
+            5,
+            6,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t5-comm-{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "Research communication — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Simon Peyton Jones — How to write a great research paper (talk)",
+          "learn": "Write the paper first; one clear idea; examples before generality."
+        }
+      ],
+      "each": [
+        {
+          "t": "present your project at a reading group (EleutherAI, OSMI, or a Kyoto University lab seminar)",
+          "learn": "Pass: 15-min talk delivered; 3 questions noted with answers."
+        },
+        {
+          "t": "write a Twitter/X + LessWrong thread for the preprint",
+          "learn": "Pass: thread published with the key figure and repo link."
+        },
+        {
+          "t": "cold-email 3 researchers whose work you extend",
+          "learn": "Pass: 3 short emails with the preprint; replies logged."
+        }
+      ]
+    },
+    {
+      "id": "t5-sprint-c{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Research sprint {t} (backlog for the main-track paper)",
+      "outcome": "Dated lab-notebook entry: hypothesis, experiment run, figure, conclusion, next step. Pass = figure committed and next step written.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Research loop: hypothesis → smallest experiment → figure → update",
+          "learn": "Keep each sprint to one falsifiable question; log negative results."
+        }
+      ],
+      "each": [
+        {
+          "t": "11"
+        },
+        {
+          "t": "12"
+        },
+        {
+          "t": "13"
+        },
+        {
+          "t": "14"
+        },
+        {
+          "t": "15"
+        },
+        {
+          "t": "16"
+        },
+        {
+          "t": "17"
+        },
+        {
+          "t": "18"
+        },
+        {
+          "t": "19"
+        },
+        {
+          "t": "20"
+        }
+      ]
+    },
+    {
+      "id": "t5-reading-c{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Research reading {t}: close-to-your-topic paper",
+      "outcome": "Read one paper adjacent to your project in full and add an entry to the related-work table: claim, method, how your work differs, whether to cite.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Related-work table in your paper repo",
+          "learn": "By submission time every cited paper has been read, not skimmed."
+        }
+      ],
+      "each": [
+        {
+          "t": "11"
+        },
+        {
+          "t": "12"
+        },
+        {
+          "t": "13"
+        },
+        {
+          "t": "14"
+        },
+        {
+          "t": "15"
+        }
+      ]
+    },
+    {
+      "id": "t5-research-d{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "First-author paper path — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "Neel Nanda — 'How to become a mechanistic interpretability researcher' and his research-process posts",
+          "learn": "Explore → understand → distil cycle; red-teaming your own results."
+        },
+        {
+          "type": "tool",
+          "title": "OpenReview / arXiv",
+          "learn": "Workshop and conference submission mechanics; arXiv may require an endorsement for first-time cs.LG submitters.",
+          "url": "https://openreview.net/"
+        }
+      ],
+      "each": [
+        {
+          "t": "extend to a full 8–9 page conference paper",
+          "learn": "Pass: draft with expanded experiments addressing workshop reviews."
+        },
+        {
+          "t": "submit to ICLR / ICML / NeurIPS main track",
+          "learn": "Pass: submission confirmed on OpenReview.",
+          "months": [
+            1,
+            5,
+            9,
+            10
+          ]
+        },
+        {
+          "t": "rebuttal and camera-ready",
+          "learn": "Pass: rebuttal posted addressing every reviewer point."
+        }
+      ]
+    },
+    {
+      "id": "t5-milestone",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 5 proof: first author at NeurIPS, ICML or ICLR",
+      "outcome": "OpenReview acceptance of a main-track paper at NeurIPS, ICML or ICLR with you as first author (workshop papers are stepping stones, not the proof).",
+      "items": [
+        {
+          "type": "tool",
+          "title": "OpenReview acceptance decision",
+          "learn": "Public record."
+        }
+      ],
+      "grants": 5
+    },
+    {
+      "id": "t6-agenda",
+      "track": "main",
+      "tier": 6,
+      "mode": "mind",
+      "kind": "project",
+      "min": 60,
+      "title": "Long horizon: build a research agenda that compounds",
+      "outcome": "A written 3-year agenda with 3 linked paper ideas, each building on a prior result, reviewed with a lab mentor; revisit every 6 months.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Richard Hamming — You and Your Research (1986 talk transcript)",
+          "learn": "Work on important problems; open doors; the 'Friday afternoon' habit of thinking about direction."
+        }
+      ]
+    },
+    {
+      "id": "t6-milestone",
+      "track": "main",
+      "tier": 6,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 6 proof: lead several highly cited papers",
+      "outcome": "Google Scholar shows ≥3 papers where you are first or senior/last author, each with ≥150 citations.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Google Scholar profile",
+          "learn": "Public citation counts."
+        }
+      ],
+      "grants": 6
+    },
+    {
+      "id": "t7-milestone",
+      "track": "main",
+      "tier": 7,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 7 proof: redirect the field",
+      "outcome": "A paper or method of yours with ≥10,000 citations or adopted as a default component across frontier labs, the way the transformer was.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Google Scholar / field adoption",
+          "learn": "Citations and ubiquity."
+        }
+      ],
+      "grants": 7
+    }
+  ]
+}

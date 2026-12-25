@@ -1,0 +1,1051 @@
+{
+  "id": "japanese",
+  "name": "Japanese",
+  "group": "Intellectual",
+  "glyph": "あ",
+  "comparison": "Compared with adults who start learning it.",
+  "combine": "max",
+  "summary": "From zero, living in Kyoto: Tofugu kana, then Genki I and II at two sessions per lesson (grammar; then vocab, kanji, listening and a real Kyoto task such as a konbini, ward office, station or drugstore). A daily 15-minute Anki (Kaishi 1.5k) and Bunpro habit runs outside sessions. Official JLPT samples drive the exam milestones: N5 on the first Sunday of July 2027 and N4 on the first Sunday of December 2027 (¥7,500 each; register March–April and August–September). N3 follows with free resources (Bunpro, NHK Easy, Tadoku) and more demanding city-life tasks.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Japanese",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Read kana and handle simple introductions",
+          "proof": "Realkana full hiragana + katakana run at ≥95%, read a katakana café menu aloud, and give an unscripted 30-second self-introduction to a Japanese speaker, answering 2 follow-up questions.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Pass JLPT N4",
+          "proof": "Official JLPT N4 pass (≥90/180 with sectional minimums) at the December 2027 sitting in Kyoto; results come out around late January 2028. A July 2027 N5 pass is the waypoint.",
+          "workaround": ""
+        },
+        {
+          "tier": 3,
+          "text": "Pass JLPT N3",
+          "proof": "Official JLPT N3 pass (≥95/180 with sectional minimums), realistically July or December 2028.",
+          "workaround": ""
+        },
+        {
+          "tier": 4,
+          "text": "Pass JLPT N2",
+          "proof": "Official JLPT N2 pass (≥90/180 with sectional minimums)."
+        },
+        {
+          "tier": 5,
+          "text": "Pass JLPT N1 and hold long conversations comfortably",
+          "proof": "Official JLPT N1 pass plus a recorded 60-minute unscripted conversation with a native speaker on an abstract topic without switching languages."
+        },
+        {
+          "tier": 6,
+          "text": "Work entirely in Japanese in a demanding profession",
+          "proof": "Hold a professional role (e.g. engineer at a Japanese company) where meetings, documents and reviews are entirely in Japanese for 6+ months."
+        },
+        {
+          "tier": 7,
+          "text": "Interpret at conferences or publish literature in Japanese",
+          "proof": "Paid conference interpreting, or published literary work in Japanese."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "jp-setup",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Set up the SRS stack: Anki Kaishi 1.5k, Bunpro, WaniKani",
+      "outcome": "Install Anki (Mac + AnkiDroid), import the Kaishi 1.5k deck, create free Bunpro and WaniKani accounts, and set a daily 15-minute SRS slot outside these sessions. Pass = first 20 Anki cards done and WaniKani level 1 radicals started.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Anki",
+          "url": "https://apps.ankiweb.net/",
+          "learn": "Spaced repetition; Kaishi 1.5k is a free beginner core-vocab deck (search AnkiWeb shared decks / its GitHub)."
+        },
+        {
+          "type": "tool",
+          "title": "WaniKani (levels 1–3 free)",
+          "url": "https://www.wanikani.com/",
+          "learn": "Radical → kanji → vocab mnemonics; use free levels, then rely on Genki kanji + Anki."
+        },
+        {
+          "type": "tool",
+          "title": "Bunpro (grammar SRS)",
+          "url": "https://bunpro.jp/",
+          "learn": "Add each Genki lesson's grammar points to your reviews."
+        }
+      ]
+    },
+    {
+      "id": "jp-kana-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Tofugu — {t}",
+          "url": "{url}",
+          "learn": "{learn}"
+        },
+        {
+          "type": "drill",
+          "title": "Realkana (kana recognition quiz)",
+          "url": "https://realkana.com/",
+          "learn": "Timed random recognition; aim for under 2 s per character."
+        }
+      ],
+      "each": [
+        {
+          "t": "Hiragana 1: あ か さ た な rows",
+          "url": "https://www.tofugu.com/japanese/learn-hiragana/",
+          "learn": "Tofugu mnemonics for the first 25 hiragana; write each 5 times while saying it.",
+          "outcome": "Read the 25 learned hiragana in random order on Realkana at ≥90% accuracy."
+        },
+        {
+          "t": "Hiragana 2: は ま や ら わ を ん",
+          "url": "https://www.tofugu.com/japanese/learn-hiragana/",
+          "learn": "Remaining 21 basic hiragana and their mnemonics.",
+          "outcome": "All 46 basic hiragana on Realkana at ≥90%."
+        },
+        {
+          "t": "Hiragana 3: dakuten, handakuten, combos, small っ, long vowels",
+          "url": "https://www.tofugu.com/japanese/learn-hiragana/",
+          "learn": "が/ぱ rows, きゃ-type combos, っ doubling, おう/えい long vowels.",
+          "outcome": "Read 20 hiragana words (e.g. station names on the Keihan/Karasuma line maps) correctly; Realkana all hiragana ≥95%."
+        },
+        {
+          "t": "Katakana 1: ア–ノ rows",
+          "url": "https://www.tofugu.com/japanese/learn-katakana/",
+          "learn": "First 25 katakana; the confusable pairs シ/ツ and ソ/ン.",
+          "outcome": "Realkana katakana set 1 ≥90%."
+        },
+        {
+          "t": "Katakana 2: rest, long-vowel bar, loanword combos",
+          "url": "https://www.tofugu.com/japanese/learn-katakana/",
+          "learn": "Remaining katakana, ー, ティ/ファ/ウィ style combos.",
+          "outcome": "Read 15 items off a real Kyoto café or konbini menu (コーヒー, サンドイッチ…) correctly; Realkana all katakana ≥95%."
+        }
+      ]
+    },
+    {
+      "id": "jp-greetings",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Genki I: あいさつ (greetings) and すうじ (numbers)",
+      "outcome": "Say the 16 Genki greetings with correct situations, count 0–100, then use 3 greetings for real (すみません, ありがとうございます, おねがいします) with Kyoto shop staff. Pass = all greetings recalled from English prompts and task logged.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Genki I (3rd ed.) — Greetings and Numbers pages before Lesson 1",
+          "learn": "おはよう/こんにちは/こんばんは; いただきます/ごちそうさま; すみません vs ごめんなさい; numbers and their irregular readings (4, 7, 9)."
+        }
+      ],
+      "cost": 30
+    },
+    {
+      "id": "jp-genki1-first",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "book",
+          "title": "{t} (Genki 3rd ed. textbook + workbook)",
+          "learn": "{learn}"
+        },
+        {
+          "type": "drill",
+          "title": "Anki (Kaishi 1.5k deck): first 10 minutes on reviews",
+          "learn": "Keep the daily SRS streak; new cards capped at 10/day."
+        }
+      ],
+      "each": [
+        {
+          "t": "Genki I L1 新しい友達 New Friends: grammar",
+          "id": "jp-genki-l1-a",
+          "tier": 1,
+          "learn": "Grammar points: XはYです; question か; noun の noun; telling time; numbers 1–100.",
+          "outcome": "Do every Genki Workbook L1 grammar page and the textbook's L1 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L1 新しい友達 New Friends: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l1-b",
+          "tier": 1,
+          "learn": "Lesson 1 vocabulary (occupations, countries, school words); read the 'Useful Expressions' page; dialogue shadowing; workbook listening (聞く練習). Real-life task: Give your 4-sentence self-introduction (name, country, job, 京都に住んでいます) to a café owner, neighbour or language-exchange partner; note what they asked back.",
+          "outcome": "Do the L1 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Give your 4-sentence self-introduction (name, country, job, 京都に住んでいます) to a café owner, neighbour or language-exchange partner; note what they asked back. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        }
+      ]
+    },
+    {
+      "id": "jp-t1-milestone",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 1,
+      "title": "Tier 1 proof: kana fluency + self-introduction",
+      "outcome": "Realkana all hiragana + katakana ≥95% in one run; read a katakana menu aloud; give an unscripted 30-second self-introduction to a Japanese speaker and answer 2 follow-up questions (どこから? 仕事は?). Pass = all three.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Realkana full set",
+          "url": "https://realkana.com/",
+          "learn": "Both scripts mixed."
+        },
+        {
+          "type": "place",
+          "title": "Kokoka Kyoto International Community House (volunteer Japanese conversation) or a language-exchange meetup",
+          "learn": "A real listener for the self-introduction."
+        }
+      ]
+    },
+    {
+      "id": "jp-genki1",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "book",
+          "title": "{t} (Genki 3rd ed. textbook + workbook)",
+          "learn": "{learn}"
+        },
+        {
+          "type": "drill",
+          "title": "Anki (Kaishi 1.5k deck): first 10 minutes on reviews",
+          "learn": "Keep the daily SRS streak; new cards capped at 10/day."
+        }
+      ],
+      "each": [
+        {
+          "t": "Genki I L2 買い物 Shopping: grammar",
+          "id": "jp-genki-l2-a",
+          "tier": 2,
+          "learn": "Grammar points: これ/それ/あれ/どれ; この/その/あの + noun; ここ/そこ/あそこ; だれの; も; じゃないです.",
+          "outcome": "Do every Genki Workbook L2 grammar page and the textbook's L2 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L2 買い物 Shopping: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l2-b",
+          "tier": 2,
+          "learn": "Lesson 2 vocabulary (things, prices); numbers to 10,000; dialogue shadowing; workbook listening (聞く練習). Real-life task: At a konbini or Nishiki Market stall ask これはいくらですか and ～をください for one item; repeat the price back.",
+          "outcome": "Do the L2 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: At a konbini or Nishiki Market stall ask これはいくらですか and ～をください for one item; repeat the price back. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L3 デートの約束 Making a Date: grammar",
+          "id": "jp-genki-l3-a",
+          "tier": 2,
+          "learn": "Grammar points: verb conjugation (ru/u/irregular), present affirmative/negative; particles を/で/に/へ; time references; ～ませんか; frequency adverbs.",
+          "outcome": "Do every Genki Workbook L3 grammar page and the textbook's L3 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L3 デートの約束 Making a Date: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l3-b",
+          "tier": 2,
+          "learn": "Kanji L3: 一 二 三 四 五 六 七 八 九 十 百 千 万 円 時; dialogue shadowing; workbook listening (聞く練習). Real-life task: Invite a language-exchange partner or coworker to something with ～ませんか and agree a time with ～時に.",
+          "outcome": "Do the L3 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Invite a language-exchange partner or coworker to something with ～ませんか and agree a time with ～時に. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L4 初めてのデート The First Date: grammar",
+          "id": "jp-genki-l4-a",
+          "tier": 2,
+          "learn": "Grammar points: あります/います; location words (上/下/中/となり…); past tense of です; past tense of verbs; も; ～時間; たくさん; と.",
+          "outcome": "Do every Genki Workbook L4 grammar page and the textbook's L4 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L4 初めてのデート The First Date: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l4-b",
+          "tier": 2,
+          "learn": "Kanji L4: 日 本 人 月 火 水 木 金 土 曜 上 下 中 半; dialogue shadowing; workbook listening (聞く練習). Real-life task: In a supermarket ask ～はどこにありますか for 2 items; photograph 5 signs (入口/出口/営業時間, 曜日 on shop hours) and read them.",
+          "outcome": "Do the L4 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: In a supermarket ask ～はどこにありますか for 2 items; photograph 5 signs (入口/出口/営業時間, 曜日 on shop hours) and read them. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L5 沖縄旅行 A Trip to Okinawa: grammar",
+          "id": "jp-genki-l5-a",
+          "tier": 2,
+          "learn": "Grammar points: adjectives (い/な) present and past, affirmative/negative; 好き/きらい; ～ましょう/～ましょうか; counting with つ.",
+          "outcome": "Do every Genki Workbook L5 grammar page and the textbook's L5 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L5 沖縄旅行 A Trip to Okinawa: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l5-b",
+          "tier": 2,
+          "learn": "Kanji L5: 山 川 元 気 天 私 今 田 女 男 見 行 食 飲; dialogue shadowing; workbook listening (聞く練習). Real-life task: Order at a café or bakery counting with ひとつ/ふたつ; describe the food to the staff with one adjective (おいしいです!).",
+          "outcome": "Do the L5 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Order at a café or bakery counting with ひとつ/ふたつ; describe the food to the staff with one adjective (おいしいです!). Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L6 ロバートさんの一日 A Day in Robert's Life: grammar",
+          "id": "jp-genki-l6-a",
+          "tier": 2,
+          "learn": "Grammar points: te-form; ～てください; ～てもいいです; ～てはいけません; te-form joining sentences; ～から (because); ～ましょうか (offer).",
+          "outcome": "Do every Genki Workbook L6 grammar page and the textbook's L6 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L6 ロバートさんの一日 A Day in Robert's Life: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l6-b",
+          "tier": 2,
+          "learn": "Kanji L6: 東 西 南 北 口 出 右 左 分 先 生 大 学 外 国; dialogue shadowing; workbook listening (聞く練習). Real-life task: Ask for directions at a Kyoto station using まっすぐ行って、右に曲がってください style; read the 東口/西口 exit signs.",
+          "outcome": "Do the L6 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Ask for directions at a Kyoto station using まっすぐ行って、右に曲がってください style; read the 東口/西口 exit signs. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        }
+      ]
+    },
+    {
+      "id": "jp-review-l1-6",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "Cumulative review: Genki L1–6",
+      "outcome": "Closed-book: write the conjugation tables and one example per grammar point for L1–6 from memory, then take the matching Bunpro cumulative review and the Genki workbook listening tracks you scored lowest on. Pass = ≥85% on the self-check against the Genki grammar index and Bunpro ≥85%.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Genki I (3rd ed.)",
+          "learn": "Grammar index and conjugation charts at the back of the book."
+        },
+        {
+          "type": "tool",
+          "title": "Bunpro cumulative review",
+          "url": "https://bunpro.jp/",
+          "learn": "Interleaved recall of all patterns so far."
+        }
+      ]
+    },
+    {
+      "id": "jp-n5-register",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Register for JLPT N5 (July 2027 sitting)",
+      "outcome": "Apply online for the July 2027 JLPT N5 in Kyoto (domestic applications open around March–April; confirm exact dates on jlpt.jp), pay ¥7,500, save the confirmation. Then do the official N5 sample vocabulary questions. Pass = application confirmed.",
+      "items": [
+        {
+          "type": "article",
+          "title": "JLPT official site — test dates, application in Japan, sample questions",
+          "url": "https://www.jlpt.jp/e/",
+          "learn": "Exam date (first Sunday of July), application window, N5 sections and pass marks (80/180 with sectional minimums)."
+        }
+      ],
+      "months": [
+        3,
+        4
+      ],
+      "cost": 50
+    },
+    {
+      "id": "jp-genki1-mid",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "book",
+          "title": "{t} (Genki 3rd ed. textbook + workbook)",
+          "learn": "{learn}"
+        },
+        {
+          "type": "drill",
+          "title": "Anki (Kaishi 1.5k deck): first 10 minutes on reviews",
+          "learn": "Keep the daily SRS streak; new cards capped at 10/day."
+        }
+      ],
+      "each": [
+        {
+          "t": "Genki I L7 家族の写真 Family Picture: grammar",
+          "id": "jp-genki-l7-a",
+          "tier": 2,
+          "learn": "Grammar points: ～ている (ongoing and resultant state); describing people (髪が長い); adjective/noun te-forms; verb stem + に行く; counting people.",
+          "outcome": "Do every Genki Workbook L7 grammar page and the textbook's L7 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L7 家族の写真 Family Picture: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l7-b",
+          "tier": 2,
+          "learn": "Kanji L7: 京 子 小 会 社 父 母 高 校 毎 語 文 帰 入; dialogue shadowing; workbook listening (聞く練習). Real-life task: Show a family photo to a language-exchange partner (e.g. at Kokoka Kyoto International Community House) and describe 3 people with ～ている.",
+          "outcome": "Do the L7 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Show a family photo to a language-exchange partner (e.g. at Kokoka Kyoto International Community House) and describe 3 people with ～ている. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L8 バーベキュー Barbecue: grammar",
+          "id": "jp-genki-l8-a",
+          "tier": 2,
+          "learn": "Grammar points: short (plain) forms present; informal speech; ～と思います; ～と言っていました; ～ないでください; verb のが好き; が; 何か/何も.",
+          "outcome": "Do every Genki Workbook L8 grammar page and the textbook's L8 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L8 バーベキュー Barbecue: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l8-b",
+          "tier": 2,
+          "learn": "Kanji L8: 員 新 聞 作 仕 事 電 車 休 言 読 思 次 何; dialogue shadowing; workbook listening (聞く練習). Real-life task: Hold a 5-minute casual (plain-form) chat with a Japanese friend or HelloTalk partner; log 3 things they said with ～と言っていました.",
+          "outcome": "Do the L8 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Hold a 5-minute casual (plain-form) chat with a Japanese friend or HelloTalk partner; log 3 things they said with ～と言っていました. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L9 かぶき Kabuki: grammar",
+          "id": "jp-genki-l9-a",
+          "tier": 2,
+          "learn": "Grammar points: past short forms; qualifying nouns with verbs; まだ～ていません; ～から; counters (枚/本/杯).",
+          "outcome": "Do every Genki Workbook L9 grammar page and the textbook's L9 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L9 かぶき Kabuki: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l9-b",
+          "tier": 2,
+          "learn": "Kanji L9: 午 後 前 名 白 雨 書 友 間 家 話 少 古 知 来; dialogue shadowing; workbook listening (聞く練習). Real-life task: Order at an izakaya or teishoku shop with counters (ビール一杯, お皿二枚); read the menu's kanji prices.",
+          "outcome": "Do the L9 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Order at an izakaya or teishoku shop with counters (ビール一杯, お皿二枚); read the menu's kanji prices. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L10 冬休みの予定 Winter Vacation Plans: grammar",
+          "id": "jp-genki-l10-a",
+          "tier": 2,
+          "learn": "Grammar points: comparisons (AのほうがBより; 一番); adjective/noun + の; ～つもりだ; adjective + なる; どこかに/どこにも; で (means).",
+          "outcome": "Do every Genki Workbook L10 grammar page and the textbook's L10 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L10 冬休みの予定 Winter Vacation Plans: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l10-b",
+          "tier": 2,
+          "learn": "Kanji L10: 住 正 年 売 買 町 長 道 雪 立 自 夜 朝 持; dialogue shadowing; workbook listening (聞く練習). Real-life task: At an electronics store (e.g. Yodobashi Kyoto) ask staff to compare two models: どちらのほうが軽いですか.",
+          "outcome": "Do the L10 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: At an electronics store (e.g. Yodobashi Kyoto) ask staff to compare two models: どちらのほうが軽いですか. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L11 休みのあと After the Vacation: grammar",
+          "id": "jp-genki-l11-a",
+          "tier": 2,
+          "learn": "Grammar points: ～たい; ～たり～たりする; ～ことがある; noun や noun.",
+          "outcome": "Do every Genki Workbook L11 grammar page and the textbook's L11 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L11 休みのあと After the Vacation: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l11-b",
+          "tier": 2,
+          "learn": "Kanji L11: 手 紙 好 近 明 病 院 映 画 歌 市 所 勉 強 有 旅; dialogue shadowing; workbook listening (聞く練習). Real-life task: Tell a coworker or neighbour what you did on the weekend using ～たり～たり and one ～たことがあります.",
+          "outcome": "Do the L11 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Tell a coworker or neighbour what you did on the weekend using ～たり～たり and one ～たことがあります. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki I L12 病気 Feeling Ill: grammar",
+          "id": "jp-genki-l12-a",
+          "tier": 2,
+          "learn": "Grammar points: ～んです; ～すぎる; ～ほうがいいです; ～ので; ～なければいけません/～なきゃいけない; ～でしょう.",
+          "outcome": "Do every Genki Workbook L12 grammar page and the textbook's L12 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki I L12 病気 Feeling Ill: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l12-b",
+          "tier": 2,
+          "learn": "Kanji L12: 昔 々 神 早 起 牛 使 働 連 別 度 赤 青 色; dialogue shadowing; workbook listening (聞く練習). Real-life task: At a drugstore describe a symptom (頭が痛いんです / のどが痛いんです) and ask which medicine is better; read the dosage label (一日三回).",
+          "outcome": "Do the L12 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: At a drugstore describe a symptom (頭が痛いんです / のどが痛いんです) and ask which medicine is better; read the dosage label (一日三回). Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        }
+      ]
+    },
+    {
+      "id": "jp-review-l7-12",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "Cumulative review: Genki L7–12",
+      "outcome": "Closed-book: write the conjugation tables and one example per grammar point for L7–12 from memory, then take the matching Bunpro cumulative review and the Genki workbook listening tracks you scored lowest on. Pass = ≥85% on the self-check against the Genki grammar index and Bunpro ≥85%.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Genki I (3rd ed.)",
+          "learn": "Grammar index and conjugation charts at the back of the book."
+        },
+        {
+          "type": "tool",
+          "title": "Bunpro cumulative review",
+          "url": "https://bunpro.jp/",
+          "learn": "Interleaved recall of all patterns so far."
+        }
+      ]
+    },
+    {
+      "id": "jp-n5-prep-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "JLPT official N5 sample questions (jlpt.jp → Sample Questions)",
+          "url": "https://www.jlpt.jp/e/",
+          "learn": "Real item formats and time pressure."
+        }
+      ],
+      "each": [
+        {
+          "t": "JLPT N5 official sample: vocabulary and grammar",
+          "outcome": "Do the full official N5 sample 文字・語彙 and 文法 sections timed. Pass = ≥70%; every miss added to Anki."
+        },
+        {
+          "t": "JLPT N5 official sample: reading and listening",
+          "outcome": "Do the official N5 sample 読解 and 聴解 (audio) timed. Pass = ≥70% on each."
+        },
+        {
+          "t": "N5 weak-spot review",
+          "outcome": "Redo all missed sample items plus Bunpro N5 'ghost' reviews; reread Genki L1–12 grammar summary tables. Pass = 100% on a second pass of missed items."
+        }
+      ],
+      "months": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "jp-n5-exam",
+      "track": "main",
+      "tier": 2,
+      "mode": "outing",
+      "kind": "test",
+      "min": 180,
+      "title": "Sit JLPT N5 (first Sunday of July)",
+      "outcome": "Sit the JLPT N5 at your Kyoto test venue with your admission voucher. Pass = attended; results (≥80/180 with sectional minimums) arrive online around late August.",
+      "items": [
+        {
+          "type": "place",
+          "title": "JLPT test venue in Kyoto (shown on your admission voucher)",
+          "learn": "Bring voucher, ID, pencils, an analogue watch."
+        }
+      ],
+      "months": [
+        7
+      ],
+      "where": "japan"
+    },
+    {
+      "id": "jp-genki2",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "book",
+          "title": "{t} (Genki 3rd ed. textbook + workbook)",
+          "learn": "{learn}"
+        },
+        {
+          "type": "drill",
+          "title": "Anki (Kaishi 1.5k deck): first 10 minutes on reviews",
+          "learn": "Keep the daily SRS streak; new cards capped at 10/day."
+        }
+      ],
+      "each": [
+        {
+          "t": "Genki II L13 アルバイト探し Looking for a Part-time Job: grammar",
+          "id": "jp-genki-l13-a",
+          "tier": 2,
+          "learn": "Grammar points: potential verbs; ～し; ～そうです (looks like); ～てみる; なら; 一週間に三回.",
+          "outcome": "Do every Genki Workbook L13 grammar page and the textbook's L13 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L13 アルバイト探し Looking for a Part-time Job: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l13-b",
+          "tier": 2,
+          "learn": "Lesson 13 kanji (Genki II 読み書き); dialogue shadowing; workbook listening (聞く練習). Real-life task: Ask カードで払えますか / 英語のメニューはありますか in a shop; read a real job ad or noticeboard flyer and pick out hours and pay.",
+          "outcome": "Do the L13 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Ask カードで払えますか / 英語のメニューはありますか in a shop; read a real job ad or noticeboard flyer and pick out hours and pay. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L14 バレンタインデー Valentine's Day: grammar",
+          "id": "jp-genki-l14-a",
+          "tier": 2,
+          "learn": "Grammar points: ほしい; ～かもしれません; あげる/くれる/もらう; ～たらどうですか; number + も / number + しか～ない.",
+          "outcome": "Do every Genki Workbook L14 grammar page and the textbook's L14 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L14 バレンタインデー Valentine's Day: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l14-b",
+          "tier": 2,
+          "learn": "Lesson 14 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Give an omiyage to a neighbour or coworker with the right phrase (つまらないものですが…); afterwards write who gave what to whom with あげる/くれる/もらう.",
+          "outcome": "Do the L14 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Give an omiyage to a neighbour or coworker with the right phrase (つまらないものですが…); afterwards write who gave what to whom with あげる/くれる/もらう. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L15 長野旅行 A Trip to Nagano: grammar",
+          "id": "jp-genki-l15-a",
+          "tier": 2,
+          "learn": "Grammar points: volitional form; volitional + と思っています; ～ておく; using sentences to qualify nouns.",
+          "outcome": "Do every Genki Workbook L15 grammar page and the textbook's L15 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L15 長野旅行 A Trip to Nagano: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l15-b",
+          "tier": 2,
+          "learn": "Lesson 15 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Buy a JR or Keihan ticket at a staffed counter (みどりの窓口) entirely in Japanese: destination, date, seat.",
+          "outcome": "Do the L15 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Buy a JR or Keihan ticket at a staffed counter (みどりの窓口) entirely in Japanese: destination, date, seat. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L16 忘れ物 Lost and Found: grammar",
+          "id": "jp-genki-l16-a",
+          "tier": 2,
+          "learn": "Grammar points: ～てあげる/～てくれる/～てもらう; ～ていただけませんか; ～といい; ～時; ～てすみませんでした.",
+          "outcome": "Do every Genki Workbook L16 grammar page and the textbook's L16 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L16 忘れ物 Lost and Found: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l16-b",
+          "tier": 2,
+          "learn": "Lesson 16 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Ask a stranger or shop staff a polite favour with ～ていただけませんか (e.g. take a photo, explain a form); read a station 忘れ物 notice.",
+          "outcome": "Do the L16 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Ask a stranger or shop staff a polite favour with ～ていただけませんか (e.g. take a photo, explain a form); read a station 忘れ物 notice. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L17 ぐちとうわさ話 Grumble and Gossip: grammar",
+          "id": "jp-genki-l17-a",
+          "tier": 2,
+          "learn": "Grammar points: ～そうです (hearsay); ～って; ～たら; ～なくてもいいです; ～みたいです; ～前に/～てから.",
+          "outcome": "Do every Genki Workbook L17 grammar page and the textbook's L17 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L17 ぐちとうわさ話 Grumble and Gossip: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l17-b",
+          "tier": 2,
+          "learn": "Lesson 17 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Read one NHK News Web Easy article about Kyoto and retell it to a language partner with ～そうです.",
+          "outcome": "Do the L17 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Read one NHK News Web Easy article about Kyoto and retell it to a language partner with ～そうです. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L18 ジョンさんのアルバイト John's Part-time Job: grammar",
+          "id": "jp-genki-l18-a",
+          "tier": 2,
+          "learn": "Grammar points: transitive/intransitive verb pairs; ～てしまう; ～と (whenever); ～ながら; ～ばよかったです.",
+          "outcome": "Do every Genki Workbook L18 grammar page and the textbook's L18 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L18 ジョンさんのアルバイト John's Part-time Job: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l18-b",
+          "tier": 2,
+          "learn": "Lesson 18 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Read your apartment's garbage-separation chart (燃やすごみ/資源ごみ days) and explain it back in Japanese to a partner using transitive/intransitive verbs.",
+          "outcome": "Do the L18 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Read your apartment's garbage-separation chart (燃やすごみ/資源ごみ days) and explain it back in Japanese to a partner using transitive/intransitive verbs. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        }
+      ]
+    },
+    {
+      "id": "jp-review-l13-18",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "Cumulative review: Genki L13–18",
+      "outcome": "Closed-book: write the conjugation tables and one example per grammar point for L13–18 from memory, then take the matching Bunpro cumulative review and the Genki workbook listening tracks you scored lowest on. Pass = ≥85% on the self-check against the Genki grammar index and Bunpro ≥85%.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Genki II (3rd ed.)",
+          "learn": "Grammar index and conjugation charts at the back of the book."
+        },
+        {
+          "type": "tool",
+          "title": "Bunpro cumulative review",
+          "url": "https://bunpro.jp/",
+          "learn": "Interleaved recall of all patterns so far."
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-register",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Register for JLPT N4 (December 2027 sitting)",
+      "outcome": "Apply online for the December 2027 JLPT N4 (domestic window around August–September; confirm on jlpt.jp), pay ¥7,500, save confirmation. Then do the official N4 sample vocab section. Pass = application confirmed.",
+      "items": [
+        {
+          "type": "article",
+          "title": "JLPT official site — application in Japan",
+          "url": "https://www.jlpt.jp/e/",
+          "learn": "N4 sections and pass marks (90/180 with sectional minimums)."
+        }
+      ],
+      "months": [
+        8,
+        9
+      ],
+      "cost": 50
+    },
+    {
+      "id": "jp-genki2-late",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "book",
+          "title": "{t} (Genki 3rd ed. textbook + workbook)",
+          "learn": "{learn}"
+        },
+        {
+          "type": "drill",
+          "title": "Anki (Kaishi 1.5k deck): first 10 minutes on reviews",
+          "learn": "Keep the daily SRS streak; new cards capped at 10/day."
+        }
+      ],
+      "each": [
+        {
+          "t": "Genki II L19 出迎え Meeting the Boss: grammar",
+          "id": "jp-genki-l19-a",
+          "tier": 2,
+          "learn": "Grammar points: honorific verbs (いらっしゃる, 召し上がる…); giving respectfully; ～てくれてありがとう; ～てよかったです; ～はずです.",
+          "outcome": "Do every Genki Workbook L19 grammar page and the textbook's L19 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L19 出迎え Meeting the Boss: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l19-b",
+          "tier": 2,
+          "learn": "Lesson 19 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Listen to shop and station announcements for 20 minutes; transcribe 5 honorific phrases and look up which verb each is.",
+          "outcome": "Do the L19 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Listen to shop and station announcements for 20 minutes; transcribe 5 honorific phrases and look up which verb each is. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L20 メアリーさんの買い物 Mary Goes Shopping: grammar",
+          "id": "jp-genki-l20-a",
+          "tier": 2,
+          "learn": "Grammar points: extra-modest expressions; humble verbs (参る, いただく…); ～ないで; embedded questions (～か); name という item; ～やすい/～にくい.",
+          "outcome": "Do every Genki Workbook L20 grammar page and the textbook's L20 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L20 メアリーさんの買い物 Mary Goes Shopping: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l20-b",
+          "tier": 2,
+          "learn": "Lesson 20 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Ward office (区役所) task: request a 住民票の写し or ask a question at the counter only in Japanese, using humble forms; fill the form's kanji fields yourself.",
+          "outcome": "Do the L20 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Ward office (区役所) task: request a 住民票の写し or ask a question at the counter only in Japanese, using humble forms; fill the form's kanji fields yourself. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L21 どろぼう Burglar: grammar",
+          "id": "jp-genki-l21-a",
+          "tier": 2,
+          "learn": "Grammar points: passive forms; ～てある; ～間に; adjective + する; ～てほしい.",
+          "outcome": "Do every Genki Workbook L21 grammar page and the textbook's L21 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L21 どろぼう Burglar: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l21-b",
+          "tier": 2,
+          "learn": "Lesson 21 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Phone or walk in to book a haircut or restaurant (予約) in Japanese; afterwards write a 5-sentence 'bad day' anecdote with passives.",
+          "outcome": "Do the L21 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Phone or walk in to book a haircut or restaurant (予約) in Japanese; afterwards write a 5-sentence 'bad day' anecdote with passives. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L22 日本の教育 Education in Japan: grammar",
+          "id": "jp-genki-l22-a",
+          "tier": 2,
+          "learn": "Grammar points: causative; causative + てあげる/くれる; verb stem + なさい; ～ば; ～のに; ～のように/～のような.",
+          "outcome": "Do every Genki Workbook L22 grammar page and the textbook's L22 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L22 日本の教育 Education in Japan: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l22-b",
+          "tier": 2,
+          "learn": "Lesson 22 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Discuss school life in Japan vs your country with a language partner for 10 minutes using 3 causatives (～させてくれた).",
+          "outcome": "Do the L22 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Discuss school life in Japan vs your country with a language partner for 10 minutes using 3 causatives (～させてくれた). Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        },
+        {
+          "t": "Genki II L23 別れ Good-bye: grammar",
+          "id": "jp-genki-l23-a",
+          "tier": 2,
+          "learn": "Grammar points: causative-passive; ～ても; ～ことにする; ～ことにしている; ～まで; ～方.",
+          "outcome": "Do every Genki Workbook L23 grammar page and the textbook's L23 練習 drills aloud; mark with the answer key. Pass = ≥80% correct and 1 original sentence per grammar point written in kana/kanji."
+        },
+        {
+          "t": "Genki II L23 別れ Good-bye: vocab, kanji, listening + Kyoto task",
+          "id": "jp-genki-l23-b",
+          "tier": 2,
+          "learn": "Lesson 23 kanji; dialogue shadowing; workbook listening (聞く練習). Real-life task: Give a 2-minute speech at a language exchange (or record one) on a habit you've made with ～ことにしている and what you were made to do as a kid.",
+          "outcome": "Do the L23 読み書き reading and workbook listening (≥80%), add the lesson's vocab to Anki, and do the Kyoto task: Give a 2-minute speech at a language exchange (or record one) on a habit you've made with ～ことにしている and what you were made to do as a kid. Pass = scores met and the task logged in a 3-line journal entry in Japanese."
+        }
+      ]
+    },
+    {
+      "id": "jp-review-l19-23",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "Cumulative review: Genki L19–23",
+      "outcome": "Closed-book: write the conjugation tables and one example per grammar point for L19–23 from memory, then take the matching Bunpro cumulative review and the Genki workbook listening tracks you scored lowest on. Pass = ≥85% on the self-check against the Genki grammar index and Bunpro ≥85%.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Genki II (3rd ed.)",
+          "learn": "Grammar index and conjugation charts at the back of the book."
+        },
+        {
+          "type": "tool",
+          "title": "Bunpro cumulative review",
+          "url": "https://bunpro.jp/",
+          "learn": "Interleaved recall of all patterns so far."
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-prep-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "{t}",
+      "outcome": "See entry.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "JLPT official N4 sample questions (jlpt.jp → Sample Questions)",
+          "url": "https://www.jlpt.jp/e/",
+          "learn": "Item formats and timing for N4."
+        },
+        {
+          "type": "article",
+          "title": "NHK News Web Easy",
+          "url": "https://www3.nhk.or.jp/news/easy/",
+          "learn": "Graded news with furigana for reading speed."
+        }
+      ],
+      "each": [
+        {
+          "t": "JLPT N4 official sample: vocabulary and grammar",
+          "outcome": "Do the official N4 sample 文字・語彙 and 文法 timed. Pass = ≥70%; misses into Anki."
+        },
+        {
+          "t": "JLPT N4 official sample: reading and listening",
+          "outcome": "Do the official N4 sample 読解 and 聴解 timed. Pass = ≥65% each."
+        },
+        {
+          "t": "N4 kanji and vocab sweep",
+          "outcome": "Anki/Bunpro N4 filtered review of all leeches; read 3 NHK News Web Easy articles and list unknown words. Pass = leech count halved."
+        },
+        {
+          "t": "N4 weak-spot review",
+          "outcome": "Redo all missed sample items; reread Genki L13–23 grammar tables; shadow 2 Genki II dialogues. Pass = 100% on missed items second time."
+        }
+      ],
+      "months": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "jp-n4-exam",
+      "track": "main",
+      "tier": 2,
+      "mode": "outing",
+      "kind": "milestone",
+      "min": 210,
+      "grants": 2,
+      "title": "Tier 2 proof: sit and pass JLPT N4 (first Sunday of December)",
+      "outcome": "Sit JLPT N4 in Kyoto. Pass = official result ≥90/180 with sectional minimums (results online around late January 2028; certificate follows).",
+      "items": [
+        {
+          "type": "place",
+          "title": "JLPT test venue in Kyoto (admission voucher)",
+          "learn": "Same logistics as N5."
+        }
+      ],
+      "months": [
+        12
+      ],
+      "where": "japan"
+    },
+    {
+      "id": "jp-n3-gram-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "N3 grammar {n}: {t}",
+      "outcome": "Study the pattern group in Bunpro's N3 path (readings + example sentences), add to reviews, write 2 original sentences per pattern and post them on HelloTalk or r/WriteStreakJP for correction. Pass = sentences corrected and Bunpro quiz ≥80%.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Bunpro — JLPT N3 grammar: {t}",
+          "url": "https://bunpro.jp/",
+          "learn": "{learn}"
+        },
+        {
+          "type": "topic",
+          "title": "r/WriteStreakJP (native corrections)",
+          "url": "https://www.reddit.com/r/WriteStreakJP/",
+          "learn": "Natural phrasing feedback."
+        }
+      ],
+      "each": [
+        {
+          "t": "～ようにする / ～ようになる / ～ように",
+          "learn": "Purpose and change-of-state patterns."
+        },
+        {
+          "t": "～ばかり / ～ところ / ～たばかり",
+          "learn": "Aspect nuances: just did, about to, only."
+        },
+        {
+          "t": "～わけ / ～わけではない / ～はず",
+          "learn": "Reasoning and expectation."
+        },
+        {
+          "t": "～によって / ～について / ～に対して",
+          "learn": "Compound particles in written Japanese."
+        },
+        {
+          "t": "～ことになる / ～ことにする / ～ことはない",
+          "learn": "Decisions and necessity."
+        },
+        {
+          "t": "～らしい / ～っぽい / ～ようだ / ～みたいだ",
+          "learn": "Hearsay and appearance contrasts."
+        },
+        {
+          "t": "～させてもらう / ～させていただく / causative-passive review",
+          "learn": "Keigo-adjacent causative uses."
+        },
+        {
+          "t": "～うちに / ～最中に / ～間に",
+          "learn": "Time-span patterns."
+        }
+      ]
+    },
+    {
+      "id": "jp-n3-read-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "N3 reading and listening block {n}",
+      "outcome": "Read 3 NHK News Web Easy articles without furigana toggled on, summarise each in 3 Japanese sentences; then 15 minutes of N3-level listening (NHK Easy audio) with shadowing. Pass = summaries done and ≥80% of words in one article known on first read.",
+      "items": [
+        {
+          "type": "article",
+          "title": "NHK News Web Easy",
+          "url": "https://www3.nhk.or.jp/news/easy/",
+          "learn": "Reading speed; N3-level vocabulary in context."
+        },
+        {
+          "type": "book",
+          "title": "Tadoku free graded readers (NPO Tadoku Supporters), levels 2–3",
+          "learn": "Extensive reading for speed."
+        }
+      ],
+      "repeat": 8
+    },
+    {
+      "id": "jp-n3-life-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Kyoto life in Japanese {n}: {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "place",
+          "title": "Kyoto, real-world task: {t}",
+          "learn": "Unscripted use; write a 5-line Japanese journal entry afterwards."
+        }
+      ],
+      "each": [
+        {
+          "t": "city hall / ward office notice",
+          "learn": "Read a 京都市 notice (e.g. tax, garbage or health check-up letter) fully, list the action required and deadline, then confirm by asking at the ward office counter. Pass = action correct per staff."
+        },
+        {
+          "t": "phone call",
+          "learn": "Make a 3-minute phone call (clinic appointment or delivery re-delivery 再配達) entirely in Japanese. Pass = appointment/redelivery booked."
+        },
+        {
+          "t": "30-minute conversation",
+          "learn": "Hold a 30-minute conversation at Kokoka or with a language partner on a news topic you read. Pass = no switch to English."
+        },
+        {
+          "t": "temple / museum signage",
+          "learn": "Read the Japanese explanation board at a Kyoto temple and summarise it; check against the English board. Pass = main points match."
+        }
+      ]
+    },
+    {
+      "id": "jp-n3-sample",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "test",
+      "min": 105,
+      "title": "JLPT N3 official sample, full timed run",
+      "outcome": "Do the official N3 sample questions in full under exam timing. Pass = ≥65% overall and above sectional minimums; register for the next sitting (around March–April for July, August–September for December).",
+      "items": [
+        {
+          "type": "problem",
+          "title": "JLPT official N3 sample questions",
+          "url": "https://www.jlpt.jp/e/",
+          "learn": "Gap between your level and the 95/180 pass mark."
+        }
+      ]
+    },
+    {
+      "id": "jp-n3-exam",
+      "track": "main",
+      "tier": 3,
+      "mode": "outing",
+      "kind": "milestone",
+      "min": 210,
+      "grants": 3,
+      "title": "Tier 3 proof: sit and pass JLPT N3",
+      "outcome": "Sit JLPT N3 in Kyoto (July or December sitting after registration). Pass = official result ≥95/180 with sectional minimums.",
+      "items": [
+        {
+          "type": "place",
+          "title": "JLPT test venue in Kyoto",
+          "learn": "Exam day logistics as before."
+        }
+      ],
+      "months": [
+        7,
+        12
+      ],
+      "where": "japan",
+      "cost": 50
+    }
+  ]
+}

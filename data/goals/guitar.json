@@ -1,0 +1,607 @@
+{
+ "id": "guitar",
+ "name": "Guitar",
+ "group": "Music",
+ "glyph": "♪",
+ "comparison": "Compared with people who play guitar.",
+ "combine": "max",
+ "summary": "From zero on a ¥6,000–12,000 used acoustic from Hard Off/Mercari, following JustinGuitar's Beginner Course grade by grade in 30–40 minute blocks, with one-minute-change counts and metronome bpm as the measurable progress. Ten named songs build to barre chords, then a 12-bar blues in A and ear transcription; Kyoto open-mic nights and a recorded house-concert set stand in for a paid 45-minute gig.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Guitar",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Five songs with clean chord changes",
+     "proof": "Video-record 5 songs start to finish with no stops, every change landing on the beat at ≥ 80 bpm, all strings of each chord ringing (no buzz/mutes); one-minute changes ≥ 40 for D↔A, A↔E, G↔C and Am↔Em."
+    },
+    {
+     "tier": 2,
+     "text": "10 full songs at tempo, including barre chords",
+     "proof": "Video-record 10 songs played along with the original recordings at full tempo with no stops, including ≥ 3 songs with full barre chords; F (E-shape) and Bm (A-shape) barres ring cleanly on every string (string-by-string check); one-minute change C↔F ≥ 30."
+    },
+    {
+     "tier": 3,
+     "text": "Improvise over a 12-bar blues and learn songs by ear",
+     "proof": "Record 3 choruses of improvisation over an A shuffle backing track using minor pentatonic boxes 1–2 with in-tune bends (checked against a tuner), phrasing in call-and-response; AND work out by ear the chords of 2 songs you've never seen charts for, then confirm ≥ 90% correct against a published chord sheet."
+    },
+    {
+     "tier": 4,
+     "text": "Perform a 45-minute set",
+     "proof": "Play a 45-minute set straight through (≈12 songs, own arrangements, with spoken intros) to ≥ 8 listeners, recorded; ≤ 1 restart in the whole set; plus ≥ 2 Kyoto open-mic slots played before it.",
+     "workaround": "Paid 45-minute gigs need a track record first. Kyoto open-mic nights (bars and live houses run them weekly; usually a drink charge) give real-audience reps in 10–15 minute slots; the full 45 minutes is proven at a house-concert set for friends/colleagues, recorded end to end."
+    },
+    {
+     "tier": 5,
+     "text": "Earn a living from gigs or teaching",
+     "proof": "12 consecutive months where guitar gigs/teaching income covers living costs."
+    },
+    {
+     "tier": 6,
+     "text": "Record or tour with major artists",
+     "proof": "Credited on a major-label release or a national tour as a guitarist."
+    },
+    {
+     "tier": 7,
+     "text": "Have a style other guitarists study",
+     "proof": "Your playing is the subject of published lessons/transcriptions by others."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "g-buy",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Buy a used acoustic and set it up",
+   "outcome": "Buy a used acoustic (Yamaha F/FG-series or similar, ¥6,000–12,000 at Hard Off/Mercari) after checking: neck straight (sight down it), low-E action at 12th fret ≤ 3 mm, no top/bridge cracks, tuners turn smoothly, frets not deeply grooved. Also a clip-on tuner, capo and medium-thin picks. Fit fresh strings if dead.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Hard Off (Kyoto) instrument corner / Mercari",
+     "learn": "Bring the clip-on tuner; play every fret on every string for buzz."
+    },
+    {
+     "type": "article",
+     "title": "JustinGuitar — buying your first guitar / changing strings lessons",
+     "url": "https://www.justinguitar.com/",
+     "learn": "What matters (playability) vs what doesn't (brand, looks)."
+    }
+   ],
+   "cost": 70,
+   "where": "japan"
+  },
+  {
+   "id": "g1-lesson-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Grade 1 · {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "course",
+     "title": "JustinGuitar Beginner Course — Grade 1: {t}",
+     "url": "https://www.justinguitar.com/",
+     "learn": "Follow the lesson, then do the practice routine with a timer."
+    },
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    }
+   ],
+   "each": [
+    {
+     "t": "parts, posture, tuning, holding the pick",
+     "learn": "Tune all 6 strings by tuner in < 2 min; play each open string 4× with a relaxed down-strum at 60 bpm."
+    },
+    {
+     "t": "the D chord and the A chord",
+     "learn": "Both chords ring with all strings clean (pick each string slowly); One-minute changes D↔A ≥ 15."
+    },
+    {
+     "t": "the E chord",
+     "learn": "One-minute changes A↔E ≥ 15 and D↔E ≥ 15; log the counts."
+    },
+    {
+     "t": "first strumming: four down-strums per bar",
+     "learn": "Strum D–A–E progression 4 down-strums per chord at 60 bpm for 2 minutes without stopping."
+    },
+    {
+     "t": "Am and Em",
+     "learn": "One-minute changes Am↔E ≥ 20 (shape shift only) and Em↔D ≥ 15."
+    },
+    {
+     "t": "the G chord and the C chord",
+     "learn": "G and C ring clean; One-minute changes G↔C ≥ 15."
+    },
+    {
+     "t": "'Old Faithful' strumming pattern (D D U U D U)",
+     "learn": "Pattern steady for 2 minutes on G–C–D at 70 bpm with no lost beats (record and check)."
+    },
+    {
+     "t": "Dm and anchor/guide fingers",
+     "learn": "One-minute changes Dm↔Am ≥ 20 using the guide finger; D↔A now ≥ 30."
+    },
+    {
+     "t": "chord-change speed day",
+     "learn": "One-minute changes for D↔A, A↔E, G↔C, Am↔Em, C↔Am: log all; ≥ 30 on at least three."
+    },
+    {
+     "t": "rhythm: changing on beat 1 without stopping",
+     "learn": "Play G–Em–C–D, one bar each, 80 bpm, 3 minutes, every change on beat 1 (record; count late changes = 0)."
+    }
+   ]
+  },
+  {
+   "id": "g1-song-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Song {n}: {t}",
+   "outcome": "Play the whole song with the recording (capo if needed) at ≥ 80% tempo, then full tempo; record a full take with no stops.",
+   "items": [
+    {
+     "type": "course",
+     "title": "JustinGuitar Songs — {t} (lesson/chord sheet)",
+     "url": "https://www.justinguitar.com/",
+     "learn": "{learn}"
+    },
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    }
+   ],
+   "each": [
+    {
+     "t": "Bad Moon Rising — CCR",
+     "learn": "D–A–G changes with Old Faithful; the quick A→G move."
+    },
+    {
+     "t": "Three Little Birds — Bob Marley",
+     "learn": "A–D–E with an off-beat reggae feel."
+    },
+    {
+     "t": "Knockin' on Heaven's Door — Bob Dylan",
+     "learn": "G–D–Am / G–D–C; smooth G↔C."
+    },
+    {
+     "t": "Stand By Me — Ben E. King (in G)",
+     "learn": "G–Em–C–D and the 'two bars each' form."
+    },
+    {
+     "t": "Horse with No Name — America",
+     "learn": "Two-chord song: Em ↔ D6add9/F#; steady 16th-ish strum for 4 minutes."
+    }
+   ]
+  },
+  {
+   "id": "g1-changes-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Chord-change and song review block {n}/3",
+   "outcome": "15 min One-minute changes on your two slowest pairs (log counts; aim ≥ 40); 15 min play two of your songs straight through.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    },
+    {
+     "type": "drill",
+     "title": "One-minute changes log",
+     "learn": "A spreadsheet of counts per pair per day — the graph is the progress."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "g1-proof",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Guitar tier 1 proof: five songs on video",
+   "outcome": "Record all 5 songs (no stops, changes on beat, ≥ 80 bpm) and an One-minute changes test ≥ 40 on D↔A, A↔E, G↔C, Am↔Em.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Video recording",
+     "learn": "Watch back once; note one thing to fix for each song."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "g2-lesson-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Grade 2 · {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "course",
+     "title": "JustinGuitar Beginner Course — Grade 2: {t}",
+     "url": "https://www.justinguitar.com/",
+     "learn": "Follow the lesson, then the practice routine."
+    },
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    }
+   ],
+   "each": [
+    {
+     "t": "Fmaj7 (the F on the way to F)",
+     "learn": "Fmaj7 rings clean; One-minute changes C↔Fmaj7 ≥ 30."
+    },
+    {
+     "t": "dominant 7ths: E7, A7, D7, B7",
+     "learn": "All four clean; play a 12-bar in E with E7–A7–B7, 4 down-strums each, at 80 bpm."
+    },
+    {
+     "t": "Cadd9, Em7, Dsus4, A7sus4 (the 'Wonderwall' shapes)",
+     "learn": "Switch G–Cadd9–Em7 with the anchored 3rd/4th fingers at 90 bpm."
+    },
+    {
+     "t": "eighth-note strumming and palm-muting",
+     "learn": "Constant down-up motion with selective misses; muted chug on Am for 2 minutes at 90 bpm."
+    },
+    {
+     "t": "fingerstyle basics: thumb on the bass, fingers on the top three",
+     "learn": "Arpeggiate Am–C–D–F(maj7) in 6/8 at 70 bpm (House of the Rising Sun pattern)."
+    },
+    {
+     "t": "power chords on the 6th and 5th strings",
+     "learn": "Move a 2-note power chord around frets 1–7 in time at 100 bpm, muted between."
+    }
+   ]
+  },
+  {
+   "id": "barre-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Barre chords {n}/4: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "course",
+     "title": "JustinGuitar Beginner Course — Grade 3: the F barre chord / Bm barre chord lessons",
+     "url": "https://www.justinguitar.com/",
+     "learn": "Thumb position, rolling the index onto its bony edge, using arm weight not grip."
+    },
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    }
+   ],
+   "each": [
+    {
+     "t": "mini-barre and index-finger barre on fret 5",
+     "learn": "Barre all 6 strings at fret 5 (easier) and pick each string: ≥ 5 ring clean."
+    },
+    {
+     "t": "full F barre (E-shape) at fret 1",
+     "learn": "All 6 strings ring when picked individually ≥ 1 in 3 attempts; One-minute changes C↔F ≥ 10."
+    },
+    {
+     "t": "Bm barre (A-shape) at fret 2",
+     "learn": "Bm clean when picked string-by-string; One-minute changes G↔Bm ≥ 10."
+    },
+    {
+     "t": "moving shapes: B, C, Cm, F#m",
+     "learn": "Play G–B–C–Cm (the 'Creep' progression) at 80 bpm for 1 minute; One-minute changes C↔F ≥ 20."
+    }
+   ]
+  },
+  {
+   "id": "g2-song-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Song {n}: {t}",
+   "outcome": "Learn the song, then play along with the original at full tempo; record a full take with no stops.",
+   "items": [
+    {
+     "type": "course",
+     "title": "JustinGuitar Songs — {t} (lesson/chord sheet)",
+     "url": "https://www.justinguitar.com/",
+     "learn": "{learn}"
+    },
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    }
+   ],
+   "each": [
+    {
+     "t": "Wonderwall — Oasis (capo 2)",
+     "learn": "Em7–G–Dsus4–A7sus4 with the 16th-note strum feel; anchored fingers."
+    },
+    {
+     "t": "Let It Be — The Beatles",
+     "learn": "C–G–Am–F with a full F barre by the second chorus."
+    },
+    {
+     "t": "House of the Rising Sun — The Animals",
+     "learn": "Am–C–D–F–Am–E arpeggiated in 6/8; full F barre."
+    },
+    {
+     "t": "Creep — Radiohead",
+     "learn": "G–B–C–Cm barre chords; muted 'chk' accents before the chorus."
+    },
+    {
+     "t": "Wish You Were Here — Pink Floyd",
+     "learn": "Rhythm part (C–D–Am–G and the Em–G verse); intro riff optional."
+    }
+   ]
+  },
+  {
+   "id": "g2-tempo-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Tempo ladder block {n}/3",
+   "outcome": "Pick the 3 weakest of your 10 songs; play each with the metronome starting at 80% tempo, +4 bpm per clean pass, until full tempo; log the max clean bpm.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    },
+    {
+     "type": "drill",
+     "title": "Tempo ladder",
+     "learn": "Speed only increases after a clean pass."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "g2-proof",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Guitar tier 2 proof: ten songs at tempo",
+   "outcome": "Record all 10 songs along with the originals at full tempo, no stops; string-by-string F and Bm check on video; One-minute changes C↔F ≥ 30.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Video set of 10",
+     "learn": "Upload privately as your tier record."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "blues-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Blues {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "course",
+     "title": "JustinGuitar Beginner Course — Grade 3: {t}",
+     "url": "https://www.justinguitar.com/",
+     "learn": "Lesson + the practice routine."
+    },
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    },
+    {
+     "type": "tool",
+     "title": "YouTube 'slow blues shuffle backing track in A' (any)",
+     "learn": "Play over it every session."
+    }
+   ],
+   "each": [
+    {
+     "t": "12-bar blues shuffle rhythm in A",
+     "learn": "A–D–E shuffle (5–6 / 5–7 boogie riff) for 3 full choruses at 90 bpm, changes correct."
+    },
+    {
+     "t": "A minor pentatonic, box 1",
+     "learn": "Play box 1 up and down in 8th notes at 80 bpm from memory, alternate picking; name the root notes."
+    },
+    {
+     "t": "hammer-ons, pull-offs and slides",
+     "learn": "Apply each in 3 short phrases inside box 1 over the backing track."
+    },
+    {
+     "t": "string bending and vibrato",
+     "learn": "Whole-step bend on the G string (7th fret) hits pitch of the 9th fret note — confirm with tuner 8/10 times; add vibrato."
+    },
+    {
+     "t": "five classic blues licks",
+     "learn": "Learn 5 licks (e.g. from JustinGuitar's blues lessons), play each over the turnaround in time."
+    },
+    {
+     "t": "minor pentatonic box 2 and connecting the boxes",
+     "learn": "Move between box 1 and 2 in a single phrase at 80 bpm."
+    },
+    {
+     "t": "phrasing: call and response, leaving space",
+     "learn": "Improvise 2 choruses using only 2-bar phrases + 2 bars of rest; record and critique."
+    }
+   ]
+  },
+  {
+   "id": "ear-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Ear training {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Functional Ear Trainer (Android) / musictheory.net ear trainers",
+     "url": "https://www.musictheory.net/exercises",
+     "learn": "10 minutes of drills at the start of the session."
+    },
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "intervals and scale degrees",
+     "learn": "Identify scale degrees 1–5 in a major key at ≥ 80% in Functional Ear Trainer level 1–2."
+    },
+    {
+     "t": "hearing I–IV–V changes",
+     "learn": "In 3 blues/rock songs, call out the I, IV, V changes on first listen ≥ 80% (check with chords)."
+    },
+    {
+     "t": "transcribe song 1 by ear",
+     "learn": "Find the key (bass notes), then the chords of an unseen simple song (e.g. 'Leaving on a Jet Plane'); then check against a chord sheet: ≥ 90% correct."
+    },
+    {
+     "t": "transcribe song 2 by ear",
+     "learn": "Same with a second unseen song (e.g. 'Brown Eyed Girl' or a J-pop song you like): ≥ 90% correct."
+    },
+    {
+     "t": "learn a riff by ear",
+     "learn": "Work out a single-note riff (e.g. 'Smoke on the Water' / 'Seven Nation Army') by ear before checking a tab."
+    }
+   ]
+  },
+  {
+   "id": "blues-jam-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Blues jam and review block {n}/3",
+   "outcome": "10 min ear-training drill; 20 min improvising over a new backing track (A, E or G shuffle) and recording 2 choruses; 10 min listening back and noting one phrase to keep and one habit to drop.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Metronome app (Android, e.g. Soundbrenner or Pro Metronome)",
+     "learn": "Every exercise against a click; log the bpm."
+    },
+    {
+     "type": "tool",
+     "title": "YouTube blues backing tracks in A, E and G",
+     "learn": "Transposing boxes to new keys by finding the root on the 6th string."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "g3-proof",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Guitar tier 3 proof: blues improv + two songs by ear",
+   "outcome": "Record 3 choruses of improvisation over an A shuffle (boxes 1–2, in-tune bends); show your two by-ear chord charts next to the published charts, ≥ 90% match.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Recording + side-by-side charts",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "set-build",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Build a 45-minute set list",
+   "outcome": "Choose ≈12 songs (your 10 + 2 by-ear arrangements), order them for key/tempo flow, write a 1-line spoken intro per song; time a full run-through at home: 42–48 min.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Set list with timings",
+     "learn": "Openers and closers are your two strongest songs."
+    }
+   ]
+  },
+  {
+   "id": "open-mic-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 150,
+   "title": "Kyoto open mic {n}/2",
+   "outcome": "Sign up and play a 10–15 minute slot (3–4 songs) at a Kyoto open-mic night; recorded; note audience response and one thing to fix.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Kyoto open-mic nights (bars/live houses; search 'オープンマイク 京都')",
+     "learn": "Arrive early to sign up; drink charge typical."
+    }
+   ],
+   "cost": 4,
+   "where": "japan",
+   "repeat": 2
+  },
+  {
+   "id": "g4-proof",
+   "track": "main",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 120,
+   "title": "Guitar tier 4 proof: 45-minute house-concert set",
+   "outcome": "Play the full 45-minute set straight through to ≥ 8 listeners, recorded end to end, ≤ 1 restart.",
+   "items": [
+    {
+     "type": "place",
+     "title": "House concert at home / a rented small room / café that hosts acoustic nights",
+     "learn": "Invite colleagues and friends."
+    }
+   ],
+   "grants": 4,
+   "where": "japan"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "neuro",
+  "name": "Neuroscience",
+  "group": "Intellectual",
+  "glyph": "ψ",
+  "comparison": "Compared with people who study it seriously.",
+  "combine": "max",
+  "summary": "Work through a selection of chapters from one textbook (Bear, Connors & Paradiso, bought used), answering the review questions closed-book. Then learn to read papers with a methods checklist, graded against eLife's public peer reviews. The tier-4 path plays to the learner's coding: reproduce the ERP CORE N170 face effect from open EEG data with MNE-Python. Neuromatch's free compneuro materials connect the textbook to the analysis work.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Neuroscience",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Label the main brain regions and explain an action potential from memory",
+          "proof": "Closed book: label 20 regions on a blank lateral + midsagittal brain diagram (≥18 correct), and in 5 minutes explain the action potential (resting potential, Na+/K+ channel kinetics, threshold, refractory period, propagation, myelin) with a voltage-time sketch. Check against Bear ch.4 and ch.7 figures.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Finish an introductory textbook and answer its questions",
+          "proof": "Answer the end-of-chapter Review Questions closed-book for every assigned chapter of Bear, Connors & Paradiso 'Neuroscience: Exploring the Brain' (4th ed), self-marked against the chapter text at ≥80% per chapter. Then a 40-question mixed recall test across chapters at ≥75%.",
+          "workaround": "No course exam: the book's review questions, self-marked, stand in. A selected-chapter core counts as 'finished' for this tier."
+        },
+        {
+          "tier": 3,
+          "text": "Read a new paper and correctly critique its methods",
+          "proof": "For 3 recent eLife neuroscience papers, write a methods critique before reading the published peer reviews, then compare. Pass = on each paper you independently caught ≥50% of the reviewers' major methodological concerns, and made no claim a reviewer would call a misreading.",
+          "workaround": "eLife's public reviews act as a free answer key for critique skill."
+        },
+        {
+          "tier": 4,
+          "text": "Reproduce a published result from open EEG or fMRI data",
+          "proof": "A public GitHub repo that reproduces the ERP CORE N170 effect (faces vs cars, Kappenman et al. 2021) from the open data with MNE-Python: grand-average waveforms, peak latency and mean-amplitude difference within the paper's reported range, plus a paired test across subjects; README compares your numbers with the paper's.",
+          "workaround": ""
+        },
+        {
+          "tier": 5,
+          "text": "Co-author a peer-reviewed paper",
+          "proof": "Co-authorship on a peer-reviewed neuroscience paper (e.g. via an open-science collaboration like Neuromatch projects or EEGManyPipelines-style efforts)."
+        },
+        {
+          "tier": 6,
+          "text": "Be first author in Neuron or Nature Neuroscience",
+          "proof": "First-author paper in Neuron or Nature Neuroscience."
+        },
+        {
+          "tier": 7,
+          "text": "Make a discovery on the scale of place cells",
+          "proof": "A discovery that reshapes a subfield, comparable to place cells."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "neuro-t1-{n}",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Foundations {n}: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "book", "title": "Bear, Connors & Paradiso — Neuroscience: Exploring the Brain (4th ed): {t}", "learn": "Read the chapter's figures and summary first, then the sections needed to answer the outcome." }
+      ],
+      "each": [
+        { "t": "ch.7 The Structure of the Nervous System, gross anatomy", "learn": "Draw lateral and midsagittal views from memory with 4 lobes, central and lateral sulci, brainstem, cerebellum, corpus callosum. Pass = ≥12 labels correct vs the chapter figures.", "cost": 20 },
+        { "t": "ch.7 subcortical structures and functional areas", "learn": "Add thalamus, hypothalamus, basal ganglia, hippocampus, amygdala, M1, S1, V1, A1, Broca, Wernicke with one-line functions. Pass = 20 labels correct." },
+        { "t": "ch.2 Neurons and Glia", "learn": "Draw a neuron with soma, dendrites, axon hillock, axon, terminal, myelin, node of Ranvier; name 3 glial types and their jobs. Pass = all correct." },
+        { "t": "ch.3 The Neuronal Membrane at Rest", "learn": "Compute E_K and E_Na with the Nernst equation for the book's ion concentrations, and explain why the resting potential is near E_K. Pass = values within 5 mV of the book." },
+        { "t": "ch.4 The Action Potential", "learn": "Sketch the AP voltage trace and overlay g_Na and g_K over time; explain threshold, overshoot, absolute vs relative refractory period, saltatory conduction. Pass = sketch matches the chapter's figure." }
+      ]
+    },
+    {
+      "id": "neuro-t1-drill",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "practice", "min": 40,
+      "title": "Blank-brain and action-potential recall drill",
+      "outcome": "Label a blank brain (lateral + midsagittal, 20 targets) and explain the AP aloud in 5 minutes, recorded. Pass = ≥18/20 and no step of the AP missing.",
+      "items": [
+        { "type": "drill", "title": "Blank brain diagram (print or draw) + phone voice recorder", "learn": "Find the 2–3 items you keep missing; make Anki cards for those only." }
+      ]
+    },
+    {
+      "id": "neuro-t1-milestone",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "milestone", "min": 30, "grants": 1,
+      "title": "Tier 1 proof: regions + action potential from memory",
+      "outcome": "One week after the drill, repeat cold: ≥18/20 regions and a complete AP explanation with a voltage-time sketch, checked against Bear ch.4 and ch.7.",
+      "items": [
+        { "type": "drill", "title": "Cold recall test", "learn": "Spacing proves it's in long-term memory." }
+      ]
+    },
+    {
+      "id": "neuro-ch-{n}",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Bear et al. {t}",
+      "outcome": "Read the chapter (figures, bold terms, summary), then answer all its end-of-chapter Review Questions closed-book. Pass = ≥80% correct when checked against the text.",
+      "items": [
+        { "type": "book", "title": "Bear, Connors & Paradiso — Neuroscience: Exploring the Brain (4th ed), {t}", "learn": "{learn}" }
+      ],
+      "each": [
+        { "t": "ch.5 Synaptic Transmission", "learn": "Vesicle release cycle (Ca2+ entry, SNAREs); EPSP/IPSP; quantal analysis; spatial and temporal summation." },
+        { "t": "ch.6 Neurotransmitter Systems", "learn": "Glutamate, GABA, ACh, monoamines: synthesis, receptors (ionotropic vs metabotropic), G-protein cascades." },
+        { "t": "ch.9 The Eye", "learn": "Phototransduction cascade; rods vs cones; ON/OFF center-surround ganglion cells." },
+        { "t": "ch.10 The Central Visual System", "learn": "Retina→LGN→V1 path; orientation and direction selectivity; dorsal vs ventral streams." },
+        { "t": "ch.12 The Somatic Sensory System", "learn": "Mechanoreceptor types; dorsal column vs spinothalamic pathways; somatotopy and cortical plasticity." },
+        { "t": "ch.13 Spinal Control of Movement", "learn": "Motor units; muscle spindle and stretch reflex; Golgi tendon organ; central pattern generators." },
+        { "t": "ch.14 Brain Control of Movement", "learn": "M1 population coding; basal ganglia direct/indirect loops (Parkinson's, Huntington's); cerebellum as error correction." },
+        { "t": "ch.16 Motivation", "learn": "Hypothalamic control of feeding (leptin, arcuate nucleus); dopamine and reward prediction." },
+        { "t": "ch.18 Brain Mechanisms of Emotion", "learn": "Amygdala and fear conditioning; why the Papez circuit and James-Lange theory were revised." },
+        { "t": "ch.19 Brain Rhythms and Sleep", "learn": "EEG rhythms and their generators; sleep stages; circadian control by the SCN." },
+        { "t": "ch.21 The Resting Brain, Attention, and Consciousness", "learn": "Default mode network; attention effects on neural responses; neural correlates of consciousness." },
+        { "t": "ch.22 Mental Illness", "learn": "Monoamine and glutamate hypotheses; how antidepressants and antipsychotics act; limits of the evidence." },
+        { "t": "ch.24 Memory Systems", "learn": "Declarative vs procedural; patient H.M.; hippocampus, place cells and spatial memory." },
+        { "t": "ch.25 Molecular Mechanisms of Learning and Memory", "learn": "LTP/LTD; NMDA receptor as coincidence detector; Aplysia sensitisation; CaMKII and consolidation." }
+      ]
+    },
+    {
+      "id": "neuro-t2-milestone",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "milestone", "min": 40, "grants": 2,
+      "title": "Tier 2 proof: 40-question mixed recall test",
+      "outcome": "Write 40 questions drawn from your review-question answers across all 18 chapters a week before; answer closed-book. Pass = ≥30/40, and every chapter's review questions logged at ≥80%.",
+      "items": [
+        { "type": "drill", "title": "Self-made mixed test", "learn": "Interleaving across chapters shows integrated knowledge." }
+      ]
+    },
+    {
+      "id": "neuro-checklist",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Build a 15-item methods checklist",
+      "outcome": "Write a 15-item checklist (sample size/power, preregistration, multiple comparisons, circular analysis, controls, effect sizes, exclusion criteria, reverse inference, etc.), each item tied to a source. Pass = every item has a one-line 'what to look for'.",
+      "items": [
+        { "type": "paper", "title": "Button et al. (2013) 'Power failure: why small sample size undermines the reliability of neuroscience', Nature Reviews Neuroscience", "learn": "Low power inflates effect sizes and lowers positive predictive value." },
+        { "type": "paper", "title": "Poldrack et al. (2017) 'Scanning the horizon: towards transparent and reproducible neuroimaging research', Nature Reviews Neuroscience", "learn": "Analytic flexibility, circularity, multiple comparisons, preregistration." },
+        { "type": "paper", "title": "Kriegeskorte et al. (2009) 'Circular analysis in systems neuroscience: the dangers of double dipping', Nature Neuroscience", "learn": "Selecting data with the same test you then report." }
+      ]
+    },
+    {
+      "id": "neuro-nma-{n}",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Neuromatch CompNeuro: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "course", "title": "Neuromatch Academy Computational Neuroscience course book — {t}", "url": "https://compneuro.neuromatch.io/", "learn": "Run the Colab notebook cells and do every coding exercise." }
+      ],
+      "each": [
+        { "t": "Model Types day, tutorials 1–3", "learn": "Explain 'what', 'how' and 'why' models with the ISI example. Pass = all exercises run and a 3-sentence summary of each model type." },
+        { "t": "Model Fitting day, tutorials 1–3", "learn": "Fit by MSE and by maximum likelihood; bootstrap confidence intervals. Pass = exercises complete and bootstrap CI computed." }
+      ]
+    },
+    {
+      "id": "neuro-crit-{n}",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "practice", "min": 40,
+      "title": "Paper critique {n}: an eLife neuroscience paper",
+      "outcome": "Pick a recent eLife neuroscience paper with public reviews; read abstract, figures and methods; write a 400-word methods critique using your checklist BEFORE opening the reviews; then compare. Pass = you caught ≥50% of the reviewers' major methodological concerns.",
+      "items": [
+        { "type": "article", "title": "eLife — Neuroscience papers with public reviews and eLife assessment", "url": "https://elifesciences.org/subjects/neuroscience", "learn": "The reviewers' 'weaknesses' sections are your answer key." },
+        { "type": "drill", "title": "Your 15-item methods checklist", "learn": "Go through every item; note which ones the paper fails or doesn't report." }
+      ],
+      "repeat": 3
+    },
+    {
+      "id": "neuro-t3-milestone",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "milestone", "min": 40, "grants": 3,
+      "title": "Tier 3 proof: three critiques matched against reviewers",
+      "outcome": "Tabulate the 3 critiques vs reviewer concerns. Pass = ≥50% hit rate on each and no misreadings.",
+      "items": [
+        { "type": "drill", "title": "Critique vs review comparison table", "learn": "Which checklist items you keep missing; add them to your checklist." }
+      ]
+    },
+    {
+      "id": "neuro-repro-{n}",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "project", "min": 40,
+      "title": "Reproduce ERP CORE N170, step {n}: {t}",
+      "outcome": "{learn}",
+      "items": [],
+      "each": [
+        { "t": "MNE-Python basics on the sample dataset", "learn": "Work through the MNE tutorial 'Overview of MEG/EEG analysis with MNE-Python': load raw, filter, find events, epoch, average. Pass = evoked plot produced.",
+          "items": [ { "type": "tool", "title": "MNE-Python tutorials", "url": "https://mne.tools/stable/auto_tutorials/index.html", "learn": "Raw → Epochs → Evoked pipeline; ICA for eye artefacts." } ] },
+        { "t": "read the target paper", "learn": "Extract the N170 pipeline from the paper: filters, reference, epoch window, baseline, artefact rejection, electrode (PO8), measurement window and reported values. Pass = one-page spec with every parameter.",
+          "items": [ { "type": "paper", "title": "Kappenman et al. (2021) 'ERP CORE: An open resource for human event-related potential research', NeuroImage", "learn": "The N170 face vs car paradigm and its reported grand-average results." } ] },
+        { "t": "get the data and load one subject", "learn": "Download the ERP CORE N170 data (OSF; BIDS version used by the MNE-BIDS-Pipeline examples) and load subject 1 with events. Pass = raw plotted with correct event codes.",
+          "items": [ { "type": "tool", "title": "ERP CORE dataset (search 'ERP CORE OSF N170'); MNE-BIDS", "learn": "Event code mapping for faces, cars, scrambled." } ] },
+        { "t": "preprocess one subject", "learn": "Apply the paper's filters, re-reference, ICA for blinks, epoch and reject artefacts. Pass = faces vs cars evoked at PO8 shows a negative peak near 170 ms.",
+          "items": [ { "type": "tool", "title": "MNE-Python: filtering, ICA, Epochs, reject", "url": "https://mne.tools/", "learn": "Match each parameter to your spec sheet." } ] },
+        { "t": "batch all subjects", "learn": "Turn the pipeline into a script over all subjects; save per-subject evokeds. Pass = script runs end-to-end with a log of rejected trials per subject.",
+          "items": [ { "type": "tool", "title": "Python script + MNE", "learn": "Reproducibility: fixed seeds for ICA, pinned versions." } ] },
+        { "t": "grand average and stats", "learn": "Grand-average waveforms; mean amplitude in the paper's window; paired t-test faces vs cars across subjects. Pass = effect direction and size within the paper's reported range.",
+          "items": [ { "type": "tool", "title": "MNE grand_average + scipy.stats.ttest_rel", "learn": "Compare your table with the paper's numbers." } ] },
+        { "t": "write-up", "learn": "README with method spec, figures and a table of your vs published values; explain any discrepancy. Pass = repo public and reproducible from a fresh clone.",
+          "items": [ { "type": "tool", "title": "GitHub", "learn": "Environment file, single run command." } ] }
+      ]
+    },
+    {
+      "id": "neuro-t4-milestone",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "milestone", "min": 40, "grants": 4,
+      "title": "Tier 4 proof: N170 reproduced from open data",
+      "outcome": "Public repo reproduces the ERP CORE N170 faces-vs-cars effect within the paper's reported range; fresh-clone run succeeds. Optional: share on the MNE forum for comment.",
+      "items": [
+        { "type": "topic", "title": "MNE Forum", "url": "https://mne.discourse.group/", "learn": "Expert eyes on your pipeline choices." }
+      ]
+    }
+  ]
+}

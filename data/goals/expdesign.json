@@ -1,0 +1,748 @@
+{
+ "id": "expdesign",
+ "name": "Experimental design",
+ "group": "Intellectual",
+ "glyph": "⚗",
+ "comparison": "Compared with people who work with data.",
+ "combine": "max",
+ "summary": "Learn every inference concept by simulating it in Python (Lakens, Greenland's 25 misinterpretations, What If ch. 1–7) to reach tier 1. Then write two design documents whose power is checked analytically and by simulation for tier 2. For tier 3, preregister and run a blinded caffeine N-of-1 trial (≈$12) and a framing replication on Prolific (≤$35), then publish both as open OSF preprints. McElreath's Rethinking and an observational causal project are the path to tier 4.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Experimental design",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Explain p-values, confidence intervals and confounding correctly",
+     "proof": "Written answers to all 25 misinterpretations in Greenland et al. (2016) explaining why each is wrong (≥23 correct against the paper), plus a DAG-based explanation of confounding for 3 real news headlines, posted publicly."
+    },
+    {
+     "tier": 2,
+     "text": "Design a randomised experiment with a power calculation",
+     "proof": "A complete design document (question, estimand, randomisation and blinding scheme, outcome, analysis plan, smallest effect size of interest, power analysis) whose analytic power (statsmodels/G*Power) is confirmed within ±0.03 by your own 5,000-run simulation."
+    },
+    {
+     "tier": 3,
+     "text": "Preregister, run and publish your own experiment",
+     "proof": "A time-stamped OSF/AsPredicted preregistration, data collected exactly per plan (deviations listed), open data + code, and a write-up published as an OSF Preprint and a blog post.",
+     "workaround": "No lab or IRB access: a blinded N-of-1 self-experiment and a ≤$35 Prolific survey replication with minimal-risk tasks are legitimate, cheap, and publishable as open preprints."
+    },
+    {
+     "tier": 4,
+     "text": "Build causal models that survive expert review",
+     "proof": "A DAG-based causal analysis of a public observational dataset (adjustment-set justification, sensitivity analysis) posted as a preprint and on Cross Validated / a methods forum, with substantive critiques from at least two people with stats publications addressed in a revision."
+    },
+    {
+     "tier": 5,
+     "text": "Be the lead statistician on peer-reviewed studies",
+     "proof": "Named lead statistician on ≥2 peer-reviewed papers."
+    },
+    {
+     "tier": 6,
+     "text": "Publish a method other researchers adopt",
+     "proof": "A methods paper/package cited and used by independent groups."
+    },
+    {
+     "tier": 7,
+     "text": "Create a standard method, such as the bootstrap",
+     "proof": "A method taught in standard statistics curricula."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "ed-pval-1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "What a p-value is: simulate it",
+   "outcome": "Simulate 10,000 two-group t-tests under H0 and under d = 0.5 (n = 30/group) in Python; show p is uniform under H0 and state the power at α = .05 (≈0.48); plot both histograms.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Daniël Lakens — Improving Your Statistical Inferences (Coursera, free audit), week 1: p-values",
+     "learn": "p = P(data this extreme | H0) — not P(H0 | data); distribution of p under H0 and H1."
+    },
+    {
+     "type": "book",
+     "title": "Lakens — Improving Your Statistical Inferences (free online book), ch. 1 'Using p-values to test a hypothesis'",
+     "learn": "Neyman–Pearson error control vs Fisherian evidence."
+    },
+    {
+     "type": "tool",
+     "title": "Python: numpy + scipy.stats.ttest_ind",
+     "learn": "Simulation as the way to check every statistical claim."
+    }
+   ]
+  },
+  {
+   "id": "ed-pval-2",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Errors, power and the garden of forking paths",
+   "outcome": "Simulate optional stopping (peek every 10 subjects up to 100) and show the false-positive rate inflates above .05 (≈0.15–0.20); write 3 sentences on why.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Simmons, Nelson & Simonsohn (2011) — 'False-Positive Psychology', Psychological Science",
+     "learn": "Four researcher degrees of freedom that push FPR to ~60%; the 21-word disclosure solution."
+    },
+    {
+     "type": "paper",
+     "title": "Gelman & Loken (2013) — 'The garden of forking paths'",
+     "learn": "Why p-hacking needs no conscious fishing."
+    }
+   ]
+  },
+  {
+   "id": "ed-asa",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "ASA statement on p-values",
+   "outcome": "Restate the ASA's 6 principles in your own words from memory; all 6 correct vs the paper.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Wasserstein & Lazar (2016) — 'The ASA Statement on p-Values: Context, Process, and Purpose', The American Statistician",
+     "learn": "Six principles; p does not measure effect size or importance."
+    }
+   ]
+  },
+  {
+   "id": "ed-ci",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Confidence intervals: coverage by simulation",
+   "outcome": "Simulate 1,000 95% CIs for a mean (n = 20); count coverage (≈95%); demonstrate why 'there is a 95% probability the true value is in this interval' is wrong for a single realised CI.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Lakens online book, ch. 'Confidence intervals'",
+     "learn": "Coverage is a property of the procedure; CI ↔ test duality; CIs and replication."
+    },
+    {
+     "type": "article",
+     "title": "Kristoffer Magnusson — 'Interpreting Confidence Intervals' interactive visualisation (rpsychologist.com)",
+     "learn": "Watch coverage change with n and confidence level."
+    }
+   ]
+  },
+  {
+   "id": "ed-es",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Effect sizes and their uncertainty",
+   "outcome": "Compute Cohen's d, Hedges' g and their 95% CIs by hand-coded formula for 2 datasets; match pingouin/statsmodels outputs to 3 dp.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Lakens online book, ch. 'Effect sizes'",
+     "learn": "Standardised vs raw effects; why small studies overestimate (winner's curse)."
+    },
+    {
+     "type": "tool",
+     "title": "pingouin or statsmodels",
+     "learn": "Cross-check."
+    }
+   ]
+  },
+  {
+   "id": "ed-greenland",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Greenland et al.: 25 misinterpretations",
+   "outcome": "Before reading each explanation, write why misinterpretation 1–25 is wrong; then grade yourself against the paper; ≥20 correct on first pass (re-do misses a week later).",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Greenland, Senn, Rothman, Carlin, Poole, Goodman & Altman (2016) — 'Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations', European Journal of Epidemiology",
+     "learn": "The canonical list of wrong readings of p, CIs and power."
+    }
+   ]
+  },
+  {
+   "id": "ed-whatif-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Hernán & Robins 'What If' ch. {t}",
+   "outcome": "Answer the chapter's fine-points questions in your own words and work its numeric example; all reproduced correctly.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Hernán & Robins — Causal Inference: What If (free PDF from the Harvard HSPH site), ch. {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "1: A definition of causal effect",
+     "learn": "Potential outcomes Y^a; individual vs average causal effect; association ≠ causation (Zeus's family example)."
+    },
+    {
+     "t": "2: Randomized experiments",
+     "learn": "Exchangeability Y^a ⫫ A; why randomisation delivers it; conditional randomisation, standardisation and IP weighting."
+    },
+    {
+     "t": "3: Observational studies",
+     "learn": "Identifiability conditions: exchangeability, positivity, consistency; the target-trial idea."
+    },
+    {
+     "t": "6: Graphical representation of causal effects",
+     "learn": "DAGs, d-separation, paths; how to read conditional independences off a graph."
+    },
+    {
+     "t": "7: Confounding",
+     "learn": "Backdoor criterion; confounders vs mediators; why 'adjust for everything' fails."
+    }
+   ]
+  },
+  {
+   "id": "ed-simpson",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Simpson's paradox and DAGs on real data",
+   "outcome": "Reproduce the UC Berkeley 1973 admissions reversal (or kidney-stone data) in pandas; draw the DAG in dagitty.net; state which estimate answers which causal question.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "dagitty.net (free browser tool)",
+     "learn": "Draw DAGs; let it list adjustment sets."
+    },
+    {
+     "type": "topic",
+     "title": "Bickel, Hammel & O'Connell (1975) — Sex bias in graduate admissions",
+     "learn": "Aggregation reversal explained by a confounder/mediator."
+    }
+   ]
+  },
+  {
+   "id": "ed-news",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Confounding in 3 news headlines (public post)",
+   "outcome": "Pick 3 recent 'X linked to Y' headlines; for each draw a DAG with ≥2 plausible confounders, say what design would identify the effect; publish as a blog post.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "dagitty.net + blog",
+     "learn": "Applying confounding reasoning to real claims in public."
+    }
+   ]
+  },
+  {
+   "id": "ed-t1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 50,
+   "title": "Milestone T1: Greenland ≥23/25 + confounding post",
+   "outcome": "Retake all 25 Greenland misinterpretations cold (shuffled order, 50 min): ≥23 correct; news-confounding post published → tier 1.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Greenland et al. 2016",
+     "learn": "Proof of tier 1."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "ed-rand",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Randomisation, blocking, blinding and crossover designs",
+   "outcome": "Write a 1-page comparison of completely randomised, blocked, and crossover (incl. N-of-1 multi-crossover) designs: when each reduces variance and its threats (carry-over, period effects).",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Duflo, Glennerster & Kremer (2007) — 'Using Randomization in Development Economics Research: A Toolkit' (NBER technical WP 333)",
+     "learn": "Stratification, power, clustering, threats to validity — practical."
+    },
+    {
+     "type": "paper",
+     "title": "Kravitz & Duan (eds.) — 'Design and Implementation of N-of-1 Trials: A User's Guide' (AHRQ 2014, free)",
+     "learn": "Multi-crossover design, washout, blinding, analysis of single-patient trials."
+    }
+   ]
+  },
+  {
+   "id": "ed-power-1",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Power analysis: concepts and sample-size justification",
+   "outcome": "List the 6 ways to justify sample size from Lakens (2022) and pick one for each of 3 hypothetical studies, with reasons.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Lakens (2022) — 'Sample Size Justification', Collabra: Psychology",
+     "learn": "Resource constraints, a priori power, SESOI, accuracy, heuristics; why 'd = 0.5 by convention' is weak."
+    },
+    {
+     "type": "book",
+     "title": "Lakens online book, ch. 'Sample size justification' and 'Equivalence testing'",
+     "learn": "Smallest effect size of interest; TOST."
+    }
+   ]
+  },
+  {
+   "id": "ed-power-2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Power with statsmodels and G*Power",
+   "outcome": "Compute n for d = 0.3/0.5, α = .05, power = .8/.9 for two-sample and paired t-tests in statsmodels.stats.power and G*Power; all four tools/values agree within 1 participant.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "statsmodels.stats.power (TTestIndPower, TTestPower)",
+     "learn": "solve_power for n, effect or power."
+    },
+    {
+     "type": "tool",
+     "title": "G*Power 3.1 (free, macOS)",
+     "learn": "Cross-check; the paired-design advantage via correlation ρ."
+    }
+   ]
+  },
+  {
+   "id": "ed-power-3",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Simulation-based power for your real designs",
+   "outcome": "Write a simulation that estimates power for (a) an N-of-1 crossover with autocorrelated daily outcomes and (b) a two-arm proportion test (framing effect); 5,000 runs each; analytic answers matched within ±0.03 where an analytic formula exists.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "numpy + statsmodels",
+     "learn": "Simulate data-generating process → analysis → reject? → average; handles designs formulas can't."
+    },
+    {
+     "type": "article",
+     "title": "DeclareDesign — 'MIDA' framework docs (declaredesign.org)",
+     "learn": "Model, Inquiry, Data strategy, Answer strategy: a checklist for designs."
+    }
+   ]
+  },
+  {
+   "id": "ed-ancova",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Covariate adjustment and blocking as free power",
+   "outcome": "Simulate a two-arm RCT with a baseline covariate (ρ = 0.5 with outcome); show ANCOVA cuts required n by ≈(1−ρ²) vs a raw t-test at equal power; 2,000 runs.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "statsmodels OLS",
+     "learn": "Pre-specified covariate adjustment raises precision without bias in randomised trials."
+    }
+   ]
+  },
+  {
+   "id": "ed-tost",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Equivalence testing (TOST) and SESOI",
+   "outcome": "Run TOST on 2 simulated datasets (one equivalent, one not) with bounds ±0.3 d; compute required n for 90% power to show equivalence; match Lakens' TOSTER / statsmodels ttost_ind output.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Lakens, Scheel & Isager (2018) — 'Equivalence Testing for Psychological Research: A Tutorial', AMPPS",
+     "learn": "How to support 'no meaningful effect' instead of misreading p > .05."
+    },
+    {
+     "type": "tool",
+     "title": "statsmodels.stats.weightstats.ttost_ind",
+     "learn": "TOST in Python."
+    }
+   ]
+  },
+  {
+   "id": "ed-consort",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Critique a published RCT with the CONSORT checklist",
+   "outcome": "Score one open-access RCT against the 25-item CONSORT 2010 checklist; list its 3 biggest design threats (allocation concealment, attrition, outcome switching) with evidence; compare against its trial registration.",
+   "items": [
+    {
+     "type": "article",
+     "title": "CONSORT 2010 Statement and checklist (consort-statement.org)",
+     "learn": "What a complete randomised-trial report must contain."
+    },
+    {
+     "type": "tool",
+     "title": "ClinicalTrials.gov registry entry for the trial",
+     "learn": "Detect outcome switching between registration and paper."
+    }
+   ]
+  },
+  {
+   "id": "ed-design-n1",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Design doc: blinded caffeine N-of-1 trial",
+   "outcome": "Full design doc: question (does 100 mg caffeine vs placebo change Stroop/PVT reaction time 45 min later?), estimand, 20 blocks with random order per block, blinding with opaque numbered capsules prepared in one batch with a sealed key, outcome, washout, primary analysis, SESOI, simulated power ≥0.8.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Kravitz & Duan N-of-1 guide, ch. on design and statistical analysis",
+     "learn": "Block randomisation and blinding at N = 1."
+    },
+    {
+     "type": "tool",
+     "title": "PsyToolkit (free online) or a Python PVT/Stroop script",
+     "learn": "Validated reaction-time outcome."
+    }
+   ]
+  },
+  {
+   "id": "ed-design-prolific",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Design doc: online framing-effect replication",
+   "outcome": "Design doc for replicating Tversky & Kahneman (1981) 'Asian disease' framing between subjects on Prolific: hypotheses, attention check, exclusion rules, χ²/logistic analysis, power for the smallest effect you can afford (≈120 participants, ~$35 budget).",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Tversky & Kahneman (1981) — 'The Framing of Decisions and the Psychology of Choice', Science",
+     "learn": "Original effect size (72% vs 22%) and materials."
+    },
+    {
+     "type": "paper",
+     "title": "Klein et al. (2014) — 'Investigating variation in replicability: A Many Labs replication project', Social Psychology",
+     "learn": "Replication effect size for framing — use it, not the original, for power."
+    }
+   ]
+  },
+  {
+   "id": "ed-t2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone T2: design doc with verified power",
+   "outcome": "One of the two design docs complete with analytic power (statsmodels/G*Power) confirmed by your own 5,000-run simulation within ±0.03 → tier 2.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Design doc + simulation notebook in a public repo",
+     "learn": "Proof of tier 2."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "ed-prereg",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Preregister the N-of-1 trial on OSF",
+   "outcome": "Fill the OSF Preregistration (or AsPredicted 9-question) form from the design doc; submit; time-stamped registration link saved.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OSF Registries — preregistration template",
+     "url": "https://osf.io",
+     "learn": "Hypotheses, design, sampling plan, variables, analysis plan, inference criteria."
+    },
+    {
+     "type": "tool",
+     "title": "AsPredicted.org",
+     "learn": "Lightweight alternative; keep private until publication."
+    }
+   ]
+  },
+  {
+   "id": "ed-prep",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Prepare blinded capsules and randomisation key",
+   "outcome": "Generate block randomisation with a recorded seed; fill 20 caffeine (100 mg) and 20 placebo (rice flour) opaque capsules; number bottles; seal the key in an envelope; pilot the RT task twice. Safety: skip caffeine arm if you have heart/anxiety issues; keep total intake < 400 mg/day.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Empty size-0 opaque gelatin capsules + caffeine tablets (drugstore) + rice flour",
+     "learn": "Blinding hardware for ≈$12."
+    },
+    {
+     "type": "tool",
+     "title": "Python random with fixed seed",
+     "learn": "Auditable allocation."
+    }
+   ],
+   "cost": 12
+  },
+  {
+   "id": "ed-collect-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 30,
+   "title": "N-of-1 data collection, days {n}×4−3 to {n}×4",
+   "outcome": "Take the assigned capsule each morning, run the RT task 45 min later at the same time, log sleep and prior caffeine; 4 days complete with no missing data (or deviation logged).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "PsyToolkit/Python RT task + data log spreadsheet",
+     "learn": "Protocol adherence is the skill."
+    }
+   ],
+   "repeat": 5
+  },
+  {
+   "id": "ed-analyse-n1",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Analyse N-of-1 data exactly per preregistration",
+   "outcome": "Unseal the key; run the preregistered analysis (paired difference per block, CI, randomisation test); separately label any exploratory analyses; notebook in a public repo.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Python: scipy, statsmodels; Jupyter",
+     "learn": "Confirmatory vs exploratory separation."
+    },
+    {
+     "type": "book",
+     "title": "Lakens online book, ch. on preregistration and transparency",
+     "learn": "How to report deviations honestly."
+    }
+   ]
+  },
+  {
+   "id": "ed-prolific-build",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Build and preregister the Prolific framing study",
+   "outcome": "Build the 2-condition survey in jsPsych hosted on GitHub Pages with DataPipe to OSF (or a free survey tool with random assignment); preregister on AsPredicted/OSF; pilot with 3 friends.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "jsPsych + DataPipe (pipe.jspsych.org, free) + GitHub Pages",
+     "learn": "Free hosting and data storage for an online experiment."
+    },
+    {
+     "type": "tool",
+     "title": "AsPredicted.org",
+     "learn": "Preregistration."
+    }
+   ]
+  },
+  {
+   "id": "ed-prolific-run",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Run the Prolific study (≤ $35)",
+   "outcome": "Launch to ~120 participants at Prolific's fair-pay minimum for a ~1–2 min task; apply preregistered exclusions; data saved to OSF; total spend ≤ $35.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Prolific (prolific.com) researcher account",
+     "learn": "Recruitment, fair pay, attention checks."
+    }
+   ],
+   "cost": 35
+  },
+  {
+   "id": "ed-prolific-analyse",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Analyse the framing replication",
+   "outcome": "Preregistered χ² / logistic regression with odds ratio and 95% CI; compare to the original and Many Labs estimates in a forest-style plot.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Python statsmodels + matplotlib",
+     "learn": "Effect-size comparison across studies."
+    }
+   ]
+  },
+  {
+   "id": "ed-write-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Write-up session {n}: {t}",
+   "outcome": "Draft {t}; done when the section passes the checklist item in the learn field.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Write-up (OSF Preprint + blog)",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "introduction and methods",
+     "learn": "Methods detailed enough for exact replication; links to prereg."
+    },
+    {
+     "t": "results, deviations and limitations",
+     "learn": "Confirmatory results first; every deviation listed; limitations of N-of-1 / online samples."
+    },
+    {
+     "t": "final edit, figures, open data and posting",
+     "learn": "Data + code on OSF; preprint submitted to OSF Preprints / PsyArXiv; blog version posted."
+    }
+   ]
+  },
+  {
+   "id": "ed-t3",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone T3: preregistered study published",
+   "outcome": "At least one study with time-stamped preregistration, open data/code, and a public OSF preprint + blog post → tier 3.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OSF project page + preprint link",
+     "url": "https://osf.io",
+     "learn": "Proof of tier 3."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "reth-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 60,
+   "title": "Statistical Rethinking 2023 lecture {n}: {t}",
+   "outcome": "Watch the lecture; do the matching homework problem in Python (PyMC or numpyro port); answers match the posted solutions.",
+   "items": [
+    {
+     "type": "video",
+     "title": "Richard McElreath — Statistical Rethinking 2023, lecture {n}: {t}",
+     "url": "https://github.com/rmcelreath/stat_rethinking_2023",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "The Golem of Prague",
+     "learn": "Causal models before statistical models; the 'owl drawing' workflow."
+    },
+    {
+     "t": "The Garden of Forking Data",
+     "learn": "Bayesian updating by counting; posterior as relative plausibility."
+    },
+    {
+     "t": "Geocentric Models",
+     "learn": "Linear regression as a generative model; prior predictive simulation."
+    },
+    {
+     "t": "Categories and Curves",
+     "learn": "Indicator/index variables; splines; total vs direct effects."
+    },
+    {
+     "t": "Elemental Confounds",
+     "learn": "Fork, pipe, collider, descendant — and what conditioning does to each."
+    },
+    {
+     "t": "Good and Bad Controls",
+     "learn": "Backdoor criterion in practice; bad controls (colliders, post-treatment); the 'Table 2 fallacy'."
+    }
+   ]
+  },
+  {
+   "id": "ed-causal-proj",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Causal analysis of a public observational dataset",
+   "outcome": "Pick a public dataset (e.g. NHANES); preregister the DAG and adjustment set; estimate with regression + IP weighting; run an E-value sensitivity analysis; post as preprint and request critique on Cross Validated.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Hernán & Robins 'What If' ch. 12–13 (IP weighting, standardisation)",
+     "learn": "Two estimators of the same causal effect that should agree."
+    },
+    {
+     "type": "paper",
+     "title": "VanderWeele & Ding (2017) — 'Sensitivity Analysis in Observational Research: Introducing the E-Value', Annals of Internal Medicine",
+     "learn": "How strong unmeasured confounding would need to be."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "id": "snow",
+ "name": "Skiing and snowboarding",
+ "group": "Physical",
+ "glyph": "SK",
+ "comparison": "Compared with people who ski or ride.",
+ "combine": "max",
+ "summary": "Chose skiing over snowboarding: easy rentals, one cheap group lesson plus filmed self-coaching gets a beginner to parallel fast, and fewer slam-heavy days. About 10 snow days Jan–Mar (Biwako Valley / Hakodateyama day trips, one 2-day Hakuba trip, one early-December day) follow a drill ladder from snowplough to parallel to carving to bumps/powder, each day ending with a filmed check. Only small items are bought; everything else is rented.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Skiing",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Link turns down a full beginner run",
+     "proof": "Video: full green run, ≥10 linked turns, no stops or falls."
+    },
+    {
+     "tier": 2,
+     "text": "Ride every intermediate run in control",
+     "proof": "Every red run at one resort in a day without falls + video of 10 linked parallel turns on the steepest red."
+    },
+    {
+     "tier": 3,
+     "text": "Carve advanced runs and ride powder",
+     "proof": "Video: 10 carved turns on a black run + 200 m linked turns in fresh in-bounds powder.",
+     "workaround": "Powder only in-bounds at Hakuba; no off-piste without avalanche training and a guide."
+    },
+    {
+     "tier": 4,
+     "text": "Ride steep off-piste, or hold an entry-level instructor certificate",
+     "proof": "SAJ 準指導員 (assistant instructor) certificate, or a guided steep off-piste descent with avalanche kit and course.",
+     "workaround": "Backlog: SAJ 1級 badge is the realistic next proof (prerequisite for instructor training)."
+    },
+    {
+     "tier": 5,
+     "text": "Hold a top-level instructor certificate",
+     "proof": "SAJ 指導員 or ISIA-level certificate."
+    },
+    {
+     "tier": 6,
+     "text": "Compete nationally",
+     "proof": "National-level race/freeride results."
+    },
+    {
+     "tier": 7,
+     "text": "Compete in the World Cup",
+     "proof": "FIS World Cup start."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "ski-video-1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 30,
+   "title": "Pre-season: wedge turns and stopping, video primer",
+   "outcome": "Write the 4 cues for a wedge turn (tips together, pressure outside ski, look down the fall line, hands forward) and the 2 ways to stop; identify them in 3 clips.",
+   "items": [
+    {
+     "type": "video",
+     "title": "Stomp It Tutorials (YouTube) — 'first day skiing' / snowplough turns",
+     "learn": "Stance (shins on boot tongues), wedge size, steering with the legs not shoulders."
+    }
+   ],
+   "months": [
+    11,
+    12,
+    1
+   ]
+  },
+  {
+   "id": "ski-kit",
+   "track": "main",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 120,
+   "title": "Buy goggles + gloves + base layers (rent jacket/pants/skis/boots/helmet)",
+   "outcome": "Goggles, waterproof gloves, merino/synthetic base layers and ski socks bought used/cheap (Workman, 2nd Street, Mercari); confirm resort rental sets incl. helmet.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Goggles, gloves, base layers, ski socks",
+     "learn": "Only items that are unhygienic or cheap to own; everything else rented."
+    }
+   ],
+   "cost": 50,
+   "months": [
+    11,
+    12,
+    1
+   ]
+  },
+  {
+   "id": "ski-d{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Ski {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Biwako Valley or Hakodateyama (Shiga) — day trip from Kyoto; lift + rental ≈ ¥11,000–13,000",
+     "learn": "Book the rental set and lesson online the week before."
+    },
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "each": [
+    {
+     "t": "Day 1 — Biwako Valley / Hakodateyama: group lesson + wedge",
+     "outcome": "Half-day beginner group lesson (スキースクール 初心者): sidestep, straight run to wedge stop on beginner slope, first wedge turns; afternoon: 10 runs on the beginner slope stopping on demand.",
+     "cost": 140
+    },
+    {
+     "t": "Day 2 — linking wedge turns",
+     "outcome": "Garlands (part-turns across the slope) ×10 each way; then link turns down the full green from top to bottom; film it.",
+     "cost": 85
+    }
+   ]
+  },
+  {
+   "id": "ski-t1-test",
+   "track": "main",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 60,
+   "title": "Tier 1 test: link turns down a full beginner run (video)",
+   "outcome": "Video: top-to-bottom of a full green run with ≥10 linked turns, no stops, no falls.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "grants": 1
+  },
+  {
+   "id": "ski-d{n}-b",
+   "track": "main",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Ski {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Biwako Valley / Hakodateyama / Kutsuki-area resort",
+     "learn": "Every new run inspected from the lift first; stop at the side of the run, never below a blind roll."
+    },
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "each": [
+    {
+     "t": "Day 3 — wedge christie + blue runs",
+     "outcome": "Drills: side-slip 20 m each way, wedge christie (match skis after fall line) ×20 turns, hockey-stop on gentle blue; ski 8 blue runs with no falls.",
+     "cost": 85,
+     "id": "ski-d3"
+    },
+    {
+     "t": "Day 4 — self-coached parallel day",
+     "outcome": "Re-watch the parallel-turn clip at lunch; drills: wedge-to-parallel (match skis earlier each turn) ×20, inside-ski lift 3s through each turn ×10 on green, then 6 blue runs fully parallel; film 2 runs. (Book a second group lesson only if still wedging by midday.)",
+     "cost": 85,
+     "id": "ski-d4"
+    },
+    {
+     "t": "Day 5 — parallel on reds",
+     "outcome": "Pole-plant rhythm drill (plant–turn–plant) on blue; then all red (intermediate) runs at the resort, parallel except on the steepest pitch.",
+     "cost": 85,
+     "id": "ski-d5"
+    }
+   ]
+  },
+  {
+   "id": "ski-video-2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 30,
+   "title": "Video analysis: my parallel turns vs reference",
+   "outcome": "Side-by-side compare own clip with a parallel-turn tutorial; list 3 faults with timestamps (e.g. leaning back, upper body rotation, late edge change) and the drill for each.",
+   "items": [
+    {
+     "type": "video",
+     "title": "Stomp It Tutorials — parallel turns / pole plant",
+     "learn": "Upper body quiet facing downhill; edge change through the ankles."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ]
+  },
+  {
+   "id": "ski-t2-test",
+   "track": "main",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 420,
+   "title": "Tier 2 test: every intermediate run in control",
+   "outcome": "In one day at one resort, ski every red/intermediate run top to bottom without falls; video of 10 linked parallel turns on the steepest red without stopping, speed controlled by turn shape.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "cost": 85,
+   "months": [
+    1,
+    2,
+    3,
+    12
+   ],
+   "grants": 2
+  },
+  {
+   "id": "ski-hakuba-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 480,
+   "title": "{t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Hakuba (Happo-one / Goryu) — highway bus from Kyoto/Osaka + 1 night cheap lodge",
+     "learn": "Only in-bounds; check avalanche/closure boards daily; never ski powder alone."
+    },
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "each": [
+    {
+     "t": "Hakuba day 1 — carving drills",
+     "outcome": "Railroad-track traverses (two clean lines in the snow) ×6, javelin turns ×10, then carved turns on wide blue with no skidding in the bottom half of the turn; film. Cost covers highway bus, 1 lodge night, lift + rental.",
+     "cost": 170
+    },
+    {
+     "t": "Hakuba day 2 — bumps + first powder",
+     "outcome": "Bumps: traverse-and-turn-on-top ×10, then 20 linked turns in the troughs on a blue mogul run; powder: 3 runs on ungroomed in-bounds snow with equal weighting and bounce rhythm.",
+     "cost": 110
+    }
+   ]
+  },
+  {
+   "id": "ski-video-3",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 30,
+   "title": "Off-season: carving and bumps analysis",
+   "outcome": "From the Hakuba clips list edge-angle and fore-aft faults; write a 3-drill plan for next season's first day.",
+   "items": [
+    {
+     "type": "video",
+     "title": "Stomp It Tutorials — carving / moguls / powder",
+     "learn": "Progressive edging; absorbing bumps with flexion/extension."
+    }
+   ],
+   "months": [
+    4,
+    5,
+    11
+   ]
+  },
+  {
+   "id": "ski-d-dec",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Early-season day (Dec): re-run the drill ladder to carving",
+   "outcome": "Garlands → parallel → railroad tracks → carved turns on red; target 10 carved turns with two clean lines on a red.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Biwako Valley / Hakodateyama"
+    },
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "cost": 85,
+   "months": [
+    12
+   ]
+  },
+  {
+   "id": "ski-t3-test",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 480,
+   "title": "Tier 3 test: carve advanced runs and ride powder",
+   "outcome": "Video: 10 carved turns (clean lines) on a black run, and 200 m of linked turns in ≥20 cm fresh powder in-bounds.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Phone video: have a friend film 3 runs (or prop phone on a pole)",
+     "learn": "Compare against the day's drill cue in the evening; write 1 fix for next day."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "grants": 3
+  },
+  {
+   "id": "ski-saj-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 480,
+   "title": "SAJ badge test prep day {n}/4",
+   "outcome": "Prep the SAJ 2級 then 1級 test disciplines (大回り long turns, 小回り short turns, 不整地 bumps, 総合滑降); take the test at a Hakuba ski school.",
+   "items": [
+    {
+     "type": "course",
+     "title": "SAJ バッジテスト (2級/1級) at a resort ski school",
+     "learn": "1級 is the gateway to SAJ instructor (準指導員) training."
+    }
+   ],
+   "cost": 130,
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "repeat": 4
+  }
+ ]
+}

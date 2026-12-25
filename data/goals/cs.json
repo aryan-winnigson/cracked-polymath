@@ -1,0 +1,2161 @@
+{
+  "id": "cs",
+  "name": "Computer science",
+  "group": "Intellectual",
+  "glyph": "λ",
+  "comparison": "Compared with people who program.",
+  "combine": "max",
+  "summary": "Co-top priority with AI: rebuild fundamentals from the transistor up so frontier-lab systems interviews and infra work feel native. Tier 1 is a quick shipped-app check; tier 2 interleaves NeetCode 150 by pattern (with spaced re-solves and weekly contests) with Nand2Tetris 1–6; tier 3 is CS:APP done properly (data/bomb/attack/cache/shell/malloc labs in a free x86-64 Codespace), OSTEP scheduling and Sipser ch 3–5. 2027 should land at tier 4: Nand2Tetris VM + Jack compiler, then Sandler's Writing a C Compiler against its test suite, alongside MIT 6.1810 xv6 labs and a from-scratch RISC-V kernel (OS in 1,000 Lines) on QEMU — all free on the Mac except two books (~$95). Tier 5 starts with Kaleidoscope and Alive2-proved InstCombine folds in LLVM (fastest newcomer path) with PostgreSQL CommitFest reviews as the second route.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Computer science",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Build and ship a small app alone",
+          "proof": "Public repo + live URL (or store/PyPI release) for an app built alone, with CI and tests; ≥3 people other than you have used it.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Solve medium algorithm problems and build a computer from logic gates (Nand2Tetris)",
+          "proof": "Q1–Q3 solved within 90 min in ≥2 of 3 consecutive LeetCode weekly/virtual contests plus 5 random NeetCode-150 mediums re-solved cold in ≤25 min each; all Nand2Tetris projects 1–6 pass, and Pong assembled by your own assembler runs on your Hack computer.",
+          "workaround": ""
+        },
+        {
+          "tier": 3,
+          "text": "Write a Unix-like shell, explain caches and scheduling, and prove a problem undecidable",
+          "proof": "tsh matches tshref on all 16 CS:APP shell-lab traces (plus pipes/redirection); Cache Lab full marks with transpose misses <300/1300/2000 and a recorded whiteboard explanation of caches and MLFQ/CFS; a reduction proof from A_TM that a problem not in Sipser's text is undecidable, checked against a published solution.",
+          "workaround": ""
+        },
+        {
+          "tier": 4,
+          "text": "Write a compiler for a small language and a toy OS kernel",
+          "proof": "C compiler passing the Writing a C Compiler test suite through chapter 10 and compiling a 200-line program of yours; own RISC-V kernel in QEMU with paging, user mode, syscalls, virtio file system and preemptive scheduling.",
+          "workaround": ""
+        },
+        {
+          "tier": 5,
+          "text": "Merge non-trivial changes into Linux, LLVM or PostgreSQL",
+          "proof": "≥1 non-trivial commit authored by you in LLVM main, PostgreSQL master or Linux mainline (design/review discussion, ≥50 non-test lines or equivalent), linked by hash.",
+          "workaround": ""
+        },
+        {
+          "tier": 6,
+          "text": "Maintain a subsystem of one of those projects",
+          "proof": "Listed maintainer/code owner in LLVM or Linux MAINTAINERS, or PostgreSQL committer.",
+          "workaround": ""
+        },
+        {
+          "tier": 7,
+          "text": "Create a system the whole field uses",
+          "proof": "A system you created is a standard tool used by most practitioners in its area.",
+          "workaround": ""
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "t1-ship-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "Ship a small app alone — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Your stack of choice + GitHub Actions + a free host (Cloudflare Pages / Fly.io / Render free tier)",
+          "learn": "Smallest thing that real people use; you run all deploy commands yourself."
+        }
+      ],
+      "each": [
+        {
+          "t": "spec and skeleton",
+          "learn": "Pass: one-paragraph spec for a tool you'd use weekly (e.g. a Kyoto bus/train-delay notifier or a LeetCode-review spaced-repetition CLI), repo with README, lint and a hello-world deployed."
+        },
+        {
+          "t": "core feature",
+          "learn": "Pass: the main user flow works end to end locally with persistent storage."
+        },
+        {
+          "t": "tests and CI",
+          "learn": "Pass: ≥10 unit/integration tests run in GitHub Actions on every push; badge in README."
+        },
+        {
+          "t": "deploy, monitor and get users",
+          "learn": "Pass: public URL (or PyPI/Play internal-testing release), basic error logging, and 3 people besides you have used it and given feedback."
+        },
+        {
+          "t": "iterate on feedback",
+          "learn": "Pass: two feedback items fixed and released with a changelog entry."
+        }
+      ]
+    },
+    {
+      "id": "t1-milestone",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 1 proof: build and ship a small app alone",
+      "outcome": "A public repo + live URL (or store/PyPI release) for an app you built alone, with CI, tests and a README; ≥3 people other than you have used it.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Public repo and live link",
+          "learn": "Shipped means someone else can use it without you."
+        }
+      ],
+      "grants": 1
+    },
+    {
+      "id": "t2-lc-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "NeetCode 150 pattern: {t}",
+      "outcome": "For each problem: if you've solved it before, re-solve from a blank editor in ≤20 min with no hints; otherwise give it a 25-min cap, then watch the NeetCode explanation and re-implement from memory. Pass = all problems Accepted and one line per problem naming the pattern and the invariant.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "LeetCode: {learn}",
+          "learn": "Name the pattern and its invariant before coding; write complexity at the top.",
+          "url": "https://neetcode.io/practice"
+        },
+        {
+          "type": "video",
+          "title": "NeetCode YouTube explanation for each problem (only after your attempt)",
+          "learn": "Compare your invariant with his; note one trick you didn't know."
+        }
+      ],
+      "each": [
+        {
+          "t": "Arrays & Hashing I",
+          "learn": "Group Anagrams (49), Top K Frequent Elements (347), Product of Array Except Self (238)"
+        },
+        {
+          "t": "Arrays & Hashing II",
+          "learn": "Valid Sudoku (36), Longest Consecutive Sequence (128), Encode and Decode Strings (271 / NeetCode)"
+        },
+        {
+          "t": "Two Pointers",
+          "learn": "3Sum (15), Container With Most Water (11), Two Sum II (167)"
+        },
+        {
+          "t": "Sliding Window",
+          "learn": "Longest Substring Without Repeating Characters (3), Longest Repeating Character Replacement (424), Permutation in String (567)"
+        },
+        {
+          "t": "Stack I",
+          "learn": "Min Stack (155), Evaluate Reverse Polish Notation (150), Generate Parentheses (22)"
+        },
+        {
+          "t": "Stack II (monotonic)",
+          "learn": "Daily Temperatures (739), Car Fleet (853)"
+        },
+        {
+          "t": "Binary Search I",
+          "learn": "Search a 2D Matrix (74), Koko Eating Bananas (875), Find Minimum in Rotated Sorted Array (153)"
+        },
+        {
+          "t": "Binary Search II",
+          "learn": "Search in Rotated Sorted Array (33), Time Based Key-Value Store (981)"
+        },
+        {
+          "t": "Linked List I",
+          "learn": "Reorder List (143), Remove Nth Node From End of List (19), Add Two Numbers (2)"
+        },
+        {
+          "t": "Linked List II",
+          "learn": "Copy List with Random Pointer (138), Find the Duplicate Number (287), LRU Cache (146)"
+        },
+        {
+          "t": "Trees I (BFS)",
+          "learn": "Binary Tree Level Order Traversal (102), Binary Tree Right Side View (199), Count Good Nodes in Binary Tree (1448)"
+        },
+        {
+          "t": "Trees II (BST)",
+          "learn": "Validate Binary Search Tree (98), Kth Smallest Element in a BST (230), Lowest Common Ancestor of a BST (235)"
+        }
+      ]
+    },
+    {
+      "id": "t2-n2t-a{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "Nand2Tetris — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Nand2Tetris Part I (Coursera audit, free) + project files and online IDE",
+          "learn": "Lectures and project specs for the named project.",
+          "url": "https://www.nand2tetris.org/"
+        }
+      ],
+      "each": [
+        {
+          "t": "P1 lectures + Not, And, Or, Xor, Mux, DMux from Nand",
+          "learn": "Unit 1.1–1.8 (Boolean logic, HDL, the hardware simulator); pass: the six chips pass their .tst scripts in the Nand2Tetris IDE."
+        },
+        {
+          "t": "P1 16-bit and multi-way chips",
+          "learn": "Not16, And16, Or16, Mux16, Or8Way, Mux4Way16, Mux8Way16, DMux4Way, DMux8Way; pass: all P1 tests green."
+        },
+        {
+          "t": "P2 lectures + HalfAdder, FullAdder, Add16, Inc16",
+          "learn": "Units 2.1–2.6 (binary numbers, two's complement); pass: four adder chips pass tests; explain why −x = ~x + 1."
+        },
+        {
+          "t": "P2 ALU",
+          "learn": "The six control bits zx,nx,zy,ny,f,no and outputs zr, ng; pass: ALU.tst and ALU-nostat tests pass; derive which control bits compute x−y."
+        },
+        {
+          "t": "P3 lectures + Bit, Register, RAM8 (DFF as primitive)",
+          "learn": "Units 3.1–3.6 (sequential logic, clocks); pass: Bit, Register, RAM8 tests pass."
+        },
+        {
+          "t": "P3 RAM64, RAM512, RAM4K, RAM16K, PC",
+          "learn": "Hierarchical address splitting; pass: all P3 tests pass including PC (inc/load/reset precedence)."
+        }
+      ]
+    },
+    {
+      "id": "t2-lc-b{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "NeetCode 150 pattern: {t}",
+      "outcome": "For each problem: if you've solved it before, re-solve from a blank editor in ≤20 min with no hints; otherwise give it a 25-min cap, then watch the NeetCode explanation and re-implement from memory. Pass = all problems Accepted and one line per problem naming the pattern and the invariant.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "LeetCode: {learn}",
+          "learn": "Name the pattern and its invariant before coding; write complexity at the top.",
+          "url": "https://neetcode.io/practice"
+        },
+        {
+          "type": "video",
+          "title": "NeetCode YouTube explanation for each problem (only after your attempt)",
+          "learn": "Compare your invariant with his; note one trick you didn't know."
+        }
+      ],
+      "each": [
+        {
+          "t": "Trees III (construction)",
+          "learn": "Construct Binary Tree from Preorder and Inorder Traversal (105), Path Sum II (113)"
+        },
+        {
+          "t": "Tries",
+          "learn": "Implement Trie (208), Design Add and Search Words Data Structure (211)"
+        },
+        {
+          "t": "Heap / Priority Queue",
+          "learn": "Kth Largest Element in an Array (215), K Closest Points to Origin (973), Task Scheduler (621)"
+        },
+        {
+          "t": "Heap design",
+          "learn": "Design Twitter (355), Find Median from Data Stream (295, hard but core)"
+        },
+        {
+          "t": "Backtracking I",
+          "learn": "Subsets (78), Combination Sum (39), Permutations (46)"
+        },
+        {
+          "t": "Backtracking II",
+          "learn": "Subsets II (90), Combination Sum II (40), Word Search (79)"
+        },
+        {
+          "t": "Backtracking III",
+          "learn": "Palindrome Partitioning (131), Letter Combinations of a Phone Number (17)"
+        },
+        {
+          "t": "Graphs I (grid DFS/BFS)",
+          "learn": "Number of Islands (200), Max Area of Island (695), Rotting Oranges (994)"
+        },
+        {
+          "t": "Graphs II",
+          "learn": "Clone Graph (133), Pacific Atlantic Water Flow (417), Surrounded Regions (130)"
+        },
+        {
+          "t": "Graphs III (topological sort)",
+          "learn": "Course Schedule (207), Course Schedule II (210)"
+        },
+        {
+          "t": "Graphs IV (union-find)",
+          "learn": "Redundant Connection (684), Number of Connected Components in an Undirected Graph (323 / NeetCode), Graph Valid Tree (261 / NeetCode)"
+        },
+        {
+          "t": "Advanced Graphs (Dijkstra, MST, Bellman-Ford)",
+          "learn": "Network Delay Time (743), Min Cost to Connect All Points (1584), Cheapest Flights Within K Stops (787)"
+        }
+      ]
+    },
+    {
+      "id": "t2-n2t-b{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 45,
+      "title": "Nand2Tetris — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Nand2Tetris Part I (Coursera audit, free) + project files and online IDE",
+          "learn": "Lectures and project specs for the named project.",
+          "url": "https://www.nand2tetris.org/"
+        }
+      ],
+      "each": [
+        {
+          "t": "P4 lectures: Hack machine language, A- and C-instructions, symbols, I/O map",
+          "learn": "Units 4.1–4.8; pass: hand-assemble 5 C-instructions to binary and check in the assembler tool."
+        },
+        {
+          "t": "P4 Mult.asm",
+          "learn": "Loops and conditional jumps in Hack; pass: Mult.tst passes in the CPU emulator."
+        },
+        {
+          "t": "P4 Fill.asm",
+          "learn": "Memory-mapped screen (16384) and keyboard (24576); pass: Fill behaves correctly in the CPU emulator with keyboard input."
+        },
+        {
+          "t": "P5 lectures + Memory chip (RAM16K + Screen + Keyboard)",
+          "learn": "Units 5.1–5.6 (von Neumann, fetch–execute); pass: Memory.tst passes."
+        },
+        {
+          "t": "P5 CPU: instruction decode, A/D registers, ALU wiring",
+          "learn": "Pass: CPU.tst passes for non-jump instructions."
+        },
+        {
+          "t": "P5 CPU jump logic and PC; Computer chip",
+          "learn": "Pass: CPU.tst fully passes; ComputerAdd, ComputerMax and ComputerRect tests pass."
+        },
+        {
+          "t": "P6 lectures + Parser module",
+          "learn": "Units 6.1–6.9; pass: parser unit tests for A/C/L commands, whitespace and comments."
+        },
+        {
+          "t": "P6 Code module and symbol-less assembler",
+          "learn": "Pass: AddL, MaxL, RectL, PongL assemble identically to the official assembler (diff of .hack files)."
+        },
+        {
+          "t": "P6 SymbolTable and two-pass assembly",
+          "learn": "Pass: Add, Max, Rect, Pong assemble identically; Pong runs in the CPU emulator from your .hack."
+        }
+      ]
+    },
+    {
+      "id": "t2-erickson-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Jeff Erickson, Algorithms — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Jeff Erickson — Algorithms (free PDF, 2019)",
+          "learn": "Read the chapter for the idea, then do the listed exercise type; theory behind the LeetCode patterns.",
+          "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 1 Recursion (reductions, mergesort, quicksort, recurrences)",
+          "learn": "Pass: solve T(n)=2T(n/2)+n and T(n)=3T(n/2)+n by recursion trees and code quickselect with expected-O(n) argument written."
+        },
+        {
+          "t": "Ch 2 Backtracking (n-queens, subset sum, text segmentation)",
+          "learn": "Pass: write the subset-sum backtracking recurrence and turn text segmentation into Word Break (139)."
+        },
+        {
+          "t": "Ch 3 Dynamic Programming (memoisation, edit distance, subset sum)",
+          "learn": "Pass: derive the edit-distance recurrence and fill a 5×5 table by hand; identify the DP order for LIS."
+        },
+        {
+          "t": "Ch 4 Greedy Algorithms (scheduling, Huffman, exchange arguments)",
+          "learn": "Pass: write an exchange-argument proof that earliest-finish-time interval scheduling is optimal."
+        },
+        {
+          "t": "Ch 5–6 Basic graph algorithms and DFS (topological sort, SCCs)",
+          "learn": "Pass: run Kosaraju/Tarjan SCC by hand on an 8-vertex graph and implement topological sort both ways."
+        },
+        {
+          "t": "Ch 7–8 Minimum spanning trees and shortest paths (Dijkstra, Bellman–Ford)",
+          "learn": "Pass: prove the cut property and explain why Dijkstra fails with negative edges using a 3-vertex example."
+        }
+      ]
+    },
+    {
+      "id": "t2-lc-c{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "NeetCode 150 pattern: {t}",
+      "outcome": "For each problem: if you've solved it before, re-solve from a blank editor in ≤20 min with no hints; otherwise give it a 25-min cap, then watch the NeetCode explanation and re-implement from memory. Pass = all problems Accepted and one line per problem naming the pattern and the invariant.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "LeetCode: {learn}",
+          "learn": "Name the pattern and its invariant before coding; write complexity at the top.",
+          "url": "https://neetcode.io/practice"
+        },
+        {
+          "type": "video",
+          "title": "NeetCode YouTube explanation for each problem (only after your attempt)",
+          "learn": "Compare your invariant with his; note one trick you didn't know."
+        }
+      ],
+      "each": [
+        {
+          "t": "1-D DP I",
+          "learn": "House Robber II (213), Longest Palindromic Substring (5), Palindromic Substrings (647)"
+        },
+        {
+          "t": "1-D DP II",
+          "learn": "Decode Ways (91), Coin Change (322), Maximum Product Subarray (152)"
+        },
+        {
+          "t": "1-D DP III",
+          "learn": "Word Break (139), Longest Increasing Subsequence (300), Partition Equal Subset Sum (416)"
+        },
+        {
+          "t": "2-D DP I",
+          "learn": "Unique Paths (62), Longest Common Subsequence (1143), Best Time to Buy and Sell Stock with Cooldown (309)"
+        },
+        {
+          "t": "2-D DP II",
+          "learn": "Coin Change II (518), Target Sum (494), Interleaving String (97)"
+        },
+        {
+          "t": "2-D DP III",
+          "learn": "Edit Distance (72), Longest Increasing Path in a Matrix (329, hard)"
+        },
+        {
+          "t": "Greedy I",
+          "learn": "Maximum Subarray (53), Jump Game (55), Jump Game II (45)"
+        },
+        {
+          "t": "Greedy II",
+          "learn": "Gas Station (134), Hand of Straights (846), Partition Labels (763), Valid Parenthesis String (678)"
+        },
+        {
+          "t": "Intervals",
+          "learn": "Insert Interval (57), Merge Intervals (56), Non-overlapping Intervals (435), Meeting Rooms II (253 / NeetCode)"
+        },
+        {
+          "t": "Math & Geometry",
+          "learn": "Rotate Image (48), Spiral Matrix (54), Set Matrix Zeroes (73), Pow(x, n) (50)"
+        },
+        {
+          "t": "Bit manipulation and strings",
+          "learn": "Sum of Two Integers (371), Reverse Integer (7), Multiply Strings (43)"
+        }
+      ]
+    },
+    {
+      "id": "t2-review-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Spaced re-solve {n}: 3 random mediums from your solved list",
+      "outcome": "Pick 3 mediums solved ≥2 weeks ago (LeetCode 'solved' list, random); re-solve each from blank in ≤20 min. Pass = 3/3 Accepted within time; failures go back into next week's review.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Your LeetCode submissions list (aryanrawat895)",
+          "learn": "Retention, not recognition: no peeking at old code."
+        }
+      ],
+      "repeat": 16
+    },
+    {
+      "id": "t2-contest-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 90,
+      "title": "Timed contest {n}: LeetCode weekly or virtual contest",
+      "outcome": "Do a live LeetCode Weekly Contest (Sun 11:30 JST) or a virtual one, 90 min. Pass = Q1–Q3 Accepted; afterwards upsolve the first unsolved problem.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "LeetCode Weekly Contest (live or virtual)",
+          "learn": "Speed + correctness under time; upsolving the next problem is where learning happens.",
+          "url": "https://leetcode.com/contest/"
+        }
+      ],
+      "repeat": 10
+    },
+    {
+      "id": "t2-milestone",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "title": "Tier 2 proof: medium algorithm problems + a computer from logic gates",
+      "outcome": "(a) In 3 consecutive weekly/virtual LeetCode contests, solve Q1–Q3 within 90 min in at least 2 of them, and re-solve 5 random NeetCode-150 mediums cold in ≤25 min each; (b) all Nand2Tetris Part I projects 1–6 pass their tests and Pong.asm, assembled by your own assembler, runs on the Hack computer built from your chips.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "LeetCode contest history + Nand2Tetris repo",
+          "learn": "Contest pages and a repo with every .hdl and your assembler."
+        }
+      ],
+      "grants": 2
+    },
+    {
+      "id": "t3-env",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "x86-64 Linux environment for CS:APP labs on an M-series Mac",
+      "outcome": "A GitHub Codespace (free monthly core-hours) or UTM x86-64 VM with gcc, gdb, make and objdump runs the CS:APP self-study data lab handout's ./btest.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "GitHub Codespaces (Ubuntu x86-64)",
+          "learn": "CS:APP binaries (bomb, ctarget/rtarget) are x86-64 ELF; Apple Silicon can't run them natively and gdb under Rosetta/QEMU user-mode is unreliable."
+        },
+        {
+          "type": "tool",
+          "title": "CS:APP 3e lab handouts (self-study versions)",
+          "learn": "Download each lab's self-study tarball.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        }
+      ]
+    },
+    {
+      "id": "t3-213-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "CMU 15-213 (Fall 2015 recordings) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "CMU 15-213/18-213 Introduction to Computer Systems, Fall 2015 lecture recordings (Bryant & O'Hallaron)",
+          "learn": "Watch the named lecture; slides from the course site."
+        }
+      ],
+      "each": [
+        {
+          "t": "Lecture 2–3: Bits, Bytes and Integers",
+          "learn": "Pass: by hand, 8 conversions (two's complement, sign extension, unsigned overflow) from the lecture slides' quiz, ≥7 right."
+        },
+        {
+          "t": "Lecture 4: Floating Point",
+          "learn": "Pass: encode 3 decimals into IEEE-754 single precision by hand and decode 2 denormals; check in Python with struct."
+        },
+        {
+          "t": "Lecture 5–6: Machine-Level Programming I–II (basics, control)",
+          "learn": "Pass: translate 3 small C functions to x86-64 by hand and compare with gcc -Og -S."
+        },
+        {
+          "t": "Lecture 7–8: Machine-Level Programming III–IV (procedures, data)",
+          "learn": "Pass: draw the stack frame of a recursive call with saved registers and locals; explain struct alignment for 2 structs."
+        },
+        {
+          "t": "Lecture 9: Machine-Level Programming V (advanced: buffer overflow)",
+          "learn": "Pass: explain stack canaries, ASLR and NX, and what return-oriented programming bypasses."
+        }
+      ]
+    },
+    {
+      "id": "t3-datalab-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "CS:APP Data Lab — {t}",
+      "outcome": "Puzzles in the set pass ./btest and ./dlc reports no illegal operators or op-count overruns.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Data Lab (bits.c)",
+          "learn": "{learn}",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "bitXor, tmin, isTmax, allOddBits, negate",
+          "learn": "Masks from small constants; De Morgan for XOR; why Tmax+1 overflows to Tmin."
+        },
+        {
+          "t": "isAsciiDigit, conditional, isLessOrEqual",
+          "learn": "Sign-bit tricks and overflow-safe comparison."
+        },
+        {
+          "t": "logicalNeg, howManyBits",
+          "learn": "Propagate bits / binary search on bit position without branches."
+        },
+        {
+          "t": "floatScale2, floatFloat2Int, floatPower2",
+          "learn": "IEEE-754 field manipulation: normalised, denormalised, NaN/inf special cases."
+        }
+      ]
+    },
+    {
+      "id": "t3-bomb-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "CS:APP Bomb Lab — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Bomb Lab (self-study bomb)",
+          "learn": "Use gdb (break explode_bomb first!), objdump -d, x/s, info registers.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "tooling + phase 1",
+          "learn": "Pass: breakpoints on explode_bomb, phase 1 defused (string comparison)."
+        },
+        {
+          "t": "phase 2",
+          "learn": "Pass: defused; loop over an array of 6 numbers read via sscanf understood."
+        },
+        {
+          "t": "phase 3",
+          "learn": "Pass: defused; switch statement via jump table explained."
+        },
+        {
+          "t": "phase 4",
+          "learn": "Pass: defused; recursive function reverse-engineered to C."
+        },
+        {
+          "t": "phase 5",
+          "learn": "Pass: defused; array indexing with masked characters understood."
+        },
+        {
+          "t": "phase 6",
+          "learn": "Pass: defused; linked-list node reordering reconstructed in C."
+        },
+        {
+          "t": "secret phase",
+          "learn": "Pass: secret phase found and defused (binary search tree); full answers file runs clean."
+        }
+      ]
+    },
+    {
+      "id": "t3-attack-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "CS:APP Attack Lab — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Attack Lab (ctarget/rtarget, self-study)",
+          "learn": "Use hex2raw; read the writeup's level descriptions.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "ctarget level 1: overwrite return address to touch1",
+          "learn": "Pass: touch1 validated."
+        },
+        {
+          "t": "ctarget level 2–3: code injection to touch2 (cookie in %rdi) and touch3 (string pointer)",
+          "learn": "Pass: both validated; injected code assembled with gcc -c and objdump."
+        },
+        {
+          "t": "rtarget level 2: ROP with gadget farm",
+          "learn": "Pass: touch2 via popq/movq gadgets."
+        },
+        {
+          "t": "rtarget level 3: ROP with relative addressing",
+          "learn": "Pass: touch3 validated; 1-paragraph note on why NX + ASLR forced ROP."
+        }
+      ]
+    },
+    {
+      "id": "t3-ostep-sched-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "OSTEP — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Operating Systems: Three Easy Pieces (free chapters)",
+          "learn": "Read the chapter; do its homework with the simulator from ostep-homework.",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        },
+        {
+          "type": "tool",
+          "title": "ostep-homework simulators",
+          "learn": "Run with -c to check answers only after computing by hand.",
+          "url": "https://github.com/remzi-arpacidusseau/ostep-homework"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 4–5 The Abstraction: The Process + Process API (fork/exec/wait)",
+          "learn": "Pass: Ch 5 homework Q1–Q4 coded in C; explain why fork+exec is split (shell redirection)."
+        },
+        {
+          "t": "Ch 6 Limited Direct Execution",
+          "learn": "Pass: explain trap table, kernel stack, timer interrupt and context switch; measure syscall and context-switch cost on the Mac (Ch 6 homework)."
+        },
+        {
+          "t": "Ch 7 Scheduling: Introduction (FIFO, SJF, STCF, RR)",
+          "learn": "Pass: scheduler.py homework Q1–Q7 computed by hand, checked with -c, all correct."
+        },
+        {
+          "t": "Ch 8 Multi-Level Feedback Queue",
+          "learn": "Pass: mlfq.py homework Q1–Q5; explain the five MLFQ rules and the gaming attack Rule 4 fixes."
+        },
+        {
+          "t": "Ch 9 Proportional Share (lottery, stride, Linux CFS)",
+          "learn": "Pass: lottery.py homework Q1–Q4; explain CFS vruntime and red-black tree in ≤6 sentences."
+        },
+        {
+          "t": "Ch 10 Multiprocessor Scheduling",
+          "learn": "Pass: multi.py homework Q1–Q6; explain cache affinity and load imbalance with SQMS vs MQMS."
+        }
+      ]
+    },
+    {
+      "id": "t3-ecf-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Exceptional control flow — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "CMU 15-213 Fall 2015 — {t}",
+          "learn": "Watch with the CS:APP Ch 8 sections open."
+        }
+      ],
+      "each": [
+        {
+          "t": "Lecture 14: Exceptional Control Flow: Exceptions and Processes",
+          "learn": "Pass: write a C program forking a process tree and predict every possible output ordering of 4 printf calls."
+        },
+        {
+          "t": "Lecture 15: Exceptional Control Flow: Signals and Nonlocal Jumps",
+          "learn": "Pass: list the async-signal-safe rules and write a SIGCHLD handler that reaps all zombies with waitpid(-1, …, WNOHANG)."
+        }
+      ]
+    },
+    {
+      "id": "t3-shell-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Write a Unix shell (CS:APP Shell Lab tsh) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Shell Lab (tsh.c, trace01–trace16, tshref)",
+          "learn": "Compare your output with tshref using make testNN / rtestNN.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        }
+      ],
+      "each": [
+        {
+          "t": "eval, parseline and builtin_cmd (quit, jobs, bg, fg)",
+          "learn": "Pass: traces 01–04 match tshref."
+        },
+        {
+          "t": "foreground/background jobs and waitfg",
+          "learn": "Pass: traces 05–06 match; waitfg uses sigsuspend rather than busy sleep."
+        },
+        {
+          "t": "sigchld_handler: reaping, stopped and terminated children",
+          "learn": "Pass: traces 07–10 match."
+        },
+        {
+          "t": "sigint/sigtstp forwarding to the foreground process group (setpgid)",
+          "learn": "Pass: traces 11–13 match; explain why each child needs setpgid(0,0)."
+        },
+        {
+          "t": "do_bgfg and error handling",
+          "learn": "Pass: traces 14–15 match."
+        },
+        {
+          "t": "race conditions: blocking SIGCHLD around fork/addjob",
+          "learn": "Pass: trace 16 and all 16 traces match tshref; write the race the sigprocmask prevents."
+        },
+        {
+          "t": "beyond tsh: pipes and I/O redirection",
+          "learn": "Pass: your shell runs `ls | grep c | wc -l > out.txt` and `cat < in.txt` correctly with no fd leaks (checked with lsof)."
+        }
+      ]
+    },
+    {
+      "id": "t3-cache-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Caches — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Cache Lab (csim.c + trans.c)",
+          "learn": "valgrind traces in traces/; test-csim and test-trans drivers.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        },
+        {
+          "type": "video",
+          "title": "CMU 15-213 Fall 2015 Lectures 11–12: The Memory Hierarchy; Cache Memories",
+          "learn": "Locality, set-associative caches, blocking."
+        }
+      ],
+      "each": [
+        {
+          "t": "lectures: memory hierarchy, cache organisation (S, E, B), miss types",
+          "learn": "Pass: for a 2-way 4-set 16-byte-block cache, hand-simulate 12 addresses and count hits/misses; check with a 20-line script."
+        },
+        {
+          "t": "Part A: csim — parse traces and simulate LRU set-associative cache",
+          "learn": "Pass: test-csim shows full marks (27/27) matching csim-ref on all traces."
+        },
+        {
+          "t": "Part B: transpose 32×32 with 8×8 blocking",
+          "learn": "Pass: misses <300."
+        },
+        {
+          "t": "Part B: transpose 64×64 (4×4 sub-blocks within 8×8)",
+          "learn": "Pass: misses <1300."
+        },
+        {
+          "t": "Part B: transpose 61×67 and the write-up",
+          "learn": "Pass: misses <2000; write a one-page explanation of conflict misses and why blocking helps, with numbers from your runs."
+        },
+        {
+          "t": "measure the Mac's cache hierarchy (memory mountain)",
+          "learn": "Pass: run a stride/size read-throughput benchmark in C on the M-series Mac and identify L1/L2/SLC capacities from the plot."
+        }
+      ]
+    },
+    {
+      "id": "t3-malloc-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "CS:APP Malloc Lab — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Malloc Lab (mm.c, mdriver)",
+          "learn": "Score = utilisation + throughput across trace files.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        },
+        {
+          "type": "video",
+          "title": "CMU 15-213 Fall 2015 Lectures 19–20: Dynamic Memory Allocation: Basic and Advanced Concepts",
+          "learn": "Implicit/explicit/segregated lists, coalescing, boundary tags."
+        }
+      ],
+      "each": [
+        {
+          "t": "implicit free list with boundary-tag coalescing (book version)",
+          "learn": "Pass: mdriver runs all traces correctly."
+        },
+        {
+          "t": "explicit free list (LIFO) with first fit",
+          "learn": "Pass: throughput improves ≥5× over implicit."
+        },
+        {
+          "t": "segregated free lists and better fit",
+          "learn": "Pass: performance index ≥80/100 on the self-study traces."
+        },
+        {
+          "t": "realloc in place and a heap checker",
+          "learn": "Pass: mm_checkheap catches an injected corruption; realloc traces improve utilisation."
+        }
+      ]
+    },
+    {
+      "id": "t3-213b-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 45,
+      "title": "CS:APP systems depth — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "video",
+          "title": "CMU 15-213 Fall 2015 lecture recordings",
+          "learn": "Watch with the matching CS:APP chapter sections."
+        },
+        {
+          "type": "article",
+          "title": "Ulrich Drepper — What Every Programmer Should Know About Memory (2007)",
+          "learn": "Sections 3 (CPU caches) and 6 (what programmers can do) for the performance sessions."
+        }
+      ],
+      "each": [
+        {
+          "t": "Lecture 10: Program Optimization",
+          "learn": "Pass: speed up a combine() loop with loop unrolling and multiple accumulators and measure CPE before/after."
+        },
+        {
+          "t": "Lecture 13: Linking",
+          "learn": "Pass: explain strong/weak symbols and relocation; build a static and a shared library and inspect with nm/readelf/objdump -r."
+        },
+        {
+          "t": "Lectures 17–18: Virtual Memory concepts and systems",
+          "learn": "Pass: walk a 4-level x86-64 page-table translation by hand for one address and explain how fork uses copy-on-write."
+        },
+        {
+          "t": "Drepper §3 and §6: cache lines, false sharing, prefetching",
+          "learn": "Pass: demo false sharing with 2 threads incrementing adjacent vs padded counters on the Mac; report the slowdown."
+        }
+      ]
+    },
+    {
+      "id": "t3-proxy-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Network programming: CS:APP Proxy Lab — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "problem",
+          "title": "CS:APP Proxy Lab (self-study)",
+          "learn": "Driver script grades basic, concurrency and cache parts.",
+          "url": "http://csapp.cs.cmu.edu/3e/labs.html"
+        },
+        {
+          "type": "video",
+          "title": "CMU 15-213 Fall 2015 Lectures 21–22: Network Programming I–II; Lecture 23: Concurrent Programming",
+          "learn": "Sockets API, getaddrinfo, robust I/O (rio), iterative vs concurrent servers."
+        }
+      ],
+      "each": [
+        {
+          "t": "lectures: sockets, client/server, the tiny web server",
+          "learn": "Pass: run the book's tiny server and fetch a page with curl and telnet."
+        },
+        {
+          "t": "Part I: sequential HTTP/1.0 proxy",
+          "learn": "Pass: driver basic score full."
+        },
+        {
+          "t": "Part II: concurrent proxy with threads",
+          "learn": "Pass: concurrency score full; no fd or thread leaks under 100 parallel curls."
+        },
+        {
+          "t": "Part III: LRU web-object cache with reader–writer locking",
+          "learn": "Pass: driver cache score full; total proxy score full."
+        }
+      ]
+    },
+    {
+      "id": "t3-sipser-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Theory of computation (Sipser 3e + MIT 18.404J) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Michael Sipser — Introduction to the Theory of Computation, 3rd ed. (used copy)",
+          "learn": "Read the named sections; do the exercises before checking solutions to selected exercises at the chapter end."
+        },
+        {
+          "type": "video",
+          "title": "MIT OCW 18.404J Theory of Computation (Fall 2020, Sipser) lecture videos",
+          "learn": "Matching lecture for the section.",
+          "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 0 proofs + Ch 1.1–1.2 DFAs, NFAs, subset construction",
+          "learn": "Pass: design DFAs for 3 languages and convert one NFA to a DFA; check by testing strings in a 20-line simulator.",
+          "cost": 35
+        },
+        {
+          "t": "Ch 1.3–1.4 regular expressions and the pumping lemma",
+          "learn": "Pass: prove the languages 0ⁿ1ⁿ and ww (w over 0/1) non-regular with the pumping lemma, written in full."
+        },
+        {
+          "t": "Ch 2.1–2.3 CFGs, PDAs, CFL pumping lemma",
+          "learn": "Pass: give a CFG for balanced parentheses and prove aⁿbⁿcⁿ not context-free."
+        },
+        {
+          "t": "Ch 3.1 Turing machines: formal definition and configurations",
+          "learn": "Pass: give a full state diagram for a TM deciding the language of strings w#w (w over 0/1) and trace it on 01#01."
+        },
+        {
+          "t": "Ch 3.2–3.3 variants (multitape, nondeterministic) and the Church–Turing thesis",
+          "learn": "Pass: write the multitape→single-tape simulation argument in your own words (≤1 page)."
+        },
+        {
+          "t": "Ch 4.1 decidable languages (A_DFA, E_DFA, EQ_DFA, A_CFG)",
+          "learn": "Pass: write decider descriptions for E_DFA and EQ_DFA (via symmetric difference)."
+        },
+        {
+          "t": "Ch 4.2 diagonalisation: countable vs uncountable, A_TM undecidable",
+          "learn": "Pass: reproduce the A_TM undecidability proof (machine D) from memory; a co-Turing-recognisable argument for the complement."
+        },
+        {
+          "t": "Ch 5.1 reductions: HALT_TM, E_TM, REGULAR_TM, EQ_TM",
+          "learn": "Pass: write the reduction A_TM → HALT_TM and A_TM → E_TM from memory, checked against the book."
+        },
+        {
+          "t": "Rice's theorem (Problem 5.28) and its proof",
+          "learn": "Pass: prove Rice's theorem and use it to show 'L(M) is finite' is undecidable."
+        },
+        {
+          "t": "Ch 5.3 mapping reducibility and Ch 5.2 PCP (overview)",
+          "learn": "Pass: show EQ_TM is neither recognisable nor co-recognisable via mapping reductions."
+        },
+        {
+          "t": "proof practice: undecidability of a fresh problem",
+          "learn": "Pass: prove undecidable 'does TM M ever write a blank over a non-blank symbol?' or 'does M accept some palindrome?' — full proof, then compare to a published solution/Stack Exchange answer."
+        }
+      ]
+    },
+    {
+      "id": "t3-np-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Complexity: {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Sipser Ch 7 + Erickson Ch 12 NP-Hardness",
+          "learn": "Polynomial-time reductions; Cook–Levin statement; the classic reduction web."
+        }
+      ],
+      "each": [
+        {
+          "t": "Sipser 7.1–7.3: P, NP, verifiers",
+          "learn": "Pass: give poly-time verifiers for CLIQUE and SUBSET-SUM and explain why that puts them in NP."
+        },
+        {
+          "t": "Sipser 7.4–7.5 / Erickson 12: NP-completeness via reductions",
+          "learn": "Pass: write the 3SAT → INDEPENDENT-SET reduction in full and one more (VERTEX-COVER ↔ INDEPENDENT-SET)."
+        }
+      ]
+    },
+    {
+      "id": "t3-hard-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 45,
+      "title": "Hard problem {n} (NeetCode 150 hards rotation)",
+      "outcome": "One hard in ≤45 min or study and re-implement the solution; rotate: Trapping Rain Water (42), Minimum Window Substring (76), Sliding Window Maximum (239), Largest Rectangle in Histogram (84), Median of Two Sorted Arrays (4), Merge k Sorted Lists (23), Reverse Nodes in k-Group (25), Binary Tree Maximum Path Sum (124), Serialize and Deserialize Binary Tree (297), Word Search II (212), N-Queens (51), Word Ladder (127), Alien Dictionary (269), Burst Balloons (312). Pass = Accepted + pattern note.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "NeetCode 150 — hard problems",
+          "learn": "Hards are mediums composed; name the two sub-patterns.",
+          "url": "https://neetcode.io/practice"
+        }
+      ],
+      "repeat": 14
+    },
+    {
+      "id": "t3-contest-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "test",
+      "min": 90,
+      "title": "Timed contest {n} (maintenance)",
+      "outcome": "LeetCode weekly/biweekly or virtual contest, 90 min. Pass = Q1–Q3 Accepted; upsolve Q4 if time allows.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "LeetCode contest",
+          "learn": "Keep interview speed while doing systems work.",
+          "url": "https://leetcode.com/contest/"
+        }
+      ],
+      "repeat": 10
+    },
+    {
+      "id": "t3-milestone",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "title": "Tier 3 proof: Unix shell, caches and scheduling explained, an undecidability proof",
+      "outcome": "(a) Your tsh matches tshref on all 16 CS:APP shell-lab traces and also supports pipes and redirection; (b) Cache Lab full marks on Part A and Part B misses under 300/1300/2000, plus a recorded 10-minute whiteboard explanation of set-associative caches and of MLFQ/CFS scheduling answering 5 OSTEP homework questions correctly; (c) a written proof, by reduction from A_TM, that a problem not proved in Sipser's text is undecidable, checked against a published solution.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Repo with tsh/csim/trans + recording + proof PDF",
+          "learn": "Each part independently checkable."
+        }
+      ],
+      "grants": 3
+    },
+    {
+      "id": "t4-n2t-vm-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Nand2Tetris Part II — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Nand2Tetris Part II (Coursera audit) + project files",
+          "learn": "Lectures for the named project; test with the CPU emulator.",
+          "url": "https://www.nand2tetris.org/"
+        }
+      ],
+      "each": [
+        {
+          "t": "P7 lectures: stack machine, VM language, memory segments",
+          "learn": "Pass: hand-translate 'push constant 7; push constant 8; add' to Hack assembly."
+        },
+        {
+          "t": "P7 VM translator: arithmetic/logical commands",
+          "learn": "Pass: SimpleAdd and StackTest pass."
+        },
+        {
+          "t": "P7 VM translator: memory segments (local, argument, this, that, temp, pointer, static)",
+          "learn": "Pass: BasicTest, PointerTest, StaticTest pass."
+        },
+        {
+          "t": "P8 program control: label, goto, if-goto",
+          "learn": "Pass: BasicLoop and FibonacciSeries pass."
+        },
+        {
+          "t": "P8 function call/return protocol and bootstrap",
+          "learn": "Pass: SimpleFunction, FibonacciElement, StaticsTest pass; draw the call frame (return address, LCL, ARG, THIS, THAT)."
+        }
+      ]
+    },
+    {
+      "id": "t4-ostep-vm-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "OSTEP memory virtualisation — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Operating Systems: Three Easy Pieces",
+          "learn": "Read the chapters; do homework with simulators (check with -c after computing by hand).",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        },
+        {
+          "type": "tool",
+          "title": "ostep-homework",
+          "learn": "relocation.py, segmentation.py, paging-linear-translate.py, paging-multilevel-translate.py, paging-policy.py.",
+          "url": "https://github.com/remzi-arpacidusseau/ostep-homework"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 13–15 address spaces, memory API, address translation (base/bounds)",
+          "learn": "Pass: relocation.py homework Q1–Q3 correct."
+        },
+        {
+          "t": "Ch 16–17 segmentation and free-space management",
+          "learn": "Pass: segmentation.py Q1–Q3 and malloc.py Q1–Q3 correct."
+        },
+        {
+          "t": "Ch 18–19 paging and TLBs",
+          "learn": "Pass: paging-linear-translate.py Q1–Q3; write and run the Ch 19 TLB-measurement program on the Mac and plot cost vs pages touched."
+        },
+        {
+          "t": "Ch 20 smaller page tables (multi-level)",
+          "learn": "Pass: paging-multilevel-translate.py: translate 5 virtual addresses by hand correctly."
+        },
+        {
+          "t": "Ch 21–22 swapping mechanisms and policies (FIFO, LRU, clock, OPT)",
+          "learn": "Pass: paging-policy.py Q1–Q3 correct; explain Belady's anomaly with an example."
+        }
+      ]
+    },
+    {
+      "id": "t4-jack-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Compiler #1: the Jack compiler (Nand2Tetris 9–11) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Nand2Tetris Part II projects 9–11",
+          "learn": "Jack grammar, XML test outputs, VM emulator.",
+          "url": "https://www.nand2tetris.org/"
+        },
+        {
+          "type": "book",
+          "title": "Crafting Interpreters — Ch 4 Scanning, Ch 6 Parsing Expressions (free online)",
+          "learn": "Scanner structure and recursive descent with precedence, as a second explanation.",
+          "url": "https://craftinginterpreters.com/"
+        }
+      ],
+      "each": [
+        {
+          "t": "P9: write a small Jack program (e.g. a Snake game) to learn the language",
+          "learn": "Pass: runs in the VM emulator."
+        },
+        {
+          "t": "P10 JackTokenizer",
+          "learn": "Pass: token XML for Square and ArrayTest identical to the supplied *T.xml (TextComparer)."
+        },
+        {
+          "t": "P10 CompilationEngine: classes, subroutines, statements",
+          "learn": "Pass: ExpressionLessSquare XML identical."
+        },
+        {
+          "t": "P10 CompilationEngine: expressions and terms",
+          "learn": "Pass: Square and ArrayTest parse-tree XML identical."
+        }
+      ]
+    },
+    {
+      "id": "t4-xv6-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "MIT 6.1810 xv6 labs — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "MIT 6.1810 Operating System Engineering (labs + xv6 book, RISC-V)",
+          "learn": "Tools page has macOS (Homebrew riscv toolchain + qemu) setup; make grade gives the score.",
+          "url": "https://pdos.csail.mit.edu/6.1810/"
+        },
+        {
+          "type": "book",
+          "title": "xv6: a simple, Unix-like teaching operating system (RISC-V book)",
+          "learn": "Read the chapter that matches the lab before coding."
+        }
+      ],
+      "each": [
+        {
+          "t": "setup + xv6 book ch 1 (OS interfaces) + util lab: sleep, pingpong",
+          "learn": "Pass: make qemu boots; sleep and pingpong grades pass."
+        },
+        {
+          "t": "util lab: primes (pipe sieve), find, xargs",
+          "learn": "Pass: make grade full marks for the util lab."
+        },
+        {
+          "t": "xv6 book ch 2 (OS organisation) and ch 4.3–4.4 (syscalls) + syscall lab: using gdb, trace",
+          "learn": "Pass: answers to the gdb questions; trace syscall passes."
+        },
+        {
+          "t": "syscall lab: remaining assignment(s)",
+          "learn": "Pass: make grade full marks for the syscall lab."
+        },
+        {
+          "t": "xv6 book ch 3 (page tables) + pgtbl lab: speed up system calls (USYSCALL page)",
+          "learn": "Pass: ugetpid test passes."
+        },
+        {
+          "t": "pgtbl lab: print a page table (vmprint)",
+          "learn": "Pass: output format matches; explain each level of the Sv39 walk."
+        },
+        {
+          "t": "pgtbl lab: remaining assignment (superpages or access bits, by year)",
+          "learn": "Pass: make grade full marks for pgtbl."
+        },
+        {
+          "t": "xv6 book ch 4 (traps) + traps lab: RISC-V assembly questions and backtrace",
+          "learn": "Pass: backtrace prints correct return addresses."
+        },
+        {
+          "t": "traps lab: alarm (sigalarm/sigreturn)",
+          "learn": "Pass: alarmtest and usertests pass."
+        }
+      ]
+    },
+    {
+      "id": "t4-jack-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Compiler #1: the Jack compiler (Nand2Tetris 9–11) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Nand2Tetris Part II projects 9–11",
+          "learn": "Jack grammar, XML test outputs, VM emulator.",
+          "url": "https://www.nand2tetris.org/"
+        },
+        {
+          "type": "book",
+          "title": "Crafting Interpreters — Ch 4 Scanning, Ch 6 Parsing Expressions (free online)",
+          "learn": "Scanner structure and recursive descent with precedence, as a second explanation.",
+          "url": "https://craftinginterpreters.com/"
+        }
+      ],
+      "each": [
+        {
+          "t": "P11 SymbolTable and VMWriter; Seven and ConvertToBin",
+          "learn": "Pass: both compile and run correctly in the VM emulator."
+        },
+        {
+          "t": "P11 arrays, strings, objects and methods: Square, Average",
+          "learn": "Pass: both run correctly."
+        },
+        {
+          "t": "P11 Pong and ComplexArrays",
+          "learn": "Pass: Pong is playable and ComplexArrays prints all-correct results from your compiler's output."
+        }
+      ]
+    },
+    {
+      "id": "t4-wacc-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Compiler #2: Writing a C Compiler (Nora Sandler, No Starch 2024) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Nora Sandler — Writing a C Compiler: Build a Real Programming Language from Scratch",
+          "learn": "Chapter text + pseudocode; any implementation language (OCaml/Rust/Python). Emits x86-64 assembly; on Apple Silicon run via Rosetta 2 as the book describes."
+        },
+        {
+          "type": "tool",
+          "title": "nlsandler/writing-a-c-compiler-tests",
+          "learn": "test_compiler --chapter N (add --stage lex/parse/codegen while building).",
+          "url": "https://github.com/nlsandler/writing-a-c-compiler-tests"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 1 A Minimal Compiler: lexer",
+          "learn": "Pass: --chapter 1 --stage lex passes.",
+          "cost": 60
+        },
+        {
+          "t": "Ch 1 parser, assembly generation, code emission, driver",
+          "learn": "Pass: all chapter 1 tests pass."
+        },
+        {
+          "t": "Ch 2 Unary Operators: TACKY IR and pseudo-registers",
+          "learn": "Pass: chapter 2 tests pass; explain why a three-address IR simplifies codegen."
+        },
+        {
+          "t": "Ch 3 Binary Operators: precedence climbing",
+          "learn": "Pass: chapter 3 tests pass."
+        },
+        {
+          "t": "Ch 4 Logical and Relational Operators: short-circuiting, jumps",
+          "learn": "Pass: chapter 4 tests pass."
+        },
+        {
+          "t": "Ch 5 Local Variables: semantic analysis and variable resolution",
+          "learn": "Pass: chapter 5 tests pass (including invalid-program detection)."
+        },
+        {
+          "t": "Ch 6 if Statements and Conditional Expressions",
+          "learn": "Pass: chapter 6 tests pass."
+        },
+        {
+          "t": "Ch 7 Compound Statements: block scope",
+          "learn": "Pass: chapter 7 tests pass."
+        },
+        {
+          "t": "Ch 8 Loops: loop labelling for break/continue",
+          "learn": "Pass: chapter 8 tests pass."
+        },
+        {
+          "t": "Ch 9 Functions: System V calling convention, stack alignment",
+          "learn": "Pass: chapter 9 tests pass; your compiled code links with gcc-compiled C."
+        }
+      ]
+    },
+    {
+      "id": "t4-ostep-cc-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "OSTEP concurrency and persistence — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Operating Systems: Three Easy Pieces",
+          "learn": "Read the chapters; do the homework.",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 26–27 concurrency intro and thread API",
+          "learn": "Pass: x86.py homework Q1–Q4 correct; explain why counter++ races."
+        },
+        {
+          "t": "Ch 28 locks: test-and-set, compare-and-swap, ticket locks, futex",
+          "learn": "Pass: implement a spinlock and ticket lock with C11 atomics on the Mac and benchmark under 8 threads."
+        },
+        {
+          "t": "Ch 29–30 lock-based data structures and condition variables",
+          "learn": "Pass: hand-over-hand linked list and bounded-buffer producer/consumer with CVs pass a stress test under ThreadSanitizer."
+        },
+        {
+          "t": "Ch 31–32 semaphores and common concurrency bugs",
+          "learn": "Pass: reader–writer lock and dining philosophers without deadlock; classify 3 bugs as atomicity/order/deadlock."
+        },
+        {
+          "t": "Ch 36–37 I/O devices and hard disk drives",
+          "learn": "Pass: disk.py homework Q1–Q3 correct."
+        },
+        {
+          "t": "Ch 39–40 files, directories and file-system implementation (vsfs)",
+          "learn": "Pass: vsfs.py homework Q1–Q3; trace the inode/data bitmaps for creat+write."
+        },
+        {
+          "t": "Ch 42 crash consistency: fsck and journaling",
+          "learn": "Pass: explain data vs metadata journaling and the write ordering of a journal transaction."
+        },
+        {
+          "t": "Ch 44 or 45: SSDs (FTL) or data integrity (checksums)",
+          "learn": "Pass: ssd.py homework Q1–Q2 correct, or explain lost-write detection."
+        }
+      ]
+    },
+    {
+      "id": "t4-kernel-a{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Toy OS kernel from scratch (Operating System in 1,000 Lines, RISC-V, C) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Seiya Nuta — Operating System in 1,000 Lines (free online, English/Japanese)",
+          "learn": "Write every line yourself; the book's code is the reference after you finish a chapter. Uses clang + QEMU virt (works on macOS via Homebrew)."
+        },
+        {
+          "type": "book",
+          "title": "RISC-V Privileged Specification (sections on CSRs, traps, Sv32 paging)",
+          "learn": "Look up every CSR you touch (stvec, sepc, scause, satp, sstatus)."
+        }
+      ],
+      "each": [
+        {
+          "t": "Getting started, RISC-V 101, Overview",
+          "learn": "Pass: toolchain installed; explain M/S/U modes and OpenSBI's role."
+        },
+        {
+          "t": "Boot and Hello World (SBI console putchar)",
+          "learn": "Pass: kernel prints Hello from your linker script + boot code."
+        },
+        {
+          "t": "C standard library subset and kernel panic",
+          "learn": "Pass: printf with %d/%x/%s and PANIC macro working."
+        },
+        {
+          "t": "Exceptions: trap handler and saving registers",
+          "learn": "Pass: an illegal instruction lands in your handler printing scause/stval/sepc."
+        },
+        {
+          "t": "Memory allocation (page allocator)",
+          "learn": "Pass: alloc_pages returns zeroed, page-aligned memory; exhaustion panics."
+        },
+        {
+          "t": "Process and context switch (cooperative)",
+          "learn": "Pass: two kernel processes ping-pong via yield."
+        },
+        {
+          "t": "Scheduler",
+          "learn": "Pass: round-robin scheduler over N processes with an idle process."
+        },
+        {
+          "t": "Page tables (Sv32)",
+          "learn": "Pass: each process has its own page table; kernel mapped in all."
+        }
+      ]
+    },
+    {
+      "id": "t4-xv6-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "MIT 6.1810 xv6 labs — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "MIT 6.1810 Operating System Engineering (labs + xv6 book, RISC-V)",
+          "learn": "Tools page has macOS (Homebrew riscv toolchain + qemu) setup; make grade gives the score.",
+          "url": "https://pdos.csail.mit.edu/6.1810/"
+        },
+        {
+          "type": "book",
+          "title": "xv6: a simple, Unix-like teaching operating system (RISC-V book)",
+          "learn": "Read the chapter that matches the lab before coding."
+        }
+      ],
+      "each": [
+        {
+          "t": "cow lab: reference counts and COW page-fault handler",
+          "learn": "Pass: cowtest simple and three pass."
+        },
+        {
+          "t": "cow lab: copyout and full grade",
+          "learn": "Pass: make grade full marks for cow."
+        },
+        {
+          "t": "thread lab: uthread context switch, using threads, barrier",
+          "learn": "Pass: make grade full marks for thread."
+        },
+        {
+          "t": "lock lab: per-CPU memory allocator",
+          "learn": "Pass: kalloctest passes with reduced contention."
+        },
+        {
+          "t": "lock lab: buffer cache with hash buckets",
+          "learn": "Pass: bcachetest passes; make grade full marks."
+        },
+        {
+          "t": "fs lab: large files (doubly-indirect block)",
+          "learn": "Pass: bigfile passes."
+        },
+        {
+          "t": "fs lab: symbolic links",
+          "learn": "Pass: symlinktest passes; make grade full marks for fs."
+        },
+        {
+          "t": "mmap lab: mmap/munmap with lazy page faults",
+          "learn": "Pass: mmaptest passes."
+        },
+        {
+          "t": "mmap lab: fork + file-backed writeback",
+          "learn": "Pass: make grade full marks for mmap."
+        }
+      ]
+    },
+    {
+      "id": "t4-wacc-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Compiler #2: Writing a C Compiler (Nora Sandler, No Starch 2024) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Nora Sandler — Writing a C Compiler: Build a Real Programming Language from Scratch",
+          "learn": "Chapter text + pseudocode; any implementation language (OCaml/Rust/Python). Emits x86-64 assembly; on Apple Silicon run via Rosetta 2 as the book describes."
+        },
+        {
+          "type": "tool",
+          "title": "nlsandler/writing-a-c-compiler-tests",
+          "learn": "test_compiler --chapter N (add --stage lex/parse/codegen while building).",
+          "url": "https://github.com/nlsandler/writing-a-c-compiler-tests"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 9 continued: type checking function declarations",
+          "learn": "Pass: chapter 9 invalid tests rejected."
+        },
+        {
+          "t": "Ch 10 File Scope Variables and Storage-Class Specifiers: linkage",
+          "learn": "Pass: chapter 10 tests pass — Part I complete."
+        },
+        {
+          "t": "Ch 11 Long Integers",
+          "learn": "Pass: chapter 11 tests pass."
+        },
+        {
+          "t": "Ch 12 Unsigned Integers",
+          "learn": "Pass: chapter 12 tests pass."
+        },
+        {
+          "t": "Ch 14 Pointers",
+          "learn": "Pass: chapter 14 tests pass."
+        },
+        {
+          "t": "Ch 15 Arrays and Pointer Arithmetic",
+          "learn": "Pass: chapter 15 tests pass."
+        },
+        {
+          "t": "Ch 16 Characters and Strings",
+          "learn": "Pass: chapter 16 tests pass; compile a hand-written strlen/strcmp test program."
+        },
+        {
+          "t": "Ch 19 Optimizing TACKY: constant folding, dead code elimination (Part III)",
+          "learn": "Pass: chapter 19 tests pass with --fold-constants --eliminate-unreachable-code."
+        },
+        {
+          "t": "Ch 19 continued: copy propagation, dead store elimination",
+          "learn": "Pass: all chapter 19 optimisation tests pass."
+        },
+        {
+          "t": "Ch 20 Register Allocation: liveness and interference graph",
+          "learn": "Pass: interference graph built and tests in the no-coalescing subset pass."
+        },
+        {
+          "t": "Ch 20 graph colouring and coalescing",
+          "learn": "Pass: chapter 20 tests pass; compare instruction counts before/after on 3 programs."
+        }
+      ]
+    },
+    {
+      "id": "t4-kernel-b{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Toy OS kernel from scratch (Operating System in 1,000 Lines, RISC-V, C) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Seiya Nuta — Operating System in 1,000 Lines (free online, English/Japanese)",
+          "learn": "Write every line yourself; the book's code is the reference after you finish a chapter. Uses clang + QEMU virt (works on macOS via Homebrew)."
+        },
+        {
+          "type": "book",
+          "title": "RISC-V Privileged Specification (sections on CSRs, traps, Sv32 paging)",
+          "learn": "Look up every CSR you touch (stvec, sepc, scause, satp, sstatus)."
+        }
+      ],
+      "each": [
+        {
+          "t": "Application: user-mode program and binary embedding",
+          "learn": "Pass: a user program runs in U-mode; a kernel-address access faults."
+        },
+        {
+          "t": "System calls (putchar, getchar, exit)",
+          "learn": "Pass: user shell echoes keystrokes via syscalls."
+        },
+        {
+          "t": "Disk I/O with virtio-blk",
+          "learn": "Pass: read and write a sector of the disk image."
+        },
+        {
+          "t": "File system (tar-based) and shell commands",
+          "learn": "Pass: shell supports readfile/writefile persisted to disk."
+        },
+        {
+          "t": "extension 1: timer interrupts and preemptive scheduling",
+          "learn": "Pass: two CPU-bound user processes interleave without calling yield (SBI timer / stimecmp)."
+        },
+        {
+          "t": "extension 2: fork/exec-style process creation or a simple pipe",
+          "learn": "Pass: shell launches two programs and they communicate or run concurrently."
+        },
+        {
+          "t": "write-up and README",
+          "learn": "Pass: README with architecture diagram, memory map, syscall table and a demo GIF."
+        }
+      ]
+    },
+    {
+      "id": "t4-clox-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Crafting Interpreters part III (clox: bytecode VM in C) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "Robert Nystrom — Crafting Interpreters (free online), chapters for this session",
+          "learn": "Type the code, then do at least one 'Challenges' item per session.",
+          "url": "https://craftinginterpreters.com/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Ch 14–15 Chunks of Bytecode; A Virtual Machine",
+          "learn": "Pass: VM runs hand-built chunks; challenge: encode line info run-length."
+        },
+        {
+          "t": "Ch 16–17 Scanning on Demand; Compiling Expressions (Pratt parser)",
+          "learn": "Pass: arithmetic expressions compile and run; explain Pratt precedence table."
+        },
+        {
+          "t": "Ch 18–19 Types of Values; Strings",
+          "learn": "Pass: booleans/nil/strings work; object list freed at exit with no leaks under ASan."
+        },
+        {
+          "t": "Ch 20 Hash Tables",
+          "learn": "Pass: open-addressing table with tombstones passes your stress test; string interning working."
+        },
+        {
+          "t": "Ch 21–22 Global and Local Variables",
+          "learn": "Pass: scoping tests from the book's test suite pass."
+        },
+        {
+          "t": "Ch 23 Jumping Back and Forth",
+          "learn": "Pass: if/while/for and and/or short-circuit work."
+        },
+        {
+          "t": "Ch 24 Calls and Functions",
+          "learn": "Pass: recursive fib runs; native clock() function added."
+        },
+        {
+          "t": "Ch 25 Closures (upvalues)",
+          "learn": "Pass: closure tests pass, including closed-over loop variables."
+        },
+        {
+          "t": "Ch 26 Garbage Collection (mark-sweep, tri-colour)",
+          "learn": "Pass: stress-GC mode runs the test suite without crashes."
+        },
+        {
+          "t": "Ch 27–29 Classes, Methods, Superclasses",
+          "learn": "Pass: class/inheritance tests pass."
+        },
+        {
+          "t": "Ch 30 Optimization (NaN boxing, faster hashing)",
+          "learn": "Pass: fib(30) benchmark faster than before with numbers recorded; full book test suite passes."
+        }
+      ]
+    },
+    {
+      "id": "t4-dist-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "MIT 6.5840 Distributed Systems labs (Go) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "MIT 6.5840 Distributed Systems (labs + lecture notes)",
+          "learn": "Labs run locally with go test -race; read the paper before each lab.",
+          "url": "https://pdos.csail.mit.edu/6.824/"
+        },
+        {
+          "type": "paper",
+          "title": "Ongaro & Ousterhout — In Search of an Understandable Consensus Algorithm (Raft, extended version)",
+          "learn": "Figure 2 is the spec; follow it literally."
+        }
+      ],
+      "each": [
+        {
+          "t": "MapReduce paper + Lab 1 coordinator/worker RPC",
+          "learn": "Pass: wc and indexer tests pass."
+        },
+        {
+          "t": "Lab 1 crash recovery and full test",
+          "learn": "Pass: test-mr.sh passes all tests 5 times in a row."
+        },
+        {
+          "t": "Lab 2 Key/Value server (at-most-once semantics, linearisability)",
+          "learn": "Pass: all Lab 2 tests pass with -race."
+        },
+        {
+          "t": "Raft paper read with Figure 2 annotated",
+          "learn": "Pass: from memory, list the RequestVote and AppendEntries receiver rules."
+        },
+        {
+          "t": "Lab 3A leader election",
+          "learn": "Pass: 3A tests pass 20 runs in a row."
+        },
+        {
+          "t": "Lab 3B log replication (part 1)",
+          "learn": "Pass: basic agreement and failure tests pass."
+        },
+        {
+          "t": "Lab 3B log replication (part 2: fast backup, figure 8)",
+          "learn": "Pass: all 3B tests pass 20 runs in a row."
+        },
+        {
+          "t": "Lab 3C persistence",
+          "learn": "Pass: 3C tests pass 20 runs in a row."
+        },
+        {
+          "t": "Lab 3D log compaction (snapshots, InstallSnapshot)",
+          "learn": "Pass: 3D tests pass; all of Lab 3 passes 50 runs with a batch test script."
+        },
+        {
+          "t": "Lab 4 fault-tolerant KV service on Raft (part A)",
+          "learn": "Pass: 4A tests pass."
+        },
+        {
+          "t": "Lab 4 snapshots (part B)",
+          "learn": "Pass: all Lab 4 tests pass."
+        }
+      ]
+    },
+    {
+      "id": "t4-milestone",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "title": "Tier 4 proof: a compiler for a small language and a toy OS kernel",
+      "outcome": "(a) Your C compiler passes the writing-a-c-compiler-tests suite through chapter 10 (Part I) and compiles a 200-line C program of yours (loops, functions, globals) that runs correctly; (b) your own RISC-V kernel boots in QEMU with paging, U-mode processes, syscalls, a virtio disk-backed file system and timer-driven preemptive scheduling, demoed from a clean clone with `make run`.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Two public repos with CI running the test suites",
+          "learn": "Test suites and a demo recording are the evidence."
+        }
+      ],
+      "grants": 4
+    },
+    {
+      "id": "t5-llvm-{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 60,
+      "title": "Toward merged LLVM changes — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "LLVM docs: Getting Started, Contributing to LLVM, LLVM Developer Policy, LangRef",
+          "learn": "Build, test, and patch-submission rules (GitHub PRs, reviewers, commit message style).",
+          "url": "https://llvm.org/docs/"
+        },
+        {
+          "type": "tool",
+          "title": "Alive2 (alive2.llvm.org) and llvm-lit",
+          "learn": "Prove peephole transforms correct; run regression tests.",
+          "url": "https://alive2.llvm.org/ce/"
+        }
+      ],
+      "each": [
+        {
+          "t": "Kaleidoscope tutorial ch 1–3: lexer, parser/AST, LLVM IR codegen",
+          "learn": "Pass: your Kaleidoscope emits IR for function definitions and calls."
+        },
+        {
+          "t": "Kaleidoscope ch 4–5: JIT, optimiser passes, control flow (if/for, phi nodes)",
+          "learn": "Pass: fib(30) runs via the JIT; explain SSA and phi nodes."
+        },
+        {
+          "t": "build LLVM from source (Release+Asserts, ninja, only X86;AArch64 targets) and run check-llvm-transforms-instcombine",
+          "learn": "Pass: lit tests pass locally on the Mac."
+        },
+        {
+          "t": "LangRef + InstCombine tour: read InstCombineAndOrXor.cpp and its tests",
+          "learn": "Pass: explain 3 existing folds and their Alive2 proofs."
+        },
+        {
+          "t": "pick a 'good first issue' / missed-optimisation issue on GitHub (llvm:instcombine label)",
+          "learn": "Pass: comment on the issue claiming it, with your proposed transform and an Alive2 link proving it."
+        },
+        {
+          "t": "implement the fold with update_test_checks.py-generated tests",
+          "learn": "Pass: precommit tests + transform in two commits; check-llvm passes."
+        },
+        {
+          "t": "open the PR, respond to review",
+          "learn": "Pass: PR opened with Alive2 proof in the description; every review comment addressed."
+        },
+        {
+          "t": "second contribution: a non-trivial patch (≥50 lines of non-test code or a multi-file fix)",
+          "learn": "Pass: a bug from the issue tracker (crash/miscompile with reproducer) analysed with a minimised test via llvm-reduce."
+        },
+        {
+          "t": "second contribution: fix, tests, PR",
+          "learn": "Pass: PR opened and review iterated."
+        },
+        {
+          "t": "third contribution: follow-up from reviewer suggestions",
+          "learn": "Pass: PR opened building on prior review feedback."
+        }
+      ]
+    },
+    {
+      "id": "t5-pg-{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 60,
+      "title": "Toward merged PostgreSQL changes — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "CMU 15-445/645 Intro to Database Systems (lectures on YouTube + BusTub projects)",
+          "learn": "Database internals vocabulary that pgsql-hackers assumes.",
+          "url": "https://15445.courses.cs.cmu.edu/"
+        },
+        {
+          "type": "article",
+          "title": "PostgreSQL wiki: Submitting a Patch; Reviewing a Patch; CommitFest",
+          "learn": "Mailing-list etiquette, patch format, commitfest workflow.",
+          "url": "https://wiki.postgresql.org/wiki/Submitting_a_Patch"
+        }
+      ],
+      "each": [
+        {
+          "t": "15-445 Project 1: buffer pool manager (LRU-K replacer, disk scheduler)",
+          "learn": "Pass: local tests pass on the Mac."
+        },
+        {
+          "t": "15-445 Project 2: B+ tree or extendible hash index (by year)",
+          "learn": "Pass: local tests pass."
+        },
+        {
+          "t": "15-445 Project 3: query execution (executors, optimiser rule)",
+          "learn": "Pass: SQLLogicTests pass locally."
+        },
+        {
+          "t": "build PostgreSQL from source with --enable-cassert --enable-debug; make check",
+          "learn": "Pass: regression suite passes; gdb attached to a backend."
+        },
+        {
+          "t": "read src/backend/README files for the area you'll touch (e.g. executor or optimizer)",
+          "learn": "Pass: 1-page map of the code path for a simple SELECT."
+        },
+        {
+          "t": "review a patch in the current CommitFest",
+          "learn": "Pass: review email to pgsql-hackers: applies cleanly, tests pass, code comments, behaviour checked.",
+          "months": [
+            1,
+            3,
+            7,
+            9,
+            11
+          ]
+        },
+        {
+          "t": "review a second patch",
+          "learn": "Pass: second review posted; patch status updated on commitfest.postgresql.org."
+        },
+        {
+          "t": "write a small patch (docs/test gap or a TODO-list item) and post it",
+          "learn": "Pass: patch posted to pgsql-hackers and registered in the CommitFest."
+        },
+        {
+          "t": "iterate on feedback to a new version",
+          "learn": "Pass: v2 posted addressing every comment."
+        },
+        {
+          "t": "non-trivial patch: a bug fix or feature with design discussion",
+          "learn": "Pass: thread started with a design proposal and a first patch."
+        }
+      ]
+    },
+    {
+      "id": "t5-linux-{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 60,
+      "title": "Linux kernel route (optional third path) — {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "article",
+          "title": "KernelNewbies — FirstKernelPatch; kernel.org docs 'Submitting patches'",
+          "learn": "checkpatch.pl, git format-patch/send-email, get_maintainer.pl, mailing-list etiquette.",
+          "url": "https://kernelnewbies.org/FirstKernelPatch"
+        }
+      ],
+      "each": [
+        {
+          "t": "build and boot a mainline kernel in a UTM arm64 VM or QEMU",
+          "learn": "Pass: your own built kernel boots and uname -r shows it."
+        },
+        {
+          "t": "send a first cleanup patch to a staging driver",
+          "learn": "Pass: patch sent with git send-email, checkpatch clean, correct maintainers CC'd."
+        },
+        {
+          "t": "find a real bug via syzbot or a selftest failure and analyse it",
+          "learn": "Pass: write-up of root cause with a reproducer."
+        },
+        {
+          "t": "send the fix and iterate",
+          "learn": "Pass: v2 sent addressing review."
+        }
+      ]
+    },
+    {
+      "id": "t5-upstream-{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "project",
+      "min": 50,
+      "title": "Upstream work session {n}",
+      "outcome": "One focused session on your open LLVM/PostgreSQL patch: address review, rebase, add tests or respond on-list. Pass = a pushed revision or a posted reply.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Open PR / mailing-list thread",
+          "learn": "Keep patches alive: reviewers reward fast, precise iterations."
+        }
+      ],
+      "repeat": 12
+    },
+    {
+      "id": "t5-milestone",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 5 proof: non-trivial changes merged into Linux, LLVM or PostgreSQL",
+      "outcome": "At least one non-trivial commit authored by you is in LLVM main, PostgreSQL master or Linux mainline — a bug fix or optimisation with a design/review discussion and ≥50 non-test lines (or an equivalent reviewer-acknowledged non-trivial change), linked by commit hash.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Commit hash in the upstream repository",
+          "learn": "Public record."
+        }
+      ],
+      "grants": 5
+    },
+    {
+      "id": "t6-area",
+      "track": "main",
+      "tier": 6,
+      "mode": "mind",
+      "kind": "project",
+      "min": 60,
+      "title": "Long horizon: become the go-to person for one area",
+      "outcome": "Choose one LLVM/PostgreSQL area (e.g. an InstCombine sub-area or the PostgreSQL planner); for 12 months review ≥2 patches a month there and land ≥1 change a month; log it.",
+      "items": [
+        {
+          "type": "article",
+          "title": "LLVM Developer Policy: code owners/maintainers; PostgreSQL committer and contributor pages",
+          "learn": "How maintainers are chosen: sustained review and judgement, not lines of code."
+        }
+      ]
+    },
+    {
+      "id": "t6-milestone",
+      "track": "main",
+      "tier": 6,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 6 proof: maintain a subsystem",
+      "outcome": "Listed as a maintainer/code owner for a subsystem in LLVM's Maintainers file, Linux MAINTAINERS, or made a PostgreSQL committer.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "MAINTAINERS file entry or committer announcement",
+          "learn": "Public record."
+        }
+      ],
+      "grants": 6
+    },
+    {
+      "id": "t7-milestone",
+      "track": "main",
+      "tier": 7,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "title": "Tier 7 proof: create a system the whole field uses",
+      "outcome": "A system you created is a standard tool across the field (on the scale of LLVM, Git, PostgreSQL, PyTorch): used by most practitioners in its area.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Adoption evidence",
+          "learn": "Field-wide use."
+        }
+      ],
+      "grants": 7
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+ "id": "mma",
+ "name": "Mixed martial arts",
+ "group": "Physical",
+ "glyph": "MM",
+ "comparison": "Compared with people who join a gym.",
+ "combine": "max",
+ "summary": "Train BJJ first at a Kyoto gym (≈$60/month, about 1.3 classes/week, ~80 h in 2027) with a concrete objective each class: mount, side-control and back escapes for the 6-month tier, then takedowns, back takes and supervised striking for the 12-month 'controlled sparring' tier. Every roll is logged. A novice grappling tournament in autumn is the honest signal towards tier 3; the blue belt itself realistically comes in 2028.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Mixed martial arts",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Train for six months and escape mount, side control and back control",
+     "proof": "≥6 months of logged classes + coach-observed escape test: escape in ≥3 of 5 one-minute rounds from each of mount, side control and back."
+    },
+    {
+     "tier": 2,
+     "text": "Train for a year and spar standing and on the ground under control",
+     "proof": "≥12 months logged + coach-observed 3×3 min striking sparring at ~50% and 3×5 min rolls, coach confirms control."
+    },
+    {
+     "tier": 3,
+     "text": "BJJ blue belt or one amateur bout",
+     "proof": "Blue belt from the head coach, or a sanctioned amateur MMA bout record.",
+     "workaround": "Blue belt takes ~1.5–2 years, so in 2027 aim for the 6- and 12-month tiers plus stripes, and compete in a novice grappling tournament as the progress signal. An amateur MMA bout (e.g. amateur Shooto) is possible but skipped for head-injury risk."
+    },
+    {
+     "tier": 4,
+     "text": "Winning amateur record",
+     "proof": "Official amateur record with more wins than losses (MMA or grappling federation)."
+    },
+    {
+     "tier": 5,
+     "text": "Win a professional bout",
+     "proof": "Pro bout result on record."
+    },
+    {
+     "tier": 6,
+     "text": "Sign with the UFC or ONE",
+     "proof": "Signed contract."
+    },
+    {
+     "tier": 7,
+     "text": "Hold a title or a top-15 ranking",
+     "proof": "Official ranking/title."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "mma-start",
+   "track": "main",
+   "tier": 1,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "Trial class at a Kyoto BJJ/MMA gym; join + buy basic kit",
+   "outcome": "Take a free trial at 2 gyms (BJJ gi/no-gi + some striking on the timetable, beginner-friendly, ≤¥10,000/month); join one; buy rash guard, grappling shorts, mouthguard.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Kyoto BJJ / MMA gym or community dojo (search 柔術 京都 初心者 / 総合格闘技 京都)",
+     "learn": "Check: dedicated fundamentals class, coach supervises rolls, tap culture is safe."
+    },
+    {
+     "type": "kit",
+     "title": "Rash guard + shorts + boil-and-bite mouthguard (used gi from Mercari only if the gym is gi-only)"
+    }
+   ],
+   "cost": 60
+  },
+  {
+   "id": "mma-t1-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "body",
+   "kind": "practice",
+   "min": 70,
+   "title": "BJJ class: {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Coach's details on frames, hip movement and timing; never crank submissions, tap early."
+    },
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "each": [
+    {
+     "id": "mma-t1-1",
+     "t": "Breakfalls, shrimping, technical stand-up (intro)",
+     "outcome": "Drill 4 lengths of shrimp + 4 of reverse shrimp, 10 technical stand-ups each side, 10 back breakfalls; 2 light flow rolls. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-2",
+     "t": "Mount escape: trap-and-roll (upa) (intro)",
+     "outcome": "20 reps each side (trap arm AND foot, bridge over shoulder); positional: 4×1 min from bottom mount — escape at least once. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-3",
+     "t": "Mount escape: elbow-knee (shrimp to half guard / guard) (intro)",
+     "outcome": "20 reps each side; positional 4×1 min bottom mount, escape to half guard ≥2 times. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-4",
+     "t": "Side control escape: frame & shrimp to guard (intro)",
+     "outcome": "Frames on neck/hip, shrimp, knee in — 20 reps each side; positional 4×1 min bottom side control, recover guard ≥1. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-5",
+     "t": "Side control escape: underhook to knees (intro)",
+     "outcome": "20 reps each side of turning in to knees/single leg; positional 4×1 min, reach knees or guard ≥2. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-6",
+     "t": "Back escape: hand fight + slide to the mat (intro)",
+     "outcome": "Two-on-one the choking arm, slide shoulder to the mat on the bottom-hook side, turn in — 15 reps each side; positional 4×1 min back control, survive + escape ≥1. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-7",
+     "t": "Closed guard: posture break, scissor & hip-bump sweeps (intro)",
+     "outcome": "15 reps each sweep each side; positional: 4×1 min from closed guard bottom — sweep ≥1. Then 2×5 min rolls (logged). (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t1-8",
+     "t": "Closed guard attacks: cross-collar choke / kimura / armbar (intro)",
+     "outcome": "10 reps each; chain kimura → hip bump → armbar 5 times; tap a cooperative partner from each. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-9",
+     "t": "Guard retention: frames, knee shield, hip escape (intro)",
+     "outcome": "Guard-retention drill 3×2 min (partner walks around); positional 4×1 min open guard — not passed in ≥2 rounds. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-10",
+     "t": "Guard passing: knee cut + toreando (intro)",
+     "outcome": "15 reps each pass; positional 4×1 min passing — establish side control ≥1. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-11",
+     "t": "Half guard bottom: underhook, dogfight, knee-tap sweep (intro)",
+     "outcome": "15 reps; positional 4×1 min half guard bottom — come up or sweep ≥1. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-12",
+     "t": "Top control: mount maintenance + side-control pressure (intro)",
+     "outcome": "Hold mount 4×1 min vs escaping partner (grapevine / low mount / high mount transitions); log times held. Then 2×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-13",
+     "t": "Breakfalls, shrimping, technical stand-up (under resistance)",
+     "outcome": "Drill 4 lengths of shrimp + 4 of reverse shrimp, 10 technical stand-ups each side, 10 back breakfalls; 2 light flow rolls. Positional sparring at 70% resistance, then 3×5 min rolls (logged). (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t1-14",
+     "t": "Mount escape: trap-and-roll (upa) (under resistance)",
+     "outcome": "20 reps each side (trap arm AND foot, bridge over shoulder); positional: 4×1 min from bottom mount — escape at least once. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-15",
+     "t": "Mount escape: elbow-knee (shrimp to half guard / guard) (under resistance)",
+     "outcome": "20 reps each side; positional 4×1 min bottom mount, escape to half guard ≥2 times. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-16",
+     "t": "Side control escape: frame & shrimp to guard (under resistance)",
+     "outcome": "Frames on neck/hip, shrimp, knee in — 20 reps each side; positional 4×1 min bottom side control, recover guard ≥1. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-17",
+     "t": "Side control escape: underhook to knees (under resistance)",
+     "outcome": "20 reps each side of turning in to knees/single leg; positional 4×1 min, reach knees or guard ≥2. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-18",
+     "t": "Back escape: hand fight + slide to the mat (under resistance)",
+     "outcome": "Two-on-one the choking arm, slide shoulder to the mat on the bottom-hook side, turn in — 15 reps each side; positional 4×1 min back control, survive + escape ≥1. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-19",
+     "t": "Closed guard: posture break, scissor & hip-bump sweeps (under resistance)",
+     "outcome": "15 reps each sweep each side; positional: 4×1 min from closed guard bottom — sweep ≥1. Positional sparring at 70% resistance, then 3×5 min rolls (logged). (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t1-20",
+     "t": "Closed guard attacks: cross-collar choke / kimura / armbar (under resistance)",
+     "outcome": "10 reps each; chain kimura → hip bump → armbar 5 times; tap a cooperative partner from each. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-21",
+     "t": "Guard retention: frames, knee shield, hip escape (under resistance)",
+     "outcome": "Guard-retention drill 3×2 min (partner walks around); positional 4×1 min open guard — not passed in ≥2 rounds. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-22",
+     "t": "Guard passing: knee cut + toreando (under resistance)",
+     "outcome": "15 reps each pass; positional 4×1 min passing — establish side control ≥1. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-23",
+     "t": "Half guard bottom: underhook, dogfight, knee-tap sweep (under resistance)",
+     "outcome": "15 reps; positional 4×1 min half guard bottom — come up or sweep ≥1. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-24",
+     "t": "Top control: mount maintenance + side-control pressure (under resistance)",
+     "outcome": "Hold mount 4×1 min vs escaping partner (grapevine / low mount / high mount transitions); log times held. Positional sparring at 70% resistance, then 3×5 min rolls (logged)."
+    },
+    {
+     "id": "mma-t1-25",
+     "t": "Breakfalls, shrimping, technical stand-up (in live rolls)",
+     "outcome": "Drill 4 lengths of shrimp + 4 of reverse shrimp, 10 technical stand-ups each side, 10 back breakfalls; 2 light flow rolls. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t1-26",
+     "t": "Mount escape: trap-and-roll (upa) (in live rolls)",
+     "outcome": "20 reps each side (trap arm AND foot, bridge over shoulder); positional: 4×1 min from bottom mount — escape at least once. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-27",
+     "t": "Mount escape: elbow-knee (shrimp to half guard / guard) (in live rolls)",
+     "outcome": "20 reps each side; positional 4×1 min bottom mount, escape to half guard ≥2 times. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-28",
+     "t": "Side control escape: frame & shrimp to guard (in live rolls)",
+     "outcome": "Frames on neck/hip, shrimp, knee in — 20 reps each side; positional 4×1 min bottom side control, recover guard ≥1. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-29",
+     "t": "Side control escape: underhook to knees (in live rolls)",
+     "outcome": "20 reps each side of turning in to knees/single leg; positional 4×1 min, reach knees or guard ≥2. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-30",
+     "t": "Back escape: hand fight + slide to the mat (in live rolls)",
+     "outcome": "Two-on-one the choking arm, slide shoulder to the mat on the bottom-hook side, turn in — 15 reps each side; positional 4×1 min back control, survive + escape ≥1. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-31",
+     "t": "Closed guard: posture break, scissor & hip-bump sweeps (in live rolls)",
+     "outcome": "15 reps each sweep each side; positional: 4×1 min from closed guard bottom — sweep ≥1. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t1-32",
+     "t": "Closed guard attacks: cross-collar choke / kimura / armbar (in live rolls)",
+     "outcome": "10 reps each; chain kimura → hip bump → armbar 5 times; tap a cooperative partner from each. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-33",
+     "t": "Guard retention: frames, knee shield, hip escape (in live rolls)",
+     "outcome": "Guard-retention drill 3×2 min (partner walks around); positional 4×1 min open guard — not passed in ≥2 rounds. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    },
+    {
+     "id": "mma-t1-34",
+     "t": "Guard passing: knee cut + toreando (in live rolls)",
+     "outcome": "15 reps each pass; positional 4×1 min passing — establish side control ≥1. Hunt this exact position in 4×5 min rolls; log how often you reached/escaped it."
+    }
+   ]
+  },
+  {
+   "id": "mma-t1-test",
+   "track": "main",
+   "tier": 1,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 70,
+   "title": "Tier 1 test (≥6 months training): escape mount, side control, back",
+   "outcome": "With a coach watching, vs a partner of similar size/experience at full resistance: from each of mount, side control and back control, 5×1 min rounds — escape in ≥3 of 5 per position. Coach signs off; log stripes awarded.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Positional escape test ×3 positions",
+     "learn": "Pass/fail per position; failed position gets 4 extra classes of focus."
+    },
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "mma-strike-kit",
+   "track": "main",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 70,
+   "title": "Striking fundamentals 1 + buy used gloves, shin guards, headgear",
+   "outcome": "Class: stance, jab–cross, teep, rear low kick; 3×2 min pad rounds. Gear bought used (16 oz gloves, shin guards, headgear).",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Used 16 oz gloves + shin guards + headgear + hand wraps (Mercari / gym sale)",
+     "learn": "Required for controlled sparring."
+    }
+   ],
+   "cost": 70
+  },
+  {
+   "id": "mma-t2-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 70,
+   "title": "Class: {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Control first: sparring intensity set by the less experienced partner; stop on any head-impact wobble."
+    },
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "each": [
+    {
+     "id": "mma-t2-1",
+     "t": "Takedowns: double leg + sprawl",
+     "outcome": "15 double legs each side on a crash mat, 20 sprawls; positional: start standing, 4×1 min — takedown or sprawl to front headlock ≥2. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t2-2",
+     "t": "Striking: jab–cross–low kick + check",
+     "outcome": "Pads 4×2 min (1-2-low kick), partner low-kick check drill 3×1 min; 2×2 min technical sparring at 30%."
+    },
+    {
+     "id": "mma-t2-3",
+     "t": "Takedowns: single leg finishes + guard pull",
+     "outcome": "Single leg → run the pipe / trip ×10 each; safe guard pull ×10; 3×5 min rolls starting standing."
+    },
+    {
+     "id": "mma-t2-4",
+     "t": "Back takes + rear-naked choke",
+     "outcome": "Seatbelt, hooks in from turtle ×15; RNC finish ×10; positional 4×1 min back top — finish or hold ≥2."
+    },
+    {
+     "id": "mma-t2-5",
+     "t": "Striking: slips, parries, counters",
+     "outcome": "Slip-cross counter ×20 each side, parry jab ×20; 3×2 min controlled sparring at 40% with headgear."
+    },
+    {
+     "id": "mma-t2-6",
+     "t": "Submissions from mount: armbar, Americana, cross-collar",
+     "outcome": "10 reps each; positional mount top 4×1 min — submit ≥1."
+    },
+    {
+     "id": "mma-t2-7",
+     "t": "Leg-lock safety: straight ankle lock + defence",
+     "outcome": "Straight ankle lock ×10 each (slow, tap early); boot/escape defence ×10; learn the gym's heel-hook rules. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t2-8",
+     "t": "MMA ground: wall stand-up, ground-and-pound posture (light)",
+     "outcome": "Wall-walk stand-up ×10, posture in guard vs light open-hand strikes 3×1 min, MMA gloves on."
+    },
+    {
+     "id": "mma-t2-9",
+     "t": "Striking: combinations + controlled sparring",
+     "outcome": "Pads 4×2 min (1-2-3-low kick, teep), 3×3 min controlled sparring at 50%, coach supervising."
+    },
+    {
+     "id": "mma-t2-10",
+     "t": "Open rolls + review",
+     "outcome": "5×5 min rolls (logged); after class write the 2 most common positions you lost and the drill for next time."
+    },
+    {
+     "id": "mma-t2-11",
+     "t": "Takedowns: double leg + sprawl",
+     "outcome": "15 double legs each side on a crash mat, 20 sprawls; positional: start standing, 4×1 min — takedown or sprawl to front headlock ≥2."
+    },
+    {
+     "id": "mma-t2-12",
+     "t": "Striking: jab–cross–low kick + check",
+     "outcome": "Pads 4×2 min (1-2-low kick), partner low-kick check drill 3×1 min; 2×2 min technical sparring at 30%."
+    },
+    {
+     "id": "mma-t2-13",
+     "t": "Takedowns: single leg finishes + guard pull",
+     "outcome": "Single leg → run the pipe / trip ×10 each; safe guard pull ×10; 3×5 min rolls starting standing. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t2-14",
+     "t": "Back takes + rear-naked choke",
+     "outcome": "Seatbelt, hooks in from turtle ×15; RNC finish ×10; positional 4×1 min back top — finish or hold ≥2."
+    },
+    {
+     "id": "mma-t2-15",
+     "t": "Striking: slips, parries, counters",
+     "outcome": "Slip-cross counter ×20 each side, parry jab ×20; 3×2 min controlled sparring at 40% with headgear."
+    },
+    {
+     "id": "mma-t2-16",
+     "t": "Submissions from mount: armbar, Americana, cross-collar",
+     "outcome": "10 reps each; positional mount top 4×1 min — submit ≥1."
+    },
+    {
+     "id": "mma-t2-17",
+     "t": "Leg-lock safety: straight ankle lock + defence",
+     "outcome": "Straight ankle lock ×10 each (slow, tap early); boot/escape defence ×10; learn the gym's heel-hook rules."
+    },
+    {
+     "id": "mma-t2-18",
+     "t": "MMA ground: wall stand-up, ground-and-pound posture (light)",
+     "outcome": "Wall-walk stand-up ×10, posture in guard vs light open-hand strikes 3×1 min, MMA gloves on."
+    },
+    {
+     "id": "mma-t2-19",
+     "t": "Striking: combinations + controlled sparring",
+     "outcome": "Pads 4×2 min (1-2-3-low kick, teep), 3×3 min controlled sparring at 50%, coach supervising. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t2-20",
+     "t": "Open rolls + review",
+     "outcome": "5×5 min rolls (logged); after class write the 2 most common positions you lost and the drill for next time."
+    },
+    {
+     "id": "mma-t2-21",
+     "t": "Takedowns: double leg + sprawl",
+     "outcome": "15 double legs each side on a crash mat, 20 sprawls; positional: start standing, 4×1 min — takedown or sprawl to front headlock ≥2."
+    },
+    {
+     "id": "mma-t2-22",
+     "t": "Striking: jab–cross–low kick + check",
+     "outcome": "Pads 4×2 min (1-2-low kick), partner low-kick check drill 3×1 min; 2×2 min technical sparring at 30%."
+    },
+    {
+     "id": "mma-t2-23",
+     "t": "Takedowns: single leg finishes + guard pull",
+     "outcome": "Single leg → run the pipe / trip ×10 each; safe guard pull ×10; 3×5 min rolls starting standing."
+    },
+    {
+     "id": "mma-t2-24",
+     "t": "Back takes + rear-naked choke",
+     "outcome": "Seatbelt, hooks in from turtle ×15; RNC finish ×10; positional 4×1 min back top — finish or hold ≥2."
+    },
+    {
+     "id": "mma-t2-25",
+     "t": "Striking: slips, parries, counters",
+     "outcome": "Slip-cross counter ×20 each side, parry jab ×20; 3×2 min controlled sparring at 40% with headgear. (pay monthly dues)",
+     "cost": 60
+    },
+    {
+     "id": "mma-t2-26",
+     "t": "Submissions from mount: armbar, Americana, cross-collar",
+     "outcome": "10 reps each; positional mount top 4×1 min — submit ≥1."
+    },
+    {
+     "id": "mma-t2-27",
+     "t": "Leg-lock safety: straight ankle lock + defence",
+     "outcome": "Straight ankle lock ×10 each (slow, tap early); boot/escape defence ×10; learn the gym's heel-hook rules."
+    },
+    {
+     "id": "mma-t2-28",
+     "t": "MMA ground: wall stand-up, ground-and-pound posture (light)",
+     "outcome": "Wall-walk stand-up ×10, posture in guard vs light open-hand strikes 3×1 min, MMA gloves on."
+    },
+    {
+     "id": "mma-t2-29",
+     "t": "Striking: combinations + controlled sparring",
+     "outcome": "Pads 4×2 min (1-2-3-low kick, teep), 3×3 min controlled sparring at 50%, coach supervising."
+    },
+    {
+     "id": "mma-t2-30",
+     "t": "Open rolls + review",
+     "outcome": "5×5 min rolls (logged); after class write the 2 most common positions you lost and the drill for next time."
+    }
+   ]
+  },
+  {
+   "id": "mma-t2-test",
+   "track": "main",
+   "tier": 2,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 70,
+   "title": "Tier 2 test (≥12 months): controlled stand-up and ground sparring",
+   "outcome": "Coach-observed: 3×3 min striking sparring at ~50% (no wild swings, defending/countering), and 3×5 min rolls at full grappling pace with no injuries or reckless moves. Coach confirms 'sparring under control'; log belt stripes (target 2–4 white-belt stripes).",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Observed sparring session",
+     "learn": "Video if the gym allows."
+    },
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "mma-comp-prep-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 70,
+   "title": "Tournament prep: {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "{t}"
+    },
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "each": [
+    {
+     "t": "Competition rules + scoring",
+     "outcome": "Read the tournament's novice rules (points, illegal techniques for white belts); write a 3-move game plan from standing and from guard."
+    },
+    {
+     "t": "Comp conditioning rounds",
+     "outcome": "6×5 min hard rolls with 1 min rest (match length), starting standing each time."
+    },
+    {
+     "t": "Game-plan drilling",
+     "outcome": "Drill your plan: takedown/guard pull → pass or sweep → top control; 50 reps of first move."
+    },
+    {
+     "t": "Taper + weigh-in check",
+     "outcome": "Light flow rolls only; confirm weight class and gi/no-gi division; pack kit list."
+    }
+   ]
+  },
+  {
+   "id": "mma-comp",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "test",
+   "min": 360,
+   "title": "Compete: novice/white-belt division at a local grappling tournament",
+   "outcome": "Enter a local white-belt/novice division (e.g. a JBJJF regional or SJJIF event in Kansai); fight all matches; film them and write a 1-page review. Medal not required; this is the tier-3 progress signal, not a grant.",
+   "items": [
+    {
+     "type": "place",
+     "title": "JBJJF / SJJIF tournament in Kansai (check the federation calendar)",
+     "learn": "Pressure-testing escapes and the game plan against unknown opponents."
+    }
+   ],
+   "cost": 50,
+   "months": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "mma-blue-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 70,
+   "title": "Blue-belt track class {n}/24",
+   "outcome": "Regular class + 4×5 min rolls logged; every 6th class review roll log with the coach and set the next month's focus position.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Class curriculum + rolls",
+     "learn": "Consistency is what earns the blue belt (≈1.5–2 years)."
+    },
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "cost": 10,
+   "repeat": 24
+  },
+  {
+   "id": "mma-t3-blue",
+   "track": "main",
+   "tier": 3,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 70,
+   "title": "Tier 3: BJJ blue belt awarded",
+   "outcome": "Blue belt promoted by the head coach (photo + certificate), or one sanctioned amateur MMA bout completed.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Roll log: partner belt/size, positions reached, subs hit, taps given, one lesson",
+     "learn": "After every class; review monthly which position you get stuck in most."
+    }
+   ],
+   "grants": 3
+  }
+ ]
+}

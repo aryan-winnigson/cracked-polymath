@@ -1,0 +1,1163 @@
+{
+ "id": "chessgo",
+ "name": "Chess and Go",
+ "group": "Intellectual",
+ "glyph": "♞",
+ "comparison": "Compared with online players. Chess = Chess.com blitz; Go = OGS rank.",
+ "combine": "max",
+ "summary": "Chess starts at the real level (≈1600 rapid, chess.com 22g_1aryan) and targets the 1750-blitz band with three Woodpecker cycles on a 322-puzzle set, Silman's endgames for classes C→A, a narrow Lichess repertoire and engine-second game annotation. Go starts from zero on OGS (Interactive Way to Go, Cho Chikun, daily tsumego) aiming at 13k then 8k, with a Kyoto 碁会所 visit for over-the-board play. Rapid thresholds are a rough blitz + 100 mapping.",
+ "tracks": [
+  {
+   "id": "chess",
+   "name": "Chess",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Chess.com blitz 650",
+     "proof": "Chess.com blitz rating ≥ 650 (or rapid ≥ 750)."
+    },
+    {
+     "tier": 2,
+     "text": "Chess.com blitz 1,000",
+     "proof": "Chess.com blitz rating ≥ 1,000 (or rapid ≥ 1,100)."
+    },
+    {
+     "tier": 3,
+     "text": "Chess.com blitz 1,500",
+     "proof": "Chess.com blitz rating ≥ 1,500 (or rapid ≥ 1,600) held for 2 weeks."
+    },
+    {
+     "tier": 4,
+     "text": "Chess.com blitz 1,750",
+     "proof": "Chess.com blitz rating ≥ 1,750 (or rapid ≥ 1,850) held for 2 weeks, with ≥ 50 rated games in that time control."
+    },
+    {
+     "tier": 5,
+     "text": "Chess.com blitz 2,150",
+     "proof": "Chess.com blitz ≥ 2,150 held for a month."
+    },
+    {
+     "tier": 6,
+     "text": "Chess.com blitz 2,550 (titled)",
+     "proof": "Chess.com blitz ≥ 2,550 or a FIDE title."
+    },
+    {
+     "tier": 7,
+     "text": "Chess.com blitz 2,900 (strong GM)",
+     "proof": "Chess.com blitz ≥ 2,900."
+    }
+   ]
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "OGS 13 kyu",
+     "proof": "OGS rank ≥ 13k (non-provisional)."
+    },
+    {
+     "tier": 2,
+     "text": "OGS 8 kyu",
+     "proof": "OGS rank ≥ 8k (non-provisional)."
+    },
+    {
+     "tier": 3,
+     "text": "OGS 2 kyu",
+     "proof": "OGS rank ≥ 2k."
+    },
+    {
+     "tier": 4,
+     "text": "OGS 1 dan",
+     "proof": "OGS rank ≥ 1d."
+    },
+    {
+     "tier": 5,
+     "text": "OGS 4 dan",
+     "proof": "OGS rank ≥ 4d."
+    },
+    {
+     "tier": 6,
+     "text": "OGS 6 dan",
+     "proof": "OGS rank ≥ 6d."
+    },
+    {
+     "tier": 7,
+     "text": "Professional",
+     "proof": "Professional certification by a Go association (Nihon Ki-in, Kansai Ki-in, KBA, etc.)."
+    }
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "id": "blitz",
+   "track": "chess",
+   "label": "Chess.com blitz",
+   "unit": "elo",
+   "source": "chesscom:chess_blitz",
+   "thresholds": [
+    650,
+    1000,
+    1500,
+    1750,
+    2150,
+    2550,
+    2900
+   ]
+  },
+  {
+   "id": "rapid",
+   "track": "chess",
+   "label": "Chess.com rapid (rough mapping: blitz threshold + 100, not an official conversion)",
+   "unit": "elo",
+   "source": "chesscom:chess_rapid",
+   "thresholds": [
+    750,
+    1100,
+    1600,
+    1850,
+    2250,
+    2650,
+    3000
+   ]
+  },
+  {
+   "id": "ogs",
+   "track": "go",
+   "label": "OGS rank (30k = -29 … 1k = 0, 1d = 1)",
+   "unit": "rank",
+   "source": "ogs:rank",
+   "thresholds": [
+    -12,
+    -7,
+    -1,
+    1,
+    4,
+    6,
+    null
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "chess-t3-tune",
+   "track": "chess",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Tactics tune-up to cross 1600 rapid",
+   "outcome": "Lichess puzzles by theme (Hanging piece, Fork, Pin, Mate in 2): 40 puzzles in 40 min with ≥85% solved; then play 2 rated 15|10 chess.com rapid games, blunder-checking every move ('checks, captures, threats').",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess puzzle themes",
+     "url": "https://lichess.org/training/themes",
+     "learn": "Pattern speed on the motifs that decide games at 1500–1600."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1600
+   }
+  },
+  {
+   "id": "go-rules",
+   "track": "go",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Rules of Go: The Interactive Way to Go",
+   "outcome": "Complete every page of The Interactive Way to Go (capture, liberties, ko, eyes, life, scoring) and OGS's built-in 'Learn to play' tutorial; explain ko and why two eyes live in 3 sentences.",
+   "items": [
+    {
+     "type": "course",
+     "title": "The Interactive Way to Go",
+     "url": "https://www.playgo.to/iwtg/en/",
+     "learn": "Rules and the basic shapes, interactively."
+    },
+    {
+     "type": "tool",
+     "title": "OGS (online-go.com) — account + Learn to Play",
+     "url": "https://online-go.com/",
+     "learn": "Sign up; the server where your rank metric lives."
+    }
+   ]
+  },
+  {
+   "id": "chess-t3-proof",
+   "track": "chess",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Chess tier 3 check: rapid ≥ 1600 or blitz ≥ 1500",
+   "outcome": "Chess.com rating screenshot meeting the threshold for 2 weeks.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Chess.com stats page (22g_1aryan)",
+     "learn": "Rating history."
+    }
+   ],
+   "grants": 3,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1600
+   }
+  },
+  {
+   "id": "go-cho-{n}",
+   "track": "go",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Cho Chikun — Go: A Complete Introduction to the Game ({n}/2): {t}",
+   "outcome": "Read the section and solve all its problems; ≥ 80% correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Cho Chikun — Go: A Complete Introduction to the Game (Kiseido)",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "capturing, ladders, nets, life and death basics",
+     "learn": "Ladder/net reading, atari direction, killing by reducing eye space.",
+     "cost": 15
+    },
+    {
+     "t": "territory, the opening and fighting",
+     "learn": "Corners-sides-centre; how to count a finished game."
+    }
+   ]
+  },
+  {
+   "id": "chess-baseline",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Baseline: where your games are really lost",
+   "outcome": "3 Puzzle Storm runs (record best score); import your last 50 chess.com rapid games into Lichess and use Insights/analysis to tag each loss (opening, tactic missed, endgame, time trouble); write the top-3 leak list with counts.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess Puzzle Storm",
+     "url": "https://lichess.org/storm",
+     "learn": "Tactical speed benchmark to re-test at the end."
+    },
+    {
+     "type": "tool",
+     "title": "Lichess game import + computer analysis",
+     "url": "https://lichess.org/paste",
+     "learn": "Find the move each loss turned."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-9x9-{n}",
+   "track": "go",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "9×9 games {n}/3",
+   "outcome": "Play 4 games on 9×9 on OGS (bots first, then ranked humans); run the AI review on 1 loss and write the single biggest mistake.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OGS 9×9 + AI review",
+     "url": "https://online-go.com/",
+     "learn": "Short games = many reps of life-and-death."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "chess-blitz-start",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Establish a chess.com blitz rating",
+   "outcome": "Play 8 rated 5|3 blitz games (no tilt rule: stop after 2 consecutive losses); after each loss, find the decisive mistake in under 2 min. Blitz rating now visible.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Chess.com 5|3 blitz",
+     "learn": "Same openings as rapid; manage the clock (≥ 1 min left at move 30)."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-tsumego-{n}",
+   "track": "go",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 30,
+   "title": "Tsumego block {n}/3 (beginner)",
+   "outcome": "Solve 25 beginner problems (30k–15k) on GoProblems or 101weiqi with ≥ 80% first-try accuracy.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "GoProblems.com",
+     "url": "https://www.goproblems.com/",
+     "learn": "Beginner life-and-death and capturing problems."
+    },
+    {
+     "type": "tool",
+     "title": "101weiqi",
+     "url": "https://www.101weiqi.com/",
+     "learn": "Graded problem sets; start at the lowest level."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "woodpecker-c1-1",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (1/7): puzzles 1–46",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 22,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-ranked-13",
+   "track": "go",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "First ranked 13×13 / 19×19 games",
+   "outcome": "Play 3 ranked games on 13×13 or 19×19 to get a provisional OGS rank; review each with AI review.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OGS ranked play",
+     "url": "https://online-go.com/",
+     "learn": "Rank becomes the metric."
+    }
+   ]
+  },
+  {
+   "id": "silman-1",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Silman Part Four (1400–1599) check",
+   "outcome": "Self-test every key position in Part Four (e.g. Lucena and Philidor if listed) by playing it against the Lichess engine from both sides; any position not won/drawn correctly goes on a re-study list.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Jeremy Silman — Silman's Complete Endgame Course — Part Four (Class C)",
+     "learn": "The rating-band structure: master only what your band needs."
+    },
+    {
+     "type": "tool",
+     "title": "Lichess Practice — rook endgames (Lucena, Philidor)",
+     "url": "https://lichess.org/practice",
+     "learn": "Interactive drills against the engine."
+    }
+   ],
+   "cost": 20,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-t1-proof",
+   "track": "go",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 30,
+   "title": "Go tier 1 proof: OGS 13k",
+   "outcome": "Non-provisional OGS rank ≥ 13k (screenshot).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OGS profile",
+     "url": "https://online-go.com/",
+     "learn": "Rank history."
+    }
+   ],
+   "grants": 1,
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -12
+   }
+  },
+  {
+   "id": "annotate-1",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Annotated game review 1/4",
+   "outcome": "Pick your most recent serious loss; annotate it WITHOUT an engine (critical moments, candidate moves, what you were thinking, clock); then run the engine and tag each error as tactic / plan / endgame / opening / time; add one lesson to a running 'rules' list.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess analysis board / study",
+     "url": "https://lichess.org/analysis",
+     "learn": "Your annotation first, engine second."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-graded-{n}",
+   "track": "go",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Graded Go Problems for Beginners {n}/3",
+   "outcome": "Solve a chapter's worth of problems from Kano's Graded Go Problems for Beginners (vol. 1 then 2) — or the equivalent 101weiqi level sets — ≥ 80% correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Kano Yoshinori — Graded Go Problems for Beginners, vol. 1–2 (library/used) or 101weiqi level sets",
+     "learn": "Speed + accuracy on standard shapes."
+    }
+   ],
+   "repeat": 3,
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -7
+   }
+  },
+  {
+   "id": "woodpecker-c1-2",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (2/7): puzzles 47–92",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-opening",
+   "track": "go",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "19×19 opening principles",
+   "outcome": "Write and apply 8 opening principles (corners first, shimari/kakari, approach and pincer, don't play too close to strength, big points); replay 2 annotated pro games' first 40 moves and predict ≥ 50% of the moves.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Sensei's Library — basic opening/fuseki principles pages",
+     "url": "https://senseis.xmp.net/",
+     "learn": "Terminology and principles."
+    }
+   ],
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -7
+   }
+  },
+  {
+   "id": "silman-2",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Silman Part Five (1600–1799), first half",
+   "outcome": "Read the first half of Part Five; set up each key position on a board and demonstrate the method against the engine; ≥ 80% converted correctly.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Jeremy Silman — Silman's Complete Endgame Course — Part Five (Class B)",
+     "learn": "Write one-line rules per position (e.g. 'cut the king on the file')."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-ld",
+   "track": "go",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Life and death: Davies",
+   "outcome": "Work through the opening chapters of James Davies' Life and Death (Elementary Go Series) solving all problems; ≥ 70% correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "James Davies — Life and Death (Kiseido Elementary Go Series)",
+     "learn": "Eye-space shapes: straight three/four, bent four, bulky five."
+    }
+   ],
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -7
+   }
+  },
+  {
+   "id": "annotate-2",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Annotated game review 2/4",
+   "outcome": "Pick your most recent serious loss; annotate it WITHOUT an engine (critical moments, candidate moves, what you were thinking, clock); then run the engine and tag each error as tactic / plan / endgame / opening / time; add one lesson to a running 'rules' list.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess analysis board / study",
+     "url": "https://lichess.org/analysis",
+     "learn": "Your annotation first, engine second."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-games-{n}",
+   "track": "go",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Ranked 19×19 game + review {n}/3",
+   "outcome": "One ranked 19×19 game (20 min+ main time) and an AI review: 3 biggest point losses noted with the better move.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OGS 19×19 ranked + AI review",
+     "url": "https://online-go.com/",
+     "learn": "Point-loss graph shows where games turn."
+    }
+   ],
+   "repeat": 3,
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -7
+   }
+  },
+  {
+   "id": "woodpecker-c1-3",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (3/7): puzzles 93–138",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-salon",
+   "track": "go",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 180,
+   "title": "Play at a Kyoto 碁会所 (go salon)",
+   "outcome": "Visit a Kyoto 碁会所 (search 'Kyoto 碁会所' / 囲碁サロン; ≈¥1,000–1,500 entry), play 3 handicap games against locals and ask one stronger player to review a game with you.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Kyoto go salon / 碁会所",
+     "learn": "Over-the-board play + Japanese go vocabulary (アタリ, コウ, 地)."
+    }
+   ],
+   "cost": 8,
+   "where": "japan",
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -7
+   }
+  },
+  {
+   "id": "silman-3",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Silman Part Five (1600–1799), second half + test",
+   "outcome": "Finish Part Five; then the chapter's tests/quizzes without the board ≥ 80%.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Jeremy Silman — Silman's Complete Endgame Course — Part Five (Class B)",
+     "learn": "Same method."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "go-t2-proof",
+   "track": "go",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 30,
+   "title": "Go tier 2 proof: OGS 8k",
+   "outcome": "Non-provisional OGS rank ≥ 8k (screenshot).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "OGS profile",
+     "url": "https://online-go.com/",
+     "learn": "Rank history."
+    }
+   ],
+   "grants": 2,
+   "skipIf": {
+    "metric": "ogs",
+    "gte": -7
+   }
+  },
+  {
+   "id": "annotate-3",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Annotated game review 3/4",
+   "outcome": "Pick your most recent serious loss; annotate it WITHOUT an engine (critical moments, candidate moves, what you were thinking, clock); then run the engine and tag each error as tactic / plan / endgame / opening / time; add one lesson to a running 'rules' list.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess analysis board / study",
+     "url": "https://lichess.org/analysis",
+     "learn": "Your annotation first, engine second."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c1-4",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (4/7): puzzles 139–184",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "silman-4",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Silman Part Six (1800–1999), first half",
+   "outcome": "Read and demonstrate each key position vs the engine; ≥ 80% correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Jeremy Silman — Silman's Complete Endgame Course — Part Six (Class A)",
+     "learn": "These are the endgames that separate 1750 from 2000."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "annotate-4",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Annotated game review 4/4",
+   "outcome": "Pick your most recent serious loss; annotate it WITHOUT an engine (critical moments, candidate moves, what you were thinking, clock); then run the engine and tag each error as tactic / plan / endgame / opening / time; add one lesson to a running 'rules' list.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess analysis board / study",
+     "url": "https://lichess.org/analysis",
+     "learn": "Your annotation first, engine second."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c1-5",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (5/7): puzzles 185–222",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "silman-5",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Silman Part Six (1800–1999), second half + test",
+   "outcome": "Finish Part Six; quiz ≥ 80%; re-test the Part Four/Five re-study list.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Jeremy Silman — Silman's Complete Endgame Course — Part Six (Class A)",
+     "learn": "Spaced review of earlier misses."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "blitz-block-1",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Rated blitz block 1/3",
+   "outcome": "Play 6 rated 5|3 games using the repertoire; stop after 2 straight losses; log result, opening and whether you deviated from prep.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Chess.com 5|3",
+     "learn": "Apply the rules list from your annotations."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c1-6",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (6/7): puzzles 223–272",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "rep-white",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Repertoire: White",
+   "outcome": "Build a Lichess Study for your main White opening (the one in most of your 50 games), main line + 2 most common replies at your level (from the Lichess opening explorer, 1600–1800 bracket) to move 8–10, with a one-line plan for each resulting middlegame.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess Study + Opening Explorer (Lichess games, 1600–1800 filter)",
+     "url": "https://lichess.org/study",
+     "learn": "Prepare what your opponents actually play."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "blitz-block-2",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Rated blitz block 2/3",
+   "outcome": "Play 6 rated 5|3 games using the repertoire; stop after 2 straight losses; log result, opening and whether you deviated from prep.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Chess.com 5|3",
+     "learn": "Apply the rules list from your annotations."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c1-7",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 1 (7/7): puzzles 273–322",
+   "outcome": "Solve the set at your own pace, full lines written/said before checking; log accuracy (target ≥ 70%) and time; mark every miss.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "cost": 0,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "rep-black-e4",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Repertoire: Black vs 1.e4",
+   "outcome": "Same format: one defence vs 1.e4, main line + 3 sidelines common at 1600–1800, plans noted.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess Study + Opening Explorer",
+     "url": "https://lichess.org/study",
+     "learn": "Keep it narrow and sound."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "blitz-block-3",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Rated blitz block 3/3",
+   "outcome": "Play 6 rated 5|3 games using the repertoire; stop after 2 straight losses; log result, opening and whether you deviated from prep.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Chess.com 5|3",
+     "learn": "Apply the rules list from your annotations."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c2-1",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 2 (1/4): 1–110",
+   "outcome": "Re-solve faster: target ≥ 85% accuracy and roughly half the cycle-1 time.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "rep-black-d4",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Repertoire: Black vs 1.d4 / 1.c4 / 1.Nf3",
+   "outcome": "One system vs 1.d4 plus a setup vs flank openings; then drill all three studies with spaced repetition until ≥ 90% recall.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Listudy (spaced repetition on Lichess studies)",
+     "url": "https://listudy.org/",
+     "learn": "Drill your own repertoire."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c2-2",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 2 (2/4): 111–222",
+   "outcome": "Re-solve faster: target ≥ 85% accuracy and roughly half the cycle-1 time.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c2-3",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 2 (3/4): 223–322 + all cycle-1 misses",
+   "outcome": "Re-solve faster: target ≥ 85% accuracy and roughly half the cycle-1 time.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c2-4",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 2 (4/4): speed pass: misses only",
+   "outcome": "Re-solve faster: target ≥ 85% accuracy and roughly half the cycle-1 time.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c3-1",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 3 (1/2): puzzles 1–161",
+   "outcome": "Speed cycle: ≥ 90% accuracy at ≤ 15 s per easy puzzle; patterns should be instant.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "woodpecker-c3-2",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Woodpecker cycle 3 (2/2): puzzles 162–322",
+   "outcome": "Speed cycle: ≥ 90% accuracy at ≤ 15 s per easy puzzle; patterns should be instant.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Axel Smith & Hans Tikkanen — The Woodpecker Method (puzzles 1–222 easy, 223+ intermediate)",
+     "learn": "Solve each position fully (whole line) before checking; mark misses for the next cycle."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "chess-storm-retest",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "test",
+   "min": 30,
+   "title": "Puzzle Storm re-test",
+   "outcome": "3 Puzzle Storm runs; best score ≥ baseline + 20%.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Lichess Puzzle Storm",
+     "url": "https://lichess.org/storm",
+     "learn": "Same conditions as the baseline."
+    }
+   ],
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  },
+  {
+   "id": "chess-t4-proof",
+   "track": "chess",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 30,
+   "title": "Chess tier 4 proof: blitz ≥ 1750 (or rapid ≥ 1850)",
+   "outcome": "Chess.com rating at or above the threshold for 2 weeks with ≥ 50 games in that control (screenshot).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Chess.com stats page",
+     "learn": "Rating history graph."
+    }
+   ],
+   "grants": 4,
+   "skipIf": {
+    "metric": "rapid",
+    "gte": 1850
+   }
+  }
+ ]
+}

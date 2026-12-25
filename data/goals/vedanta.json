@@ -1,0 +1,456 @@
+{
+  "id": "vedanta",
+  "name": "Vedic philosophy and Advaita Vedanta",
+  "group": "Intellectual",
+  "glyph": "ॐ",
+  "comparison": "Compared with people who study it.",
+  "combine": "max",
+  "summary": "Follow the traditional prakarana-to-shastra order: Tattva Bodha, then Vivekachudamani, then Mandukya with Gaudapada's Karika. Swami Paramarthananda's free recorded classes serve as the teacher's voice; each session closes with a written definition or verse summary. The yearly 1–2 months in Uttarakhand go to an in-person Rishikesh course (Swami Dayananda Ashram, or a Chinmaya Mission camp) where a teacher checks your understanding. A light Devanagari strand sits at the end as backlog toward tier 5.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Advaita Vedanta",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Explain Brahman, atman, maya and the three states of experience",
+          "proof": "Give a recorded 10-minute closed-book explanation of Brahman, atman, maya, the three states (jagrat, svapna, sushupti) and turiya, using the Tattva Bodha definitions. Check it against your notes (all 5 terms defined, the avastha-traya argument for the witness given) and post a written version on r/AdvaitaVedanta for correction.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Read Tattva Bodha and Vivekachudamani with commentary",
+          "proof": "Complete notes for every Tattva Bodha section and all Vivekachudamani verse blocks (Madhavananda translation with notes, or Chinmayananda's commentary), then answer a 20-question self-made quiz (sadhana chatushtaya, sharira traya, pancha kosha, panchikarana, karma types, the viveka of atma/anatma) at ≥80% a week later.",
+          "workaround": "Recorded classes (Swami Paramarthananda) count as the commentary when a printed one is not to hand."
+        },
+        {
+          "tier": 3,
+          "text": "Study the Mandukya Upanishad and Gaudapada's Karika with a teacher",
+          "proof": "Finish a full Mandukya + Karika course: either Swami Paramarthananda's recorded series with notes per prakarana, plus a live Q&A or sign-off from a teacher, or an in-person Rishikesh course during the India visit. Write a 1,500-word summary of the four prakaranas (Agama, Vaitathya, Advaita, Alatashanti) that the teacher reads and accepts.",
+          "workaround": "An online class with a live Arsha Vidya teacher, or an ashram course during the India trip, counts as 'with a teacher'. Recorded classes alone need a teacher's sign-off on your summary."
+        },
+        {
+          "tier": 4,
+          "text": "Study the main Upanishads, Gita and Brahma Sutra with Shankara's commentary in translation",
+          "proof": "Notes on Shankara's bhashya (in translation) for the Gita (Alladi Mahadeva Sastry trans.), Isa, Kena, Katha, Mundaka, Taittiriya, and the Brahma Sutra adhyasa bhashya and catuh-sutri (Thibaut or Gambhirananda), with a teacher-reviewed essay on adhyasa."
+        },
+        {
+          "tier": 5,
+          "text": "Read Shankara's commentaries in Sanskrit",
+          "proof": "Read aloud and translate, with only a dictionary, 2 pages of the Brahma Sutra adhyasa bhashya to a Sanskrit teacher's satisfaction."
+        },
+        {
+          "tier": 6,
+          "text": "Teach all three source texts from the Sanskrit",
+          "proof": "Teach a complete course on Upanishads, Gita and Brahma Sutra from the Sanskrit, recognised by a traditional teacher."
+        },
+        {
+          "tier": 7,
+          "text": "Write a commentary or translation that scholars rely on",
+          "proof": "A published commentary or translation cited by Vedanta scholars."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "ved-overview-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Overview: {t}",
+      "outcome": "Write a 150-word definition in your own words plus one example. Pass = it matches the glossary definition in Tattva Bodha (Chinmaya Mission edition) or the talk's own wording.",
+      "items": [
+        {
+          "type": "video",
+          "title": "Swami Sarvapriyananda (Vedanta Society of New York, YouTube) — {t}",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "'Who am I?' Atman as witness (drg-drshya viveka)",
+          "learn": "The seer-seen distinction: whatever I observe (body, mind) is not I; atman as the unobserved observer."
+        },
+        {
+          "t": "Brahman and maya: one reality, apparent many",
+          "learn": "Brahman as sat-chit-ananda; maya as the power by which the one appears many; the rope-snake analogy and vivarta vs parinama."
+        },
+        {
+          "t": "Mandukya Upanishad overview: the three states and turiya",
+          "learn": "Waker (vishva), dreamer (taijasa), deep sleeper (prajna) and turiya as their non-changing substratum; why deep sleep matters to the argument."
+        }
+      ]
+    },
+    {
+      "id": "ved-glossary",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Core glossary: 30 Sanskrit terms into Anki",
+      "outcome": "Make 30 Anki cards (term ↔ one-line meaning): brahman, atman, maya, avidya, adhyasa, jiva, ishvara, jagat, sakshi, turiya, mithya, satya, the three avasthas, three shariras, five koshas, etc. Pass = 27/30 correct on first review the next day.",
+      "items": [
+        {
+          "type": "tool",
+          "title": "Anki",
+          "url": "https://apps.ankiweb.net/",
+          "learn": "Spaced review keeps the vocabulary alive at maintenance pace."
+        }
+      ]
+    },
+    {
+      "id": "ved-t1-milestone",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 1,
+      "title": "Tier 1 proof: 10-minute closed-book explanation",
+      "outcome": "Record a 10-minute explanation of Brahman, atman, maya, the three states and turiya; all 5 defined and the avastha-traya argument for the witness stated. Post the written version on r/AdvaitaVedanta and fix any correction.",
+      "items": [
+        {
+          "type": "topic",
+          "title": "r/AdvaitaVedanta",
+          "url": "https://www.reddit.com/r/AdvaitaVedanta/",
+          "learn": "Correction from practitioners on misused terms."
+        }
+      ]
+    },
+    {
+      "id": "ved-tb-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Tattva Bodha {n}: {t}",
+      "outcome": "Write the text's definitions for this section from memory as a numbered list, then check against the book. Pass = ≥90% of definitions match.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Tattva Bodha (Adi Shankaracharya attr.) — Chinmaya Mission or Arsha Vidya edition: {t}",
+          "learn": "{learn}"
+        },
+        {
+          "type": "video",
+          "title": "Swami Paramarthananda — Tattva Bodha recorded classes (free audio), matching section",
+          "learn": "The teacher's unfolding of each definition with examples."
+        }
+      ],
+      "each": [
+        {
+          "t": "Sadhana chatushtaya",
+          "learn": "The four qualifications: viveka, vairagya, shamadi-shatka sampatti (six disciplines by name), mumukshutva."
+        },
+        {
+          "t": "Atma and the three bodies (sharira traya)",
+          "learn": "Sthula, sukshma (17 components), karana sharira: what each is made of and how it is known."
+        },
+        {
+          "t": "Three states and five sheaths (avastha traya, pancha kosha)",
+          "learn": "Which body is active in each state; annamaya to anandamaya kosha; the 'mine therefore not me' argument."
+        },
+        {
+          "t": "Atma as sat-chit-ananda",
+          "learn": "The exact definitions of sat, chit and ananda in the text and the reasoning that atma is witness of the three states."
+        },
+        {
+          "t": "Creation: five elements, gunas, panchikarana",
+          "learn": "Sattva/rajas/tamas aspects of each element; how subtle elements form the subtle body; the grossification (panchikarana) scheme."
+        },
+        {
+          "t": "Jiva, ishvara, jagat and the mahavakya",
+          "learn": "Jiva vs ishvara by upadhi; bhaga-tyaga lakshana applied to 'tat tvam asi'."
+        },
+        {
+          "t": "Jivanmukti and the three karmas",
+          "learn": "Sanchita, agami, prarabdha: which is destroyed by knowledge and which plays out; definition of a jivanmukta."
+        }
+      ]
+    },
+    {
+      "id": "ved-vc-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Vivekachudamani verses {t}",
+      "outcome": "Write a 10-line summary of the verse block plus the 3 verses you'd memorise, with the commentary's key point for each. Pass = summary names every topic in the translator's section headings for these verses.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Vivekachudamani of Sri Shankaracharya, trans. Swami Madhavananda (Advaita Ashrama), verses {t}",
+          "learn": "{learn}"
+        },
+        {
+          "type": "book",
+          "title": "Swami Chinmayananda — Talks on Sankara's Vivekachoodamani (optional deeper commentary)",
+          "learn": "Read the commentary for the 3 verses you chose."
+        }
+      ],
+      "each": [
+        {
+          "t": "1–71",
+          "learn": "Rarity of human birth and the desire for liberation; the qualified student and teacher; the student's questions.",
+          "cost": 5
+        },
+        {
+          "t": "72–135",
+          "learn": "Gross and subtle bodies, the gunas, avidya and the definition of atman as the witness."
+        },
+        {
+          "t": "136–209",
+          "learn": "Bondage and its cause; the five koshas examined one by one and rejected as not-self."
+        },
+        {
+          "t": "210–276",
+          "learn": "Atman beyond the koshas; 'tat tvam asi' explained; Brahman as the sole reality; removal of vasanas."
+        },
+        {
+          "t": "277–352",
+          "learn": "Giving up superimposition (adhyasa); the role of meditation (nididhyasana); the error of identifying with the ego."
+        },
+        {
+          "t": "353–425",
+          "learn": "Samadhi, the stages of dispassion, and signs of steady knowledge."
+        },
+        {
+          "t": "426–520",
+          "learn": "The jivanmukta's characteristics; prarabdha karma after knowledge; the student's declaration of realisation."
+        },
+        {
+          "t": "521–580",
+          "learn": "The teacher's final instructions; the summary of the whole teaching; why the text closes as it does."
+        }
+      ]
+    },
+    {
+      "id": "ved-t2-quiz",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 40,
+      "title": "Tattva Bodha + Vivekachudamani: 20-question quiz",
+      "outcome": "Answer 20 questions written a week earlier from your notes (closed book). Pass = ≥16/20.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Self-made 20-question quiz",
+          "learn": "Define each term and give the text's reasoning, not just the label."
+        }
+      ]
+    },
+    {
+      "id": "ved-t2-milestone",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 2,
+      "title": "Tier 2 proof: both texts with commentary complete",
+      "outcome": "Notes for all 7 Tattva Bodha sections and all 8 Vivekachudamani blocks; quiz ≥80%; a 600-word essay 'How Tattva Bodha's three-body model is used in Vivekachudamani's kosha analysis' posted on r/AdvaitaVedanta.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Notes audit + essay",
+          "learn": "Show the two texts form one argument, not two lists."
+        }
+      ]
+    },
+    {
+      "id": "ved-mk-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Mandukya + Karika {n}: {t}",
+      "outcome": "Half-page note: the section's thesis, its main argument as numbered steps, and one question for your teacher. Pass = argument reproduced without looking and question logged.",
+      "items": [
+        {
+          "type": "book",
+          "title": "The Mandukya Upanishad with Gaudapada's Karika and Shankara's Commentary (trans. Swami Nikhilananda, or Gambhirananda): {t}",
+          "learn": "{learn}"
+        },
+        {
+          "type": "video",
+          "title": "Swami Paramarthananda — Mandukya Upanishad (with Karika) recorded classes, matching section",
+          "learn": "The teacher's explanation; note anything that differs from your reading."
+        }
+      ],
+      "each": [
+        {
+          "t": "Mantras 1–7",
+          "learn": "Om as all; the four quarters (vishva, taijasa, prajna, turiya); mantra 7's negative definition of turiya.",
+          "cost": 5
+        },
+        {
+          "t": "Mantras 8–12 and Agama Prakarana karikas",
+          "learn": "A-U-M mapped to the states; Gaudapada on creation theories rejected; ajati introduced."
+        },
+        {
+          "t": "Vaitathya Prakarana (ch.2)",
+          "learn": "The unreality of the waking world argued from its likeness to dream; the rope-snake and the many theories of the self."
+        },
+        {
+          "t": "Advaita Prakarana (ch.3)",
+          "learn": "The pot-space analogy for jiva and Brahman; creation texts as a means of teaching; asparsha yoga."
+        },
+        {
+          "t": "Alatashanti Prakarana (ch.4) part 1",
+          "learn": "Arguments against causality (ajativada); refutation of realist schools; why nothing is born."
+        },
+        {
+          "t": "Alatashanti Prakarana (ch.4) part 2",
+          "learn": "The firebrand (alata) analogy; the closeness to Buddhist vocabulary and how Advaita differs."
+        }
+      ]
+    },
+    {
+      "id": "ved-ashram",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 60,
+      "title": "In-person Rishikesh class: teacher Q&A on Mandukya",
+      "outcome": "Attend a class or satsang at Swami Dayananda Ashram (Rishikesh) or a Chinmaya Mission camp; ask your logged questions; write the answers down the same day. Pass = at least 3 questions answered by a teacher.",
+      "items": [
+        {
+          "type": "place",
+          "title": "Swami Dayananda Ashram, Rishikesh (Arsha Vidya) — check the course calendar before the India trip",
+          "learn": "Live correction of your understanding of ajati and turiya."
+        }
+      ],
+      "where": "india",
+      "cost": 10
+    },
+    {
+      "id": "ved-mk-summary",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Mandukya + Karika: 1,500-word summary for the teacher",
+      "outcome": "Write 1,500 words summarising all four prakaranas and send it to the teacher (in person or online class). Pass = sent, with each prakarana's main argument stated.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Your six Mandukya notes and teacher Q&A log",
+          "learn": "One section per prakarana, each with its key analogy."
+        }
+      ]
+    },
+    {
+      "id": "ved-t3-milestone",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 3,
+      "title": "Tier 3 proof: teacher accepts your Mandukya summary",
+      "outcome": "Teacher (ashram, or a live online Arsha Vidya class) reads the summary and accepts it, or you revise until they do.",
+      "items": [
+        {
+          "type": "course",
+          "title": "Arsha Avinash Foundation (online classes and texts)",
+          "url": "https://www.arshaavinash.in/",
+          "learn": "An online route to a teacher if the India visit does not line up."
+        }
+      ]
+    },
+    {
+      "id": "ved-gita-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Gita with Shankara bhashya: {t}",
+      "outcome": "One-page note: the chapter's argument and Shankara's key interpretive moves. Pass = every major point in the bhashya's introduction to the chapter appears.",
+      "items": [
+        {
+          "type": "book",
+          "title": "The Bhagavad Gita with the commentary of Sri Sankaracharya, trans. Alladi Mahadeva Sastry: {t}",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "Bhashya introduction and chapter 2",
+          "learn": "Shankara's thesis that knowledge, not action, liberates; the sthitaprajna verses."
+        },
+        {
+          "t": "Chapters 3–4",
+          "learn": "Karma yoga as preparation; how Shankara reconciles action with renunciation."
+        },
+        {
+          "t": "Chapter 13",
+          "learn": "Kshetra-kshetrajna: the field and the knower; the list of values (amanitvam etc.)."
+        }
+      ]
+    },
+    {
+      "id": "ved-bs-adhyasa",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Brahma Sutra bhashya: the adhyasa bhashya",
+      "outcome": "Reconstruct Shankara's argument for superimposition in numbered steps, including the objection that the atman is not an object. Pass = all steps match the commentary's order.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Brahma Sutra Bhashya of Sankaracharya, trans. Swami Gambhirananda (or Thibaut, SBE vol. 34): Introduction (adhyasa bhashya)",
+          "learn": "Definition of adhyasa; how it is possible on the self; avidya as its cause."
+        }
+      ]
+    },
+    {
+      "id": "ved-dev-{n}",
+      "track": "main",
+      "tier": 5,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Devanagari basics {n}: {t}",
+      "outcome": "{learn}",
+      "items": [
+        {
+          "type": "course",
+          "title": "Learn Sanskrit Online / Devanagari chart (e.g. Thomas Egenes 'Introduction to Sanskrit' Part 1 lesson matching {t})",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "vowels and the first two consonant groups",
+          "learn": "Write all 14 vowels and ka- and ca-varga from memory with IAST; pass = 100% on a self-dictation."
+        },
+        {
+          "t": "remaining consonants and vowel signs",
+          "learn": "Write all 33 consonants and attach every vowel sign to ka; pass = read 20 random syllables at ≥90%."
+        },
+        {
+          "t": "conjuncts and reading a verse",
+          "learn": "Read the first verse of the Mandukya Upanishad in Devanagari aloud and transliterate it; pass = transliteration matches an IAST edition."
+        },
+        {
+          "t": "reading the Gita 2.20",
+          "learn": "Transliterate Gita 2.20 and split its compounds using a word-by-word translation; pass = every word matched to its gloss."
+        }
+      ]
+    }
+  ]
+}

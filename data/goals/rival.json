@@ -1,0 +1,198 @@
+{
+  "id": "rival",
+  "name": "Rival views",
+  "group": "Intellectual",
+  "glyph": "⇄",
+  "comparison": "Compared with people who argue for a position.",
+  "combine": "max",
+  "summary": "Train charity as a skill, aimed at the strongest challenges to Advaita: Ramanuja's seven untenables, Madhva's attack on maya and mithyatva, and Nagarjuna's emptiness. Every session ends in a steelman someone else could check. Paired essays in Ideological Turing Test form go to blind readers on forums. Living in Kyoto, with its Buddhist universities and temples, makes the final test realistic: a committed Madhyamaka (or Sri Vaishnava, found online) reader approves your summary of their view.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Rival views",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "State one opposing view without caricature",
+          "proof": "A 500-word statement of Vishishtadvaita's core position that passes Rapoport's rules, posted to a forum where its holders are active (e.g. r/hinduism, r/srivaishnava-type communities). Pass = a self-identified Sri Vaishnava replies that it is fair, or no holder of the view flags a caricature.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Explain Ramanuja's, Madhva's and Nagarjuna's challenges to Advaita in their strongest form",
+          "proof": "Three 600-word steelmen (Ramanuja's saptavidha anupapatti, Madhva/Vyasatirtha's critique of maya and mithyatva, Nagarjuna's emptiness against any svabhava including Brahman), each citing primary sources in translation, and each ending with the best Advaitin reply and why the challenger finds it insufficient. Self-checked against the IEP/SEP entries; one posted for holder feedback.",
+          "workaround": ""
+        },
+        {
+          "tier": 3,
+          "text": "Argue both sides so well that readers can't tell which is yours",
+          "proof": "Run an Ideological Turing Test: two paired essays (Advaita vs Vishishtadvaita on the locus of avidya; Advaita vs Madhyamaka on an ultimate ground), shared via an anonymous form with ≥8 blind readers recruited from r/AdvaitaVedanta, r/hinduism, r/Buddhism or Dharma Wheel. Pass = readers identify your actual side at ≤60% on at least one pair.",
+          "workaround": "No debate society: online blind readers and a Google Form replace a live audience."
+        },
+        {
+          "tier": 4,
+          "text": "Have a committed opponent approve your summary of their view",
+          "proof": "A committed Madhyamaka practitioner or scholar (Kyoto: Otani, Ryukoku or Kyoto University Buddhist studies, or a temple study group) or a Sri Vaishnava / ISKCON / Madhva devotee (online) reads your 1,500-word summary of their critique of Advaita and states in writing that they'd endorse it as a fair statement of their view.",
+          "workaround": "If no in-person contact works out, an online practitioner's written endorsement counts."
+        },
+        {
+          "tier": 5,
+          "text": "Hold your own on either side against a specialist",
+          "proof": "A recorded 45-minute debate with a trained Vedanta or Madhyamaka specialist, arguing an assigned side, judged even or better by a neutral listener."
+        },
+        {
+          "tier": 6,
+          "text": "Publish comparative work that both camps cite",
+          "proof": "A peer-reviewed comparative paper cited by both Advaita and rival-school scholars."
+        },
+        {
+          "tier": 7,
+          "text": "Write a synthesis that changes how both camps argue",
+          "proof": "A synthesis that later work in both traditions adopts as a framing."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "rv-rapoport",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Steelmanning: Rapoport's rules",
+      "outcome": "Write Rapoport's four rules from memory, then apply them to a view you reject (e.g. eliminative physicalism) in 300 words. Pass = step 1 (restatement) is good enough that a holder would say 'thanks, I wish I'd put it that way'.",
+      "items": [
+        { "type": "book", "title": "Daniel Dennett — Intuition Pumps and Other Tools for Thinking, section 'Using Rapoport's Rules'", "learn": "Restate, list agreements, say what you learned, only then rebut." }
+      ]
+    },
+    {
+      "id": "rv-itt-intro",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "The Ideological Turing Test and the caricature checklist",
+      "outcome": "Write a 10-item checklist of caricature signs (loaded terms, weakest version, ignoring motivation, outsider vocabulary, etc.) and audit your 300-word steelman with it. Pass = you find and fix at least 2 issues.",
+      "items": [
+        { "type": "article", "title": "Bryan Caplan (2011) 'The Ideological Turing Test' (EconLog)", "learn": "The test design: can you state opponents' views so well they can't tell you from a believer?" }
+      ]
+    },
+    {
+      "id": "rv-vishishta-core",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Vishishtadvaita in its own terms",
+      "outcome": "Write 500 words stating Vishishtadvaita's core position in its own vocabulary: Brahman as Narayana with real attributes, sharira-shariri relation, jivas and world as real modes (prakara), bhakti and prapatti as the means. Pass = no Advaitin terms used to describe it.",
+      "items": [
+        { "type": "article", "title": "Internet Encyclopedia of Philosophy — Ramanuja", "learn": "The body-soul analogy; samanadhikaranya (co-ordinate predication) as Ramanuja's reading of 'tat tvam asi'." },
+        { "type": "book", "title": "Ramanuja — Vedarthasangraha (trans. S.S. Raghavachar), opening sections", "learn": "Ramanuja's own statement of the thesis." }
+      ]
+    },
+    {
+      "id": "rv-t1-milestone",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "milestone", "min": 40, "grants": 1,
+      "title": "Tier 1 proof: a holder calls your statement fair",
+      "outcome": "Post the 500-word Vishishtadvaita statement to r/hinduism (or a Sri Vaishnava community) asking 'Is this a fair statement?'. Pass = a holder of the view says it is fair, or no caricature is flagged after fixes.",
+      "items": [
+        { "type": "topic", "title": "r/hinduism", "url": "https://www.reddit.com/r/hinduism/", "learn": "Feedback from Sri Vaishnavas and other sampradayas." }
+      ]
+    },
+    {
+      "id": "rv-ram-{n}",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Ramanuja's challenge {n}: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "book", "title": "Ramanuja — Sri Bhashya I.1.1 (the 'Mahasiddhanta'), trans. George Thibaut, Sacred Books of the East vol. 48 (free on archive.org)", "learn": "Read in the original translation, not a summary." }
+      ],
+      "each": [
+        { "t": "the seven untenables, part 1", "learn": "Write anupapattis 1–4 as arguments: ashraya (no possible locus of avidya), tirodhana (concealment of self-luminous Brahman), svarupa (avidya's nature), anirvachaniya (the 'indescribable' category). Pass = each as 3–4 numbered premises." },
+        { "t": "the seven untenables, part 2", "learn": "Write anupapattis 5–7: pramana (no valid means proves avidya), nivartaka (no knowledge can remove it), nivritti (its cessation is impossible). Pass = each as 3–4 numbered premises." },
+        { "t": "the Advaitin replies and why Ramanuja persists", "learn": "Write the two Advaitin answers on the locus of avidya (Bhamati: the jiva; Vivarana: Brahman) and Ramanuja-side rejoinders. Then a 600-word steelman of the full challenge. Pass = the steelman ends with the reply Advaitins find strongest and why Ramanuja's side is unmoved." }
+      ]
+    },
+    {
+      "id": "rv-madh-{n}",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Madhva's challenge {n}: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "book", "title": "Deepak Sarma — An Introduction to Madhva Vedanta (2003); Internet Encyclopedia of Philosophy — Madhva", "learn": "Read in the original translation, not a summary." }
+      ],
+      "each": [
+        { "t": "Dvaita core", "learn": "List the five differences (pancha-bheda), svatantra vs paratantra reality, and the sakshi as infallible witness. Pass = all five differences and the role of sakshi in 300 words." },
+        { "t": "the attack on maya and mithyatva", "learn": "State Madhva's Mayavada-khandana objections and Vyasatirtha's Nyayamrta attack on the five Advaita definitions of mithyatva (answered by Madhusudana's Advaitasiddhi). Pass = at least 3 objections as numbered arguments." },
+        { "t": "600-word steelman", "learn": "Write the strongest Dvaita case that the world's difference is perceived by the sakshi and so cannot be sublated. End with the best Advaitin reply and the Dvaitin rejoinder. Pass = no Advaitin vocabulary in the Dvaita section." }
+      ]
+    },
+    {
+      "id": "rv-nag-{n}",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Nagarjuna, Mulamadhyamakakarika: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "book", "title": "Jay Garfield — The Fundamental Wisdom of the Middle Way (translation + commentary of the MMK): {t}", "learn": "Read the verses first, then Garfield's commentary." },
+        { "type": "article", "title": "SEP — Nāgārjuna", "url": "https://plato.stanford.edu/entries/nagarjuna/", "learn": "Check your reading against the entry's account of emptiness and the two truths." }
+      ],
+      "each": [
+        { "t": "chapter 1 (conditions)", "learn": "The tetralemma against arising from self, other, both, neither. Pass = write the four horns and the reason each fails.", "cost": 15 },
+        { "t": "chapters 15 and 18 (essence; self)", "learn": "Svabhava refuted: anything with essence could not depend on causes. Pass = argument as numbered premises; note how it applies to an unchanging atman." },
+        { "t": "chapters 24 and 25 (two truths; nirvana)", "learn": "Emptiness = dependent origination; emptiness of emptiness; samsara and nirvana not different. Pass = 24.18–19 explained in your words." },
+        { "t": "the challenge to Advaita, 600-word steelman", "learn": "Write the Madhyamaka case that Brahman as an unconditioned, self-existent ground is exactly the svabhava the MMK refutes; include Advaitin reply (Brahman is not an entity among entities; Gaudapada's Karika ch.4) and the Madhyamaka rejoinder. Pass = steelman cites MMK verse numbers." }
+      ]
+    },
+    {
+      "id": "rv-t2-milestone",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "milestone", "min": 40, "grants": 2,
+      "title": "Tier 2 proof: three steelmen, one checked by a holder",
+      "outcome": "Three 600-word steelmen complete with primary citations; post the Nagarjuna one to r/Buddhism or Dharma Wheel. Pass = no holder says it misstates Madhyamaka (fix and repost if they do).",
+      "items": [
+        { "type": "topic", "title": "Dharma Wheel forum (Buddhist discussion) or r/Buddhism", "learn": "Feedback from Madhyamaka practitioners." }
+      ]
+    },
+    {
+      "id": "rv-itt-{n}",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "project", "min": 40,
+      "title": "Ideological Turing Test: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "drill", "title": "Your tier-2 steelmen and notes", "learn": "Match length, tone and confidence between the two sides." }
+      ],
+      "each": [
+        { "t": "design the protocol", "learn": "Write the two questions, a 600-word limit per side, a Google Form (reader guesses which side the author holds, with confidence 1–5) and a recruitment post. Pass = form tested by one friend." },
+        { "t": "pair 1, Advaita side (locus of avidya)", "learn": "600 words arguing avidya has a coherent locus. Pass = word count and 2 primary citations." },
+        { "t": "pair 1, Vishishtadvaita side", "learn": "600 words arguing Ramanuja's ashraya-anupapatti is decisive. Pass = same length, same number of citations, same confidence level as the Advaita side." },
+        { "t": "pair 2, Advaita side (is there an ultimate ground?)", "learn": "600 words arguing Brahman is a non-dual ground and not a svabhava. Pass = 2 primary citations." },
+        { "t": "pair 2, Madhyamaka side", "learn": "600 words arguing everything including any ground is empty. Pass = matched length, citations and confidence." },
+        { "t": "recruit blind readers", "learn": "Post to r/AdvaitaVedanta, r/hinduism, r/Buddhism, Dharma Wheel (check each forum's rules first). Pass = ≥8 responses per pair." }
+      ]
+    },
+    {
+      "id": "rv-t3-milestone",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "milestone", "min": 40, "grants": 3,
+      "title": "Tier 3 proof: readers can't tell your side",
+      "outcome": "Tally responses. Pass = readers identify your actual side at ≤60% on at least one pair with ≥8 readers.",
+      "items": [
+        { "type": "drill", "title": "Form results", "learn": "Read the reasons readers gave; they show where your own side leaked through." }
+      ]
+    },
+    {
+      "id": "rv-opp-{n}",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "project", "min": 40,
+      "title": "Committed opponent: {t}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "place", "title": "Kyoto: Otani University, Ryukoku University and Kyoto University Indian/Buddhist philosophy departments; temple study groups. Online: Sri Vaishnava, ISKCON or Madhva study groups", "learn": "Where committed holders of the rival views can be found." }
+      ],
+      "each": [
+        { "t": "write the 1,500-word summary", "learn": "Pick Madhyamaka (Kyoto) or Vishishtadvaita/Dvaita (online). Write their critique of Advaita in their own vocabulary. Pass = 1,500 words, 5+ primary citations." },
+        { "t": "outreach", "learn": "Send 5 polite contact messages (a Buddhist studies grad student or lecturer, a temple study group, an online Sri Vaishnava/ISKCON/Madhva teacher) asking them to review it. Pass = 5 sent." },
+        { "t": "discussion and notes", "learn": "Meet or call (in person if in Kyoto); note every correction they make. Pass = written list of corrections.", "where": "japan" },
+        { "t": "revise and resubmit", "learn": "Apply every correction; send the revised version. Pass = revision sent." }
+      ]
+    },
+    {
+      "id": "rv-t4-milestone",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "milestone", "min": 40, "grants": 4,
+      "title": "Tier 4 proof: opponent endorses your summary",
+      "outcome": "The committed opponent states in writing that the summary is a fair statement of their view they'd endorse. Archive the message.",
+      "items": [
+        { "type": "drill", "title": "Written endorsement", "learn": "If declined, ask what's still wrong and repeat revise/resubmit." }
+      ]
+    }
+  ]
+}

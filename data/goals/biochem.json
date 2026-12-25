@@ -1,0 +1,548 @@
+{
+  "id": "biochem",
+  "name": "Biology and chemistry",
+  "group": "Intellectual",
+  "glyph": "⌬",
+  "comparison": "Compared with adults who study science after school.",
+  "combine": "max",
+  "summary": "Use free OpenStax Biology 2e and Chemistry 2e (with Khan Academy videos where needed), one chapter per session, each closed with the chapter's review questions. Released College Board AP free-response questions, marked with the official scoring guidelines, are the tier-2 exam. Tier 3 points at organic chemistry and molecular biology. The tier-4 wet-lab step is a BSL-1 bacterial transformation done legally in a community lab rather than at home.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Biology and chemistry",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Explain the cell, DNA to protein, evolution and chemical bonding without notes",
+          "proof": "Record four 5-minute no-notes explanations (cell organelles and membranes; replication, transcription and translation; natural selection and Hardy-Weinberg; ionic/covalent/hydrogen bonding with VSEPR). Then score ≥80% on the OpenStax review questions for Bio 2e ch.4, 15, 19 and Chem 2e ch.7 taken cold.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Score 5 on past AP Biology and AP Chemistry papers",
+          "proof": "Under timed conditions, sit the full free-response section of one released AP Biology exam (90 min) and one AP Chemistry exam (105 min), self-scored with the official College Board scoring guidelines at ≥65% each. Add ≥75% on Khan Academy's AP Biology and AP Chemistry course challenges as a stand-in for the unreleased multiple-choice sections.",
+          "workaround": "College Board doesn't release recent multiple-choice sections, so Khan Academy course challenges stand in for them; ≥65% on free response is roughly 5-level performance."
+        },
+        {
+          "tier": 3,
+          "text": "Pass university molecular biology and organic chemistry finals",
+          "proof": "Score ≥60% on an MIT OpenCourseWare organic chemistry exam (5.12) and a molecular biology exam (7.28 or 7.016), timed and self-marked with the posted solutions.",
+          "workaround": "Not enrolled: OCW exams with official solutions replace a university final."
+        },
+        {
+          "tier": 4,
+          "text": "Run a gene cloning experiment in a teaching or community lab and interpret the result",
+          "proof": "Perform a plasmid transformation of E. coli K-12 (pGLO-style GFP/arabinose or an equivalent BSL-1 kit) in a community or teaching lab, with controls (−plasmid, +plasmid on LB, LB/amp, LB/amp/ara). Photograph the plates, calculate transformation efficiency, and write a one-page lab report explaining each plate.",
+          "workaround": "A full restriction-ligation cloning is beyond a hobbyist budget. Transformation plus selection and expression is the core cloning skill. In Japan, recombinant DNA work falls under the Cartagena Act: do it only in a lab with proper BSL-1/P1 containment and waste inactivation (a community biolab or a university outreach lab), never at home. Check the current rules before buying or importing any kit, keep to BSL-1 non-pathogenic K-12 strains, and stay under about $50."
+        },
+        {
+          "tier": 5,
+          "text": "Co-author a peer-reviewed paper",
+          "proof": "Co-authorship on a peer-reviewed biology or chemistry paper."
+        },
+        {
+          "tier": 6,
+          "text": "Lead a lab that publishes in top journals",
+          "proof": "PI of a lab publishing in top journals."
+        },
+        {
+          "tier": 7,
+          "text": "Make a discovery on the scale of CRISPR editing",
+          "proof": "A field-changing discovery."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "bc-t1-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Foundations {n}: {t}",
+      "outcome": "Read the chapter (key terms, figures, summary), then answer its end-of-chapter Review Questions closed-book. Pass = ≥80% against the OpenStax answer key, plus a 3-sentence no-notes explanation of: {learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "OpenStax — {t}",
+          "url": "{url}",
+          "learn": "{learn}"
+        },
+        {
+          "type": "video",
+          "title": "Khan Academy — matching AP Biology / AP Chemistry unit videos (only for sections you get wrong)",
+          "url": "https://www.khanacademy.org/",
+          "learn": "Second explanation for missed questions."
+        }
+      ],
+      "each": [
+        {
+          "t": "Chemistry 2e ch.2 Atoms, Molecules, and Ions + ch.6.4–6.5 electron configurations and periodic trends",
+          "url": "https://openstax.org/details/books/chemistry-2e",
+          "learn": "atomic structure, isotopes, electron configuration, and why electronegativity rises across a period"
+        },
+        {
+          "t": "Chemistry 2e ch.7 Chemical Bonding and Molecular Geometry",
+          "url": "https://openstax.org/details/books/chemistry-2e",
+          "learn": "ionic vs polar vs nonpolar covalent bonds, Lewis structures, formal charge, VSEPR shapes"
+        },
+        {
+          "t": "Biology 2e ch.2 The Chemical Foundation of Life",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "hydrogen bonds, the properties of water, pH and buffers, why carbon makes life's backbone"
+        },
+        {
+          "t": "Biology 2e ch.3 Biological Macromolecules",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "the 4 macromolecule classes, their monomers and bonds (glycosidic, ester, peptide, phosphodiester), protein structure levels"
+        },
+        {
+          "t": "Biology 2e ch.4 Cell Structure",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "prokaryote vs eukaryote, each organelle's job, endomembrane system, endosymbiosis"
+        },
+        {
+          "t": "Biology 2e ch.14 DNA Structure and Function",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "double helix and base pairing, semiconservative replication, leading/lagging strand enzymes"
+        },
+        {
+          "t": "Biology 2e ch.15 Genes and Proteins",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "transcription, RNA processing, translation, the genetic code and mutation types"
+        },
+        {
+          "t": "Biology 2e ch.18 Evolution and the Origin of Species",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "natural selection's 4 conditions, the evidence for evolution, speciation mechanisms"
+        },
+        {
+          "t": "Biology 2e ch.19 The Evolution of Populations",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "Hardy-Weinberg equilibrium (solve one p, q problem), drift, gene flow, types of selection"
+        }
+      ]
+    },
+    {
+      "id": "bc-t1-explain",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Four no-notes explanations, recorded",
+      "outcome": "Record 4 × 5-minute explanations (cell; DNA→protein; evolution; bonding). Replay and list every error or gap against the chapters. Pass = ≤2 factual errors per explanation.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Phone voice recorder + your chapter notes for checking",
+          "learn": "Feynman technique: gaps show up as hesitations."
+        }
+      ]
+    },
+    {
+      "id": "bc-t1-milestone",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 1,
+      "title": "Tier 1 proof: explanations + cold review questions",
+      "outcome": "Re-record any explanation that had >2 errors; take the review questions for Bio ch.4, 15, 19 and Chem ch.7 cold. Pass = ≥80% overall.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "OpenStax review questions (cold)",
+          "learn": "Retention a week or more after first study."
+        }
+      ]
+    },
+    {
+      "id": "bc-apbio-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "AP Bio core {n}: Biology 2e {t}",
+      "outcome": "Read the chapter, then answer its Review and Critical Thinking Questions closed-book. Pass = ≥80% on review questions. Key target: {learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "OpenStax Biology 2e {t}",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "learn": "{learn}"
+        },
+        {
+          "type": "course",
+          "title": "Khan Academy AP Biology — matching unit quiz",
+          "url": "https://www.khanacademy.org/science/ap-biology",
+          "learn": "Take the unit quiz after the chapter; redo missed items."
+        }
+      ],
+      "each": [
+        {
+          "t": "ch.5 Structure and Function of Plasma Membranes",
+          "learn": "fluid mosaic model; osmosis and tonicity; active transport and the Na+/K+ pump"
+        },
+        {
+          "t": "ch.6 Metabolism",
+          "learn": "ΔG, ATP coupling, enzyme kinetics and competitive vs noncompetitive inhibition"
+        },
+        {
+          "t": "ch.7 Cellular Respiration",
+          "learn": "glycolysis, Krebs, ETC and chemiosmosis with ATP yields; fermentation"
+        },
+        {
+          "t": "ch.8 Photosynthesis",
+          "learn": "light reactions vs Calvin cycle; where O2 comes from; C4/CAM"
+        },
+        {
+          "t": "ch.9 Cell Communication",
+          "learn": "signal reception, transduction cascades (GPCR, RTK), second messengers"
+        },
+        {
+          "t": "ch.10–11 Cell Reproduction and Meiosis",
+          "learn": "cell-cycle checkpoints; mitosis vs meiosis; sources of genetic variation"
+        },
+        {
+          "t": "ch.12 Mendel's Experiments and Heredity",
+          "learn": "monohybrid/dihybrid crosses, chi-square test on a cross (AP formula sheet)"
+        },
+        {
+          "t": "ch.16 Gene Expression (regulation)",
+          "learn": "lac and trp operons; eukaryotic transcription factors, epigenetics"
+        },
+        {
+          "t": "ch.17 Biotechnology and Genomics",
+          "learn": "PCR, gel electrophoresis, plasmid cloning and transformation (feeds tier 4)"
+        },
+        {
+          "t": "ch.45 Population and Community Ecology",
+          "learn": "exponential vs logistic growth equations; interspecies interactions"
+        }
+      ]
+    },
+    {
+      "id": "bc-apchem-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "AP Chem core {n}: Chemistry 2e {t}",
+      "outcome": "Read the chapter's worked examples, then solve 10 odd-numbered end-of-chapter exercises. Pass = ≥8/10 against the answer key. Key target: {learn}",
+      "items": [
+        {
+          "type": "book",
+          "title": "OpenStax Chemistry 2e {t}",
+          "url": "https://openstax.org/details/books/chemistry-2e",
+          "learn": "{learn}"
+        },
+        {
+          "type": "course",
+          "title": "Khan Academy AP Chemistry — matching unit quiz",
+          "url": "https://www.khanacademy.org/science/ap-chemistry-beta",
+          "learn": "Unit quiz after the chapter."
+        }
+      ],
+      "each": [
+        {
+          "t": "ch.3–4 Composition, Stoichiometry",
+          "learn": "mole conversions, limiting reagent, percent yield, molarity"
+        },
+        {
+          "t": "ch.5 Thermochemistry",
+          "learn": "q = mcΔT calorimetry; Hess's law; enthalpies of formation"
+        },
+        {
+          "t": "ch.9 Gases",
+          "learn": "ideal gas law, partial pressures, kinetic molecular theory"
+        },
+        {
+          "t": "ch.10 Liquids and Solids (intermolecular forces)",
+          "learn": "rank boiling points by IMF type; phase diagrams"
+        },
+        {
+          "t": "ch.12 Kinetics",
+          "learn": "rate laws from initial-rate data; integrated rate laws; Arrhenius"
+        },
+        {
+          "t": "ch.13 Fundamental Equilibrium Concepts",
+          "learn": "K vs Q, ICE tables, Le Chatelier"
+        },
+        {
+          "t": "ch.14 Acid-Base Equilibria",
+          "learn": "pH of weak acids, buffers via Henderson-Hasselbalch, titration curves"
+        },
+        {
+          "t": "ch.16 Thermodynamics",
+          "learn": "ΔG = ΔH − TΔS; ΔG° = −RT ln K; spontaneity"
+        },
+        {
+          "t": "ch.17 Electrochemistry",
+          "learn": "balance redox, cell potentials, ΔG° = −nFE°"
+        }
+      ]
+    },
+    {
+      "id": "bc-frq-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "AP free-response practice {n}: {t}",
+      "outcome": "Answer the listed FRQs timed, then mark with the official scoring guidelines. Pass = ≥65% of available points; log every lost point by topic.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "College Board AP Central — {t} (past exam questions with scoring guidelines)",
+          "url": "{url}",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "AP Biology 2023 FRQ 1–2",
+          "url": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
+          "learn": "Long FRQs: experimental design, data interpretation, the 'justify/predict' verbs."
+        },
+        {
+          "t": "AP Biology 2023 FRQ 3–6",
+          "url": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
+          "learn": "Short FRQs: scientific investigation, conceptual analysis, model analysis, graph analysis."
+        },
+        {
+          "t": "AP Biology 2022 FRQ 1–3",
+          "url": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
+          "learn": "Precise vocabulary the rubric rewards."
+        },
+        {
+          "t": "AP Chemistry 2023 FRQ 1–2 (long)",
+          "url": "https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions",
+          "learn": "Multi-part calculations: show units and significant figures for full credit."
+        },
+        {
+          "t": "AP Chemistry 2023 FRQ 4–7 (short)",
+          "url": "https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions",
+          "learn": "Particle-level explanations and justifications."
+        },
+        {
+          "t": "AP Chemistry 2022 FRQ 1–3",
+          "url": "https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions",
+          "learn": "Equilibrium/acid-base and thermodynamics FRQ patterns."
+        }
+      ]
+    },
+    {
+      "id": "bc-mock-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "test",
+      "min": 105,
+      "title": "Full timed FRQ section: {t}",
+      "outcome": "Sit the complete free-response section under exam timing with the official formula/equation sheet, then score with the scoring guidelines. Pass = ≥65%.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "College Board AP Central — {t}",
+          "url": "{url}",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "AP Biology 2024 free-response section (90 min)",
+          "url": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
+          "learn": "Stamina and timing over 6 questions.",
+          "min": 90
+        },
+        {
+          "t": "AP Chemistry 2024 free-response section (105 min)",
+          "url": "https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions",
+          "learn": "Stamina and timing over 7 questions."
+        }
+      ]
+    },
+    {
+      "id": "bc-t2-milestone",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 60,
+      "grants": 2,
+      "title": "Tier 2 proof: AP-5 level in both subjects",
+      "outcome": "Both full FRQ sections ≥65% by official guidelines, plus ≥75% on Khan Academy AP Biology and AP Chemistry course challenges.",
+      "items": [
+        {
+          "type": "course",
+          "title": "Khan Academy AP Biology and AP Chemistry course challenges",
+          "url": "https://www.khanacademy.org/",
+          "learn": "Stand-in for the unreleased multiple-choice sections."
+        }
+      ]
+    },
+    {
+      "id": "bc-t3-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Toward university finals {n}: {t}",
+      "outcome": "{learn}",
+      "items": [],
+      "each": [
+        {
+          "t": "Chemistry 2e ch.20 Organic Chemistry",
+          "learn": "Name and draw the main functional groups; do 10 odd-numbered exercises. Pass = ≥8/10.",
+          "items": [
+            {
+              "type": "book",
+              "title": "OpenStax Chemistry 2e ch.20 Organic Chemistry",
+              "url": "https://openstax.org/details/books/chemistry-2e",
+              "learn": "Hydrocarbons, alcohols/ethers, aldehydes/ketones/acids/esters, amines/amides."
+            }
+          ]
+        },
+        {
+          "t": "Organic mechanisms: resonance, acid-base, SN1/SN2",
+          "learn": "Draw curved-arrow mechanisms for 5 SN1/SN2 problems and predict products. Pass = 4/5 correct.",
+          "items": [
+            {
+              "type": "course",
+              "title": "Khan Academy Organic Chemistry — resonance, acid-base, substitution and elimination units",
+              "url": "https://www.khanacademy.org/science/organic-chemistry",
+              "learn": "Curved arrows as electron bookkeeping; nucleophile/electrophile; carbocation stability."
+            }
+          ]
+        },
+        {
+          "t": "MIT OCW organic chemistry exam (timed)",
+          "learn": "Sit one MIT 5.12 Organic Chemistry I exam timed; mark with posted solutions. Pass = ≥60%.",
+          "items": [
+            {
+              "type": "problem",
+              "title": "MIT OpenCourseWare 5.12 Organic Chemistry I — exams with solutions",
+              "learn": "University-level standard."
+            }
+          ]
+        },
+        {
+          "t": "MIT OCW molecular biology problem set",
+          "learn": "Do one MIT 7.016 Introductory Biology (or 7.28 Molecular Biology) problem set on gene expression/recombinant DNA; mark against solutions. Pass = ≥70%.",
+          "items": [
+            {
+              "type": "problem",
+              "title": "MIT OpenCourseWare 7.016 Introductory Biology / 7.28 Molecular Biology — problem sets and exams with solutions",
+              "learn": "Experimental-logic questions typical of university molecular biology."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-t3-milestone",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "grants": 3,
+      "title": "Tier 3 proof: timed OCW molecular biology exam",
+      "outcome": "Sit one MIT OCW 7.016 or 7.28 exam timed (90 min) and mark with posted solutions. Pass = ≥60%, together with the ≥60% organic chemistry exam from the previous unit.",
+      "items": [
+        {
+          "type": "problem",
+          "title": "MIT OpenCourseWare 7.016 / 7.28 exam with solutions",
+          "learn": "University-final standard in molecular biology."
+        }
+      ]
+    },
+    {
+      "id": "bc-lab-{n}",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Transformation project {n}: {t}",
+      "outcome": "{learn}",
+      "items": [],
+      "each": [
+        {
+          "t": "legality, safety and finding a lab",
+          "learn": "Read the summary of Japan's Cartagena Act rules for recombinant DNA (Type 2 use, containment); list 3 community biolabs or university outreach labs (Kansai first, then Tokyo groups such as BioClub) and email them. Pass = a lab booked, or a clear plan for the next India/Japan window.",
+          "items": [
+            {
+              "type": "article",
+              "title": "Japan Cartagena Act (遺伝子組換え生物等規制法) overview — MEXT/MAFF/MOE explanatory pages",
+              "learn": "Why GMO work must be in a contained lab, and how GMO waste must be inactivated."
+            }
+          ]
+        },
+        {
+          "t": "learn the protocol",
+          "learn": "Write the full pGLO-style transformation protocol from memory: CaCl2 competence, heat shock 42°C 50 s, recovery, plating on 4 plate types; predict growth and glow on each. Pass = predictions table complete.",
+          "items": [
+            {
+              "type": "kit",
+              "title": "Bio-Rad pGLO Bacterial Transformation Kit instruction manual (free PDF)",
+              "learn": "Why each control plate exists; arabinose induction of araC-GFP."
+            }
+          ]
+        },
+        {
+          "t": "lab session",
+          "learn": "Run the transformation in the community lab with BSL-1 E. coli K-12, following their safety rules and waste inactivation. Pass = 4 labelled plates incubating.",
+          "mode": "outing",
+          "min": 180,
+          "where": "japan",
+          "cost": 50,
+          "items": [
+            {
+              "type": "place",
+              "title": "Community biolab or university outreach lab (booked in step 1)",
+              "learn": "Sterile technique, pipetting, heat shock timing."
+            }
+          ]
+        },
+        {
+          "t": "interpret the result",
+          "learn": "Photograph plates under UV/blue light, count colonies, compute transformation efficiency (transformants per µg DNA), write a one-page report explaining every plate. Pass = efficiency computed and each plate's result explained.",
+          "items": [
+            {
+              "type": "drill",
+              "title": "Plate photos + efficiency calculation",
+              "learn": "Efficiency = colonies / (µg DNA plated); compare to kit's typical range."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-t4-milestone",
+      "track": "main",
+      "tier": 4,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 4,
+      "title": "Tier 4 proof: transformation done and interpreted",
+      "outcome": "Lab report with photos of all 4 plates, efficiency calculation and explanations; reviewed by the lab's supervisor or organiser.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Lab report",
+          "learn": "Results, controls, efficiency, one source of error."
+        }
+      ]
+    }
+  ]
+}

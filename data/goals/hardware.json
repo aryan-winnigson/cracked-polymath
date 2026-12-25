@@ -1,0 +1,938 @@
+{
+ "id": "hardware",
+ "name": "Hardware",
+ "group": "Intellectual",
+ "glyph": "⌁",
+ "comparison": "Compared with electronics hobbyists.",
+ "combine": "max",
+ "summary": "Climb the real hobbyist ladder for under $200: a Hard Off junk desktop stands in for a new PC build, Falstad/LTspice before every breadboard circuit, one $2 JLCPCB run for a self-designed audio board, and a Harris & Harris single-cycle RISC-V CPU on a $22 Tang Nano 9K using open-source tools that run on the Mac. Every tier ends in a measured, filmed demo, not a feeling.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Hardware",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Build a PC and explain what every part does",
+     "proof": "Strip a junk desktop to bare parts and rebuild it so it POSTs, boots an Ubuntu live USB, passes 1 full MemTest86+ pass with 0 errors and stays < 85 °C under 5 min of stress-ng; then record a 5-minute unscripted explanation naming every part, the bus it sits on and the boot sequence.",
+     "workaround": "Building a new PC you don't need is wasted money. A ¥1,100–3,300 Hard Off ジャンク desktop exercises every real skill (standoffs, PSU connectors, RAM seating, CPU repaste, front-panel headers, UEFI) and 'does it boot' is an honest pass/fail. The PSU stays closed (its primary capacitors hold lethal voltage)."
+    },
+    {
+     "tier": 2,
+     "text": "Build working circuits from schematics, including a transistor amplifier",
+     "proof": "From an unseen schematic, build a working circuit on a breadboard within 60 min; and a hand-designed common-emitter amplifier whose DC bias (Vb, Ve, Vc) is within 10% of the calculation and whose 1 kHz small-signal gain, measured on an oscilloscope, is within 20% of design.",
+     "workaround": "All work is 5–12 V from batteries / a USB breadboard supply. Simulate first in Falstad, then build; a ≈$35 handheld DSO replaces a bench scope."
+    },
+    {
+     "tier": 3,
+     "text": "Design a circuit board, have it made and get it working",
+     "proof": "A 2-layer board of your own design in KiCad (ERC/DRC clean, JLCPCB rules) is fabricated, hand-soldered and, on bring-up, every rail and the amplifier gain match the design within 10%; errata documented and a rev B committed to a public repo.",
+     "workaround": "JLCPCB makes 5 boards for ≈$2 + shipping, so a real fab run costs less than a meal out. Through-hole parts keep the first board solderable with a cheap iron."
+    },
+    {
+     "tier": 4,
+     "text": "Build a simple CPU on an FPGA",
+     "proof": "A single-cycle RV32I-subset CPU written by you in (System)Verilog, following Harris & Harris 'Digital Design and Computer Architecture: RISC-V Edition' ch. 7, passes the book's test program in simulation and then runs a Fibonacci program on a Tang Nano 9K, showing results on the LEDs or over UART (video).",
+     "workaround": "A ≈$20–25 Tang Nano 9K plus the open-source Yosys/nextpnr (Apicula) flow runs natively on an M-series Mac — no Windows-only vendor tools or $200 dev boards."
+    },
+    {
+     "tier": 5,
+     "text": "Ship a commercial board or have your own chip made",
+     "proof": "A board you designed sells ≥50 units (Tindie/Switch Science/BOOTH), or a design of yours is taped out on a shuttle (Tiny Tapeout / an open MPW) and the returned silicon is verified working."
+    },
+    {
+     "tier": 6,
+     "text": "Lead a major block of a commercial CPU or GPU",
+     "proof": "Named design lead of a block (e.g. load-store unit, cache, shader core) in a shipped commercial processor."
+    },
+    {
+     "tier": 7,
+     "text": "Architect a chip that defines a generation",
+     "proof": "Chief architect of a processor widely recognised as generation-defining (cf. the Apple M1, NVIDIA G80)."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "pc-anatomy",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "PC anatomy: what every part does and which bus it sits on",
+   "outcome": "From memory, draw a desktop block diagram with ≥10 labelled parts and the link between each (DDR channel, PCIe x16 from CPU, DMI/chipset, SATA, NVMe, USB); check it against the block diagram in any modern motherboard manual (e.g. ASUS PRIME B450M-A) with ≤1 error.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Motherboard block diagram: CPU ↔ RAM, CPU PCIe lanes vs chipset lanes, DMI/Infinity Fabric link",
+     "learn": "Why the GPU and first NVMe hang off the CPU while SATA/USB hang off the chipset, and what a bottleneck through the chipset link looks like."
+    },
+    {
+     "type": "video",
+     "title": "Linus Tech Tips — 'How to build a PC' (2022+ edition)",
+     "learn": "The parts list and physical install order; note the 5 places beginners go wrong (standoffs, RAM click, EPS 8-pin, front-panel header, GPU power)."
+    },
+    {
+     "type": "article",
+     "title": "Any modern motherboard manual, 'Block diagram' and 'Specifications' pages",
+     "learn": "Read memory type/speeds, PCIe generation per slot, which M.2 slot disables which SATA port."
+    }
+   ]
+  },
+  {
+   "id": "pc-boot",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "From power button to OS: PWR_OK, POST, UEFI, bootloader, kernel",
+   "outcome": "Write the boot sequence in ≥8 steps without notes, and for 3 failures (no RAM, no CPU power, no display device) state the symptom you'd see (debug LED/beeps/fans spin) — all correct against the source.",
+   "items": [
+    {
+     "type": "article",
+     "title": "OSDev Wiki — Boot Sequence",
+     "url": "https://wiki.osdev.org/Boot_Sequence",
+     "learn": "POST, firmware hand-off, how UEFI finds an EFI System Partition vs legacy MBR boot."
+    },
+    {
+     "type": "topic",
+     "title": "ATX soft power: standby 5VSB, PS_ON#, PWR_OK",
+     "learn": "Why a PSU can be 'on' with the PC off, and how the paperclip test works (green wire to ground) — on the outside connector only."
+    }
+   ]
+  },
+  {
+   "id": "pc-psu",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "PSU connectors, rails and power budgets",
+   "outcome": "Identify 24-pin, EPS 4+4, PCIe 6+2, SATA and Molex from photos 10/10; compute a power budget for a 65 W CPU + 160 W GPU build and choose a PSU wattage with 30–40% headroom, justified in 3 lines.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "ATX12V rails (12 V, 5 V, 3.3 V, 5VSB) and connector pinouts",
+     "learn": "Which parts draw from which rail; why modern loads are almost all 12 V."
+    },
+    {
+     "type": "topic",
+     "title": "80 PLUS efficiency tiers and PSU sizing",
+     "learn": "Efficiency curve peaks ≈50% load; how to read the label's combined 12 V amps."
+    }
+   ]
+  },
+  {
+   "id": "pc-hunt",
+   "track": "main",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "project",
+   "min": 120,
+   "title": "Hard Off junk-desktop hunt",
+   "outcome": "Buy one complete ATX/mATX desktop from a Kyoto Hard Off ジャンク section (≤¥3,300, 2012-or-newer Intel/AMD, PSU and RAM inside); photograph the junk tag and side panel; write down CPU socket and RAM type before leaving.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Hard Off (Kyoto stores) — ジャンク PC corner",
+     "url": "https://www.hardoff.co.jp/",
+     "learn": "Check: case opens, PSU present, RAM sticks present, no obvious burn smell. Missing drive is fine (we boot a live USB)."
+    },
+    {
+     "type": "kit",
+     "title": "Ubuntu live USB (8 GB stick, flashed on the Mac with balenaEtcher)",
+     "learn": "Your boot test medium."
+    }
+   ],
+   "cost": 20,
+   "where": "japan"
+  },
+  {
+   "id": "pc-teardown",
+   "track": "main",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Full teardown, inventory and clean",
+   "outcome": "Every component out and laid on a labelled sheet (photo per step); spreadsheet listing each part's model number, socket/slot, rated power and bus; CPU cooler removed, old paste cleaned with isopropyl, caps inspected for bulging. PSU is NOT opened.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "ESD practice without a wrist strap",
+     "learn": "Work on a wooden table, touch the bare case metal first, hold boards by the edges."
+    },
+    {
+     "type": "article",
+     "title": "iFixit — desktop PC guides for your case/motherboard model",
+     "url": "https://www.ifixit.com/",
+     "learn": "Order of removal; hidden screws; how the CPU retention lever works."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "pc-rebuild",
+   "track": "main",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Rebuild to boot: POST, live USB, MemTest86+, thermals",
+   "outcome": "Reassemble with fresh paste; front-panel header wired from the manual's pin map; reaches UEFI on first or second attempt; boots Ubuntu live USB; MemTest86+ one full pass 0 errors; `stress-ng --cpu 0 -t 300` with `sensors` showing CPU < 85 °C.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "MemTest86+ (open-source)",
+     "url": "https://www.memtest.org/",
+     "learn": "Pass/fail on RAM seating and health."
+    },
+    {
+     "type": "tool",
+     "title": "lm-sensors + stress-ng on the live USB",
+     "learn": "Read package temperature under full load; a bad repaste shows up here."
+    }
+   ],
+   "cost": 3,
+   "where": "japan"
+  },
+  {
+   "id": "pc-faults",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Induced-fault drills on the junk PC",
+   "outcome": "Induce 4 faults one at a time (RAM removed, EPS 8-pin unplugged, RAM in wrong slot pair, boot drive order wrong), log each symptom, then have a friend (or a die roll with eyes closed) pick one for you to diagnose blind in ≤10 min.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Symptom → cause table",
+     "learn": "Build your own lookup: no fans / fans but no display / boot loop / 'no bootable device'."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "pc-proof",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Tier 1 proof: boot record + 5-minute explanation",
+   "outcome": "Upload the boot/MemTest/thermal screenshots and record a 5-minute unscripted video explaining every part, its bus and the boot sequence; pass = no factual errors when replayed against your notes.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "5-minute explain-it-all recording",
+     "learn": "One take, no notes; afterwards list every hesitation and correct it."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "kit-order",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Buy the bench: multimeter, temperature-controlled iron, breadboard + parts",
+   "outcome": "Order a ≈$15 auto-ranging multimeter, a temperature-controlled iron (e.g. Hakko FX-600 class), an 830-point breadboard with USB/9 V supply, and a parts assortment (E12 resistors, ceramic + electrolytic caps, 2N3904/2N3906, LM358, NE555, LM317, LEDs). On arrival measure 5 resistors and confirm each within its tolerance.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Multimeter + iron + breadboard + parts assortment (Amazon.co.jp / Akizuki Denshi online)",
+     "learn": "Check the meter has a 10 A fused current jack and continuity beep."
+    },
+    {
+     "type": "topic",
+     "title": "Reading resistor colour codes and capacitor markings (104 = 100 nF)",
+     "learn": "Speed matters later; aim for 10 resistors in 60 s."
+    }
+   ],
+   "cost": 65
+  },
+  {
+   "id": "sim-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Falstad sim {n}: {t}",
+   "outcome": "Predict every labelled node voltage and branch current by hand first, then build it in Falstad; all predictions within 5% or the discrepancy explained in writing.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Falstad Circuit Simulator",
+     "url": "https://www.falstad.com/circuit/",
+     "learn": "Build and probe: {learn}"
+    },
+    {
+     "type": "book",
+     "title": "All About Circuits textbook (free online), matching chapter: {t}",
+     "url": "https://www.allaboutcircuits.com/textbook/",
+     "learn": "Work 3 of the chapter's review problems."
+    }
+   ],
+   "each": [
+    {
+     "t": "Ohm's law, series/parallel and voltage dividers",
+     "learn": "how a divider's output sags when loaded by 1k vs 100k."
+    },
+    {
+     "t": "Kirchhoff's laws and mesh analysis",
+     "learn": "solve a 2-loop circuit with mesh currents, confirm KCL at every node."
+    },
+    {
+     "t": "Thevenin and Norton equivalents",
+     "learn": "reduce a 4-resistor network to Vth/Rth and verify by loading it."
+    },
+    {
+     "t": "RC charging and time constants",
+     "learn": "63% at τ = RC, 99% at 5τ; read τ off the scope view."
+    },
+    {
+     "t": "Diodes, rectifiers and smoothing",
+     "learn": "0.6–0.7 V drop; ripple ΔV ≈ I/(fC) on a full-wave rectifier (sim only)."
+    },
+    {
+     "t": "LEDs and current-limiting resistors",
+     "learn": "R = (Vs − Vf)/I for red vs blue LEDs at 10 mA."
+    },
+    {
+     "t": "BJT as a switch",
+     "learn": "base resistor sizing with forced β = 10; Vce(sat) ≈ 0.2 V; flyback diode on an inductive load."
+    },
+    {
+     "t": "BJT common-emitter amplifier",
+     "learn": "voltage-divider bias, re = 25 mV/Ic, gain ≈ −Rc/(re + Re) with and without bypass cap."
+    },
+    {
+     "t": "Op-amp golden rules: inverting and non-inverting",
+     "learn": "gain −Rf/Rin vs 1 + Rf/Rg; why the inputs sit at the same voltage."
+    },
+    {
+     "t": "555 timer astable",
+     "learn": "f = 1.44/((R1 + 2R2)C), duty cycle > 50% and why."
+    }
+   ]
+  },
+  {
+   "id": "bench-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Bench {n}: {t}",
+   "outcome": "Build it on the breadboard and fill a measured-vs-calculated table; pass = every value within 10%.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Breadboard, multimeter, parts kit",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Meter discipline",
+     "learn": "Measure 10 resistors vs colour code, then LED current at 330 Ω / 1 kΩ / 2.2 kΩ with the meter IN SERIES (never across a supply on the amps range)."
+    },
+    {
+     "t": "Loaded voltage divider",
+     "learn": "10k/10k divider from 9 V loaded by 1k, 10k, 100k; compare with your Thevenin calc."
+    },
+    {
+     "t": "RC timing",
+     "learn": "100 µF + 10 kΩ: time to 63% (≈1 s) via phone slow-mo of the meter; then double R and confirm τ doubles."
+    },
+    {
+     "t": "555 astable LED flasher",
+     "learn": "Count flashes for 60 s; compare f with the formula; swap C to change f by 10×."
+    },
+    {
+     "t": "LM317 5 V regulator from 9 V",
+     "learn": "Set R1/R2 for 5.0 V; measure output with 1 kΩ, 100 Ω and 50 Ω loads; compute load regulation %."
+    },
+    {
+     "t": "2N3904 low-side switch",
+     "learn": "Drive a 100 mA load (small DC motor with 1N4148 flyback); measure Ib, Ic, Vce(sat)."
+    },
+    {
+     "t": "Solder practice kit",
+     "learn": "Solder a ¥500–800 kit (electronic dice / Akizuki LED kit): 30+ joints, each shiny and cone-shaped, no bridges under a phone macro shot."
+    }
+   ]
+  },
+  {
+   "id": "ce-design",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Design a common-emitter amplifier on paper",
+   "outcome": "Calculation sheet for Vcc = 9 V, Ic ≈ 1 mA, voltage gain ≈ −10, stiff divider bias (I_divider ≥ 10·Ib), coupling caps for f_low ≈ 100 Hz; simulated in Falstad (or LTspice) with gain within 10% of the hand calc.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "CE amp design procedure: choose Ic → Re for Ve ≈ 1 V → Rc for Vc ≈ Vcc/2 → divider → caps",
+     "learn": "The four DC equations and the AC gain equation, in order."
+    },
+    {
+     "type": "tool",
+     "title": "LTspice (free, macOS build)",
+     "learn": "Run .op for the bias point and .ac for the gain-vs-frequency plot."
+    }
+   ]
+  },
+  {
+   "id": "ce-build",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 45,
+   "title": "Build the CE amplifier and verify DC bias",
+   "outcome": "Vb, Ve, Vc, Ic measured with the multimeter all within 10% of the design sheet; if not, find why (β spread, resistor tolerance) and fix.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Breadboard + 2N3904 + resistors from your design",
+     "learn": "Use the meter's hFE socket to measure your actual β first."
+    }
+   ]
+  },
+  {
+   "id": "scope-basics",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Buy and learn a cheap oscilloscope",
+   "outcome": "Buy a ≈$35 handheld/benchtop mini DSO (FNIRSI DSO-152 / DSO138-kit class); compensate the ×10 probe on the calibration square wave; measure the 555 output frequency and duty cycle — agrees with Bench 4 within 5%.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Cheap handheld DSO (≈ 200 kHz–1 MHz bandwidth is enough for audio)",
+     "learn": "Know its limits: bandwidth, sample rate, max input."
+    },
+    {
+     "type": "topic",
+     "title": "Scope fundamentals: timebase, V/div, trigger level/edge, AC vs DC coupling",
+     "learn": "Get a stable trace on the first try."
+    }
+   ],
+   "cost": 35
+  },
+  {
+   "id": "ce-gain",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 45,
+   "title": "Measure the CE amplifier's gain and clipping",
+   "outcome": "Feed a 1 kHz, ≈20 mVpp signal (phone tone-generator app at low volume through a 100:1 divider, or the 555 via a divider) and measure Vout on the scope; gain within 20% of design; record the input level where clipping starts and the gain change with the emitter bypass cap on vs off.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Android tone-generator app + 3.5 mm cable",
+     "learn": "A free signal generator; keep volume low and always divide down."
+    },
+    {
+     "type": "drill",
+     "title": "Bypass-cap experiment",
+     "learn": "Without Ce gain ≈ Rc/Re; with Ce it jumps toward Rc/re — see it on screen."
+    }
+   ]
+  },
+  {
+   "id": "opamp-build",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "LM358 non-inverting amplifier",
+   "outcome": "Build gain = 11 (Rf = 10k, Rg = 1k) from a single 9 V supply with a mid-rail virtual ground; measured gain at 1 kHz within 10%; note the output swing limits.",
+   "items": [
+    {
+     "type": "book",
+     "title": "TI — 'Op Amps for Everyone' (Mancini), single-supply chapter",
+     "learn": "Why single-supply op-amps need a Vcc/2 bias and what 'rail-to-rail' means."
+    }
+   ]
+  },
+  {
+   "id": "t2-proof",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 60,
+   "title": "Tier 2 proof: unseen schematic in 60 min + amplifier numbers",
+   "outcome": "Pick a schematic you have not built (e.g. two-transistor astable multivibrator or LM386 audio amp from its datasheet), build it working within 60 min; attach the CE amp bias/gain table from ce-build/ce-gain.",
+   "items": [
+    {
+     "type": "article",
+     "title": "LM386 datasheet, 'Typical applications' gain-20 circuit",
+     "learn": "Read a real datasheet schematic and turn it into a breadboard layout."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "kicad-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "KiCad {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "course",
+     "title": "KiCad official documentation — Getting Started in KiCad",
+     "url": "https://docs.kicad.org/",
+     "learn": "The section matching: {t}"
+    },
+    {
+     "type": "tool",
+     "title": "KiCad 8/9 (macOS)",
+     "url": "https://www.kicad.org/",
+     "learn": "Do every step on your own CE-amp schematic."
+    }
+   ],
+   "each": [
+    {
+     "t": "Projects, symbols and schematic capture",
+     "learn": "Redraw your CE amplifier + LED power indicator in Eeschema; ERC reports 0 errors."
+    },
+    {
+     "t": "Footprints and datasheet packages",
+     "learn": "Assign through-hole footprints; verify the TO-92 pin order (EBC) for your exact transistor against its datasheet and the physical part in the meter's hFE socket."
+    },
+    {
+     "t": "Layout: outline, placement, routing, ground pour",
+     "learn": "Route the CE amp on a 50×50 mm 2-layer board with a bottom ground pour; power traces sized for 500 mA via the built-in calculator."
+    },
+    {
+     "t": "Design rules, DRC and silkscreen",
+     "learn": "Load JLCPCB's minimum trace/space/drill rules; DRC 0 errors; polarity marks on every electrolytic and diode."
+    },
+    {
+     "t": "Fab outputs: Gerbers, drill, BOM",
+     "learn": "Export Gerbers + drill per JLCPCB's KiCad guide; inspect in KiCad's Gerber viewer and JLCPCB's online viewer — no missing layers."
+    }
+   ]
+  },
+  {
+   "id": "pcb-spec",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Spec your first real board",
+   "outcome": "One-page spec: 'Pocket audio board' — 9 V battery snap + barrel jack, reverse-polarity diode, power LED, your discrete CE preamp feeding an LM386 power amp (gain 20/200 jumper), 3.5 mm in, speaker terminal, all through-hole, ≤ 80×60 mm. BOM with Akizuki/Marutsu part numbers totalling ≤ $10.",
+   "items": [
+    {
+     "type": "article",
+     "title": "LM386 datasheet application circuits",
+     "learn": "Bypass and Zobel network values you must include."
+    },
+    {
+     "type": "topic",
+     "title": "Akizuki Denshi online catalogue (akizukidenshi.com)",
+     "learn": "Find exact stocked parts so footprints match what arrives."
+    }
+   ]
+  },
+  {
+   "id": "pcb-schem",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Board schematic + simulation",
+   "outcome": "Full schematic in KiCad with ERC clean; the preamp + LM386 stage simulated in LTspice showing overall gain within the spec.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "KiCad Eeschema + LTspice",
+     "learn": "Net labels, power flags, decoupling caps at every IC pin."
+    }
+   ]
+  },
+  {
+   "id": "pcb-layout-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Board layout pass {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Audio PCB layout rules: star ground / solid ground pour, keep input away from speaker output, short decoupling loops",
+     "learn": "Apply to your board."
+    }
+   ],
+   "each": [
+    {
+     "t": "placement and critical routing",
+     "learn": "All parts placed with connectors on edges; LM386 decoupling within 5 mm of pins; input and output traces routed."
+    },
+    {
+     "t": "finish, pour and DRC",
+     "learn": "Remaining nets routed, ground pour on both layers stitched with vias, mounting holes, silkscreen labels; DRC 0 errors."
+    }
+   ]
+  },
+  {
+   "id": "pcb-review",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Paper-prototype design review",
+   "outcome": "Print the layout 1:1, push every real part through the paper; all footprints fit, all polarities match the silkscreen; a 15-item self-review checklist (pin 1, polarity, hole sizes, clearance to edge, test points) all ticked.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "1:1 paper print fit test",
+     "learn": "Catches 90% of footprint mistakes for free."
+    }
+   ]
+  },
+  {
+   "id": "pcb-order",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Order boards from JLCPCB and parts from Akizuki",
+   "outcome": "Order 5 boards (1.6 mm, HASL) with JLCPCB's cheapest shipping to Japan and the BOM parts; screenshot the DFM/Gerber viewer before paying.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "JLCPCB online ordering",
+     "url": "https://jlcpcb.com/",
+     "learn": "Upload the Gerber zip; check board size and layer count are detected correctly."
+    }
+   ],
+   "cost": 22
+  },
+  {
+   "id": "pcb-assemble",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 150,
+   "title": "Assemble the board",
+   "outcome": "All parts soldered lowest-first; every joint inspected under phone macro; resistance power→ground > 1 kΩ before first power-on.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Temperature-controlled iron at 330–350 °C, flux, desoldering braid",
+     "learn": "Fix any bridge immediately with braid."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "pcb-bringup",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Bring-up and measurement",
+   "outcome": "Power through a 100 Ω series resistor first, then direct; measure rails, preamp bias and overall gain with the scope; table of design vs measured within 10%, or each deviation traced to a cause.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Safe bring-up sequence",
+     "learn": "Current-limited first power, touch-test for hot parts, then measure stage by stage from input to output."
+    }
+   ]
+  },
+  {
+   "id": "pcb-revb",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Errata and rev B",
+   "outcome": "Write an errata list (≥3 items even if it works: layout, labelling, test points) and commit a rev B KiCad project + photos + measurement table to a public GitHub repo.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Git + GitHub",
+     "learn": "README with photo, schematic PDF and measured results."
+    }
+   ]
+  },
+  {
+   "id": "t3-proof",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Tier 3 proof: working fabricated board",
+   "outcome": "Video: board powered from 9 V playing phone audio through a speaker, plus the measured-vs-design table; public repo link.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "2-minute demo video",
+     "learn": "Show the board, the scope trace, and the repo."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "hdlbits-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "HDLBits {n}: {t}",
+   "outcome": "Solve every problem in the listed HDLBits sections (≥90% green).",
+   "items": [
+    {
+     "type": "course",
+     "title": "HDLBits — Verilog practice",
+     "url": "https://hdlbits.01xz.net/",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Getting started + Verilog basics + vectors + modules",
+     "learn": "wire vs reg, continuous assign, module instantiation by name."
+    },
+    {
+     "t": "Procedures and more Verilog features",
+     "learn": "always @(*) vs always @(posedge clk); how missing else creates latches."
+    },
+    {
+     "t": "Combinational: muxes, adders, K-maps",
+     "learn": "Full adder, 100-bit ripple adder, signed overflow detection."
+    },
+    {
+     "t": "Sequential: flip-flops, counters, shift registers",
+     "learn": "Synchronous reset, enables, BCD counter."
+    },
+    {
+     "t": "Finite state machines",
+     "learn": "Moore vs Mealy; one-hot encoding; sequence detector."
+    },
+    {
+     "t": "Verification: writing testbenches",
+     "learn": "Clock generation, stimulus, self-checking with $display."
+    }
+   ]
+  },
+  {
+   "id": "ddca6-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Harris & Harris ch. 6 ({n}/2): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "Harris & Harris — Digital Design and Computer Architecture: RISC-V Edition, ch. 6",
+     "learn": "Sections on {t}"
+    },
+    {
+     "type": "tool",
+     "title": "Venus RISC-V simulator (web)",
+     "url": "https://venus.cs61c.org/",
+     "learn": "Assemble and step your code."
+    }
+   ],
+   "each": [
+    {
+     "t": "instructions and machine-code formats (R/I/S/B/U/J)",
+     "learn": "Hand-encode 10 instructions to hex and verify every one in Venus."
+    },
+    {
+     "t": "programming: branches, loops, function calls, the stack",
+     "learn": "Write array-sum and recursive factorial in RISC-V assembly; both give correct results in Venus."
+    }
+   ]
+  },
+  {
+   "id": "ddca7-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Harris & Harris ch. 7 ({n}/2): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "Harris & Harris — DDCA RISC-V Edition, ch. 7 single-cycle processor",
+     "learn": "{t}"
+    }
+   ],
+   "each": [
+    {
+     "t": "single-cycle datapath for lw, sw, R-type, beq",
+     "learn": "Redraw the datapath from memory and trace `lw x6, -4(x9)` with every control signal correct."
+    },
+    {
+     "t": "control unit: main decoder + ALU decoder; adding addi and jal",
+     "learn": "Fill both decoder truth tables from memory, then extend them for addi and jal — matching the book."
+    }
+   ]
+  },
+  {
+   "id": "fpga-toolchain",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Open-source FPGA toolchain on the Mac",
+   "outcome": "Install OSS CAD Suite; simulate a 4-bit counter with Icarus Verilog (or Verilator) and view the waveform in GTKWave/Surfer; counter wraps correctly at 15→0.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "YosysHQ OSS CAD Suite (yosys, nextpnr-himbaechel/Apicula, iverilog, verilator)",
+     "url": "https://github.com/YosysHQ/oss-cad-suite-build",
+     "learn": "One download, macOS arm64 build."
+    },
+    {
+     "type": "tool",
+     "title": "EDA Playground (browser fallback)",
+     "url": "https://www.edaplayground.com/",
+     "learn": "If a local install breaks, simulate here."
+    }
+   ]
+  },
+  {
+   "id": "fpga-blink",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Tang Nano 9K: blink and UART hello",
+   "outcome": "Buy a Sipeed Tang Nano 9K; synthesize with Yosys → nextpnr (Apicula) → openFPGALoader; LED blinks at 1 Hz (count 60 blinks/min) and 'hello' arrives in a serial terminal at 115200 baud.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Sipeed Tang Nano 9K (≈$20–25, GW1NR-9)",
+     "learn": "Pin constraints file (.cst) for LEDs, button, UART."
+    },
+    {
+     "type": "tool",
+     "title": "openFPGALoader",
+     "learn": "Flashes the board over USB from macOS."
+    }
+   ],
+   "cost": 22
+  },
+  {
+   "id": "cpu-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "CPU build {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "Harris & Harris — DDCA RISC-V Edition, ch. 7 HDL listings",
+     "learn": "Write your own version first; only compare with the book's after your testbench passes or after 20 min stuck."
+    },
+    {
+     "type": "tool",
+     "title": "Icarus Verilog / Verilator + GTKWave",
+     "learn": "Self-checking testbench for every module."
+    }
+   ],
+   "each": [
+    {
+     "t": "ALU",
+     "learn": "add, sub, and, or, slt with zero flag; testbench with ≥20 vectors all passing."
+    },
+    {
+     "t": "register file",
+     "learn": "32×32, two read ports, one write port, x0 hard-wired to 0; testbench passes."
+    },
+    {
+     "t": "immediate extender + decoders",
+     "learn": "I/S/B/J immediates and both control decoders; exhaustive opcode testbench passes."
+    },
+    {
+     "t": "single-cycle datapath integration",
+     "learn": "Top-level wires all blocks; a 3-instruction program runs in simulation with correct register values."
+    },
+    {
+     "t": "book test program",
+     "learn": "The ch. 7 riscvtest program writes 25 to address 100 and the testbench prints 'Simulation succeeded'."
+    },
+    {
+     "t": "add lui and a Fibonacci program",
+     "learn": "Extend the decoder; hand-assemble Fibonacci; registers show 0,1,1,2,3,5,8,13 in simulation."
+    },
+    {
+     "t": "synthesize for the Tang Nano 9K",
+     "learn": "Instruction/data memory as BRAM initialised from a hex file; clock divided to ≈2 Hz or single-stepped by button; design fits and meets timing."
+    },
+    {
+     "t": "on-board output",
+     "learn": "Low 6 bits of a result register on the 6 LEDs (or values streamed over UART); Fibonacci visible on hardware."
+    }
+   ]
+  },
+  {
+   "id": "t4-proof",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 60,
+   "title": "Tier 4 proof: your CPU running on silicon",
+   "outcome": "Video of the Tang Nano running Fibonacci on your CPU + testbench log + public repo; explain the datapath for `beq` on camera without notes.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "3-minute demo + whiteboard trace of beq",
+     "learn": "Proof you understand, not just copied."
+    }
+   ],
+   "grants": 4
+  }
+ ]
+}

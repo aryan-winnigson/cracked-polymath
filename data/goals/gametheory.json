@@ -1,0 +1,493 @@
+{
+ "id": "gametheory",
+ "name": "Game theory",
+ "group": "Intellectual",
+ "glyph": "♟",
+ "comparison": "Compared with people who have studied it.",
+ "combine": "max",
+ "summary": "Yale ECON 159 (Polak, free) is the spine. Lectures 1–10 plus a 2×2 drill get to tier 1, and lectures 11–24 plus Osborne ch. 9 on Bayesian games lead to a timed ECON 159 final for tier 2. As a programmer, the Kuhn poker CFR solver (Neller & Lanctot) is the most tractable stretch in 2027, so it comes before the slower textbook completion for tier 3.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Game theory",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Find pure and mixed equilibria in 2x2 games",
+     "proof": "Sealed sheet of 10 unseen 2×2 (and two 2×3) games from Osborne ch. 2–4 exercises and Yale ECON 159 problem sets: list all pure NE, compute every mixed NE, ≥9 correct in 45 min."
+    },
+    {
+     "tier": 2,
+     "text": "Solve backward induction, repeated and Bayesian games",
+     "proof": "Self-proctored Yale ECON 159 final exam (OYC, with solutions) ≥75% in two 90-min halves, plus 3 Bayesian-game exercises from Osborne ch. 9 all correct.",
+     "workaround": "Polak's course has no Bayesian-games exam question set of its own, so Osborne ch. 9 exercises fill that gap."
+    },
+    {
+     "tier": 3,
+     "text": "Finish a full undergraduate textbook with its problems",
+     "proof": "Osborne 'An Introduction to Game Theory' ch. 1–10 (or Tadelis Parts I–III): ≥50% of exercises per chapter attempted, ≥80% correct against Osborne's published solutions to selected exercises; a log sheet per chapter."
+    },
+    {
+     "tier": 4,
+     "text": "Write a solver that finds the equilibrium of Kuhn poker",
+     "proof": "Public repo: vanilla CFR on Kuhn poker converging to exploitability < 0.001 chips/hand, game value −1/18 ≈ −0.0556 for player 1, and the strategy in the known one-parameter family (bet J with α ∈ [0, 1/3], bet K with 3α, call with Q ≈ 1/3 …) with a test asserting it."
+    },
+    {
+     "tier": 5,
+     "text": "Pass graduate game theory and mechanism design",
+     "proof": "Timed MIT 14.126 (Game Theory) or Stanford/Yale PhD micro game-theory final ≥60% with solutions."
+    },
+    {
+     "tier": 6,
+     "text": "Publish in Econometrica or a similar journal",
+     "proof": "Accepted paper in Econometrica, Theoretical Economics or GEB."
+    },
+    {
+     "tier": 7,
+     "text": "Create a concept as basic as Nash equilibrium",
+     "proof": "A solution concept adopted across the field."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "polak-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 60,
+   "title": "ECON 159 L{n}: {t}",
+   "outcome": "Watch at 1.5× with notes; then do 2 exercises on this lecture's concept (from that week's ECON 159 problem set or Osborne) and check against solutions; both correct.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Yale ECON 159 Game Theory (Ben Polak) — Lecture {n}: {t}",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Introduction: five first lessons",
+     "learn": "Dominated strategies; prisoner's dilemma structure; 'put yourself in others' shoes' and 'you can't get what you want until you know what you want'.",
+     "id": "polak-1",
+     "title": "ECON 159 L1: Introduction: five first lessons"
+    },
+    {
+     "t": "Putting yourselves into other people's shoes",
+     "learn": "Iterated deletion of dominated strategies; pick-a-number game; common knowledge of rationality.",
+     "id": "polak-2",
+     "title": "ECON 159 L2: Putting yourselves into other people's shoes"
+    },
+    {
+     "t": "Iterative deletion and the median-voter theorem",
+     "learn": "Iterated deletion in the candidate positioning game; why candidates converge to the median.",
+     "id": "polak-3",
+     "title": "ECON 159 L3: Iterative deletion and the median-voter theorem"
+    },
+    {
+     "t": "Best responses in soccer and business partnerships",
+     "learn": "Best-response functions; penalty-kick example; partnership effort game with continuous strategies.",
+     "id": "polak-4",
+     "title": "ECON 159 L4: Best responses in soccer and business partnerships"
+    },
+    {
+     "t": "Nash equilibrium: bad fashion and bank runs",
+     "learn": "Definition of NE; coordination games and multiple equilibria; NE vs dominance.",
+     "id": "polak-5",
+     "title": "ECON 159 L5: Nash equilibrium: bad fashion and bank runs"
+    },
+    {
+     "t": "Nash equilibrium: dating and Cournot",
+     "learn": "Battle of the sexes; Cournot duopoly best responses and equilibrium q* = (a−c)/3b.",
+     "id": "polak-6",
+     "title": "ECON 159 L6: Nash equilibrium: dating and Cournot"
+    },
+    {
+     "t": "Nash equilibrium: shopping, standing and voting on a line",
+     "learn": "Bertrand vs Cournot; location games; standing-at-a-concert inefficiency.",
+     "id": "polak-7",
+     "title": "ECON 159 L7: Nash equilibrium: shopping, standing and voting on a line"
+    },
+    {
+     "t": "Nash equilibrium: location, segregation and randomization",
+     "learn": "Schelling tipping; motivation for mixed strategies.",
+     "id": "polak-8",
+     "title": "ECON 159 L8: Nash equilibrium: location, segregation and randomization"
+    },
+    {
+     "t": "Mixed strategies in theory and tennis",
+     "learn": "Indifference principle: mix so the opponent is indifferent; tennis serve example; checking mixed NE.",
+     "id": "polak-9",
+     "title": "ECON 159 L9: Mixed strategies in theory and tennis"
+    },
+    {
+     "t": "Mixed strategies in baseball, dating and paying your taxes",
+     "learn": "Mixed NE comparative statics (counter-intuitive: changing a player's payoffs changes the other's mix); tax-audit game.",
+     "id": "polak-10",
+     "title": "ECON 159 L10: Mixed strategies in baseball, dating and paying your taxes"
+    }
+   ]
+  },
+  {
+   "id": "gt-22-drill",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Drill: 2×2 pure and mixed equilibria",
+   "outcome": "Solve 10 games (Osborne ch. 4 mixed-strategy exercises plus matching pennies, BoS, stag hunt, hawk–dove and chicken variants with altered payoffs): all pure NE via best-response underlining, mixed NE via indifference; ≥9 correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Osborne, An Introduction to Game Theory, ch. 2 (NE) and ch. 4 (mixed strategy equilibrium) (library/used)",
+     "learn": "Best-response underlining; indifference equations; checking for equilibria where a player mixes over a subset."
+    },
+    {
+     "type": "tool",
+     "title": "Nashpy (Python) or Gambit",
+     "learn": "Verify your hand answers; never use it before solving by hand."
+    }
+   ]
+  },
+  {
+   "id": "gt-ps-1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "ECON 159 problem sets 1–3",
+   "outcome": "Complete the OYC ECON 159 problem sets covering dominance, best responses and NE (closed-book); ≥80% vs posted solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Yale ECON 159 problem sets with solutions (OYC)",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "learn": "Standard textbook-style exercises at course level."
+    }
+   ]
+  },
+  {
+   "id": "gt-t1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 45,
+   "title": "Milestone T1: 12 unseen games in 45 min",
+   "outcome": "Sealed sheet: 10 2×2 + 2 2×3 games; find all pure and mixed NE; 45 min; ≥9 fully correct (checked with Nashpy) → tier 1.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Sealed self-assembled sheet (Osborne ch. 2–4 + ECON 159)",
+     "learn": "Proof of tier 1."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "polak-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 60,
+   "title": "ECON 159 L{n}: {t}",
+   "outcome": "Watch at 1.5× with notes; then do 2 exercises on this lecture's concept (from that week's ECON 159 problem set or Osborne) and check against solutions; both correct.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Yale ECON 159 Game Theory (Ben Polak) — Lecture {n}: {t}",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Evolutionary stability: cooperation, mutation, and equilibrium",
+     "learn": "ESS definition; relation to NE; mutation invasion argument.",
+     "id": "polak-11",
+     "title": "ECON 159 L11: Evolutionary stability: cooperation, mutation, and equilibrium"
+    },
+    {
+     "t": "Evolutionary stability: social convention, aggression, and cycles",
+     "learn": "Hawk–dove mixed ESS; rock-paper-scissors cycles.",
+     "id": "polak-12",
+     "title": "ECON 159 L12: Evolutionary stability: social convention, aggression, and cycles"
+    },
+    {
+     "t": "Sequential games: moral hazard, incentives, and hungry lions",
+     "learn": "Game trees; backward induction; lending/moral-hazard example.",
+     "id": "polak-13",
+     "title": "ECON 159 L13: Sequential games: moral hazard, incentives, and hungry lions"
+    },
+    {
+     "t": "Backward induction: commitment, spies, and first-mover advantages",
+     "learn": "Value of commitment and of reducing own options; Stackelberg.",
+     "id": "polak-14",
+     "title": "ECON 159 L14: Backward induction: commitment, spies, and first-mover advantages"
+    },
+    {
+     "t": "Backward induction: chess, strategies, and credible threats",
+     "learn": "Zermelo's theorem; strategy = complete contingent plan; non-credible threats.",
+     "id": "polak-15",
+     "title": "ECON 159 L15: Backward induction: chess, strategies, and credible threats"
+    },
+    {
+     "t": "Backward induction: reputation and duels",
+     "learn": "Chain-store paradox; duel timing game.",
+     "id": "polak-16",
+     "title": "ECON 159 L16: Backward induction: reputation and duels"
+    },
+    {
+     "t": "Backward induction: ultimatums and bargaining",
+     "learn": "Ultimatum game; alternating-offer bargaining with discounting (Rubinstein) and its limit split.",
+     "id": "polak-17",
+     "title": "ECON 159 L17: Backward induction: ultimatums and bargaining"
+    },
+    {
+     "t": "Imperfect information: information sets and sub-game perfection",
+     "learn": "Information sets; subgames; SPE as NE in every subgame.",
+     "id": "polak-18",
+     "title": "ECON 159 L18: Imperfect information: information sets and sub-game perfection"
+    },
+    {
+     "t": "Subgame perfect equilibrium: matchmaking and strategic investments",
+     "learn": "SPE in games mixing simultaneous and sequential moves.",
+     "id": "polak-19",
+     "title": "ECON 159 L19: Subgame perfect equilibrium: matchmaking and strategic investments"
+    },
+    {
+     "t": "Subgame perfect equilibrium: wars of attrition",
+     "learn": "Mixed SPE in war-of-attrition; rent dissipation.",
+     "id": "polak-20",
+     "title": "ECON 159 L20: Subgame perfect equilibrium: wars of attrition"
+    },
+    {
+     "t": "Repeated games: cheating, punishment, and outsourcing",
+     "learn": "Finite repetition unravels; infinite horizon with δ; grim trigger condition δ ≥ (T−R)/(T−P).",
+     "id": "polak-21",
+     "title": "ECON 159 L21: Repeated games: cheating, punishment, and outsourcing"
+    },
+    {
+     "t": "Repeated games: cooperation vs. the end game",
+     "learn": "One-shot deviation principle; tit-for-tat; folk-theorem intuition.",
+     "id": "polak-22",
+     "title": "ECON 159 L22: Repeated games: cooperation vs. the end game"
+    },
+    {
+     "t": "Asymmetric information: silence, signaling and suffering education",
+     "learn": "Signalling (Spence) separating vs pooling equilibria.",
+     "id": "polak-23",
+     "title": "ECON 159 L23: Asymmetric information: silence, signaling and suffering education"
+    },
+    {
+     "t": "Asymmetric information: auctions and the winner's curse",
+     "learn": "First- vs second-price auctions, truthful bidding in second price, common-value winner's curse.",
+     "id": "polak-24",
+     "title": "ECON 159 L24: Asymmetric information: auctions and the winner's curse"
+    }
+   ]
+  },
+  {
+   "id": "gt-bayes-1",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Bayesian games: types, beliefs, Bayesian NE",
+   "outcome": "Solve Osborne ch. 9 examples: BoS with uncertain preferences and Cournot with unknown costs; derive the Bayesian NE of each and match the book.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Osborne ch. 9.1–9.4 (library/used)",
+     "learn": "Types, priors, a strategy as a function from type to action; BNE as NE of the 'type-agent' game."
+    }
+   ]
+  },
+  {
+   "id": "gt-bayes-2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Bayesian games: first-price auction equilibrium",
+   "outcome": "Derive the symmetric BNE bid b(v) = (n−1)v/n for n bidders with uniform values; verify revenue equivalence numerically in Python (10⁵ simulated auctions, 1st vs 2nd price revenue within 1%).",
+   "items": [
+    {
+     "type": "book",
+     "title": "Osborne ch. 9.6 (auctions)",
+     "learn": "Guess-and-verify of equilibrium bidding functions; revenue equivalence."
+    },
+    {
+     "type": "tool",
+     "title": "numpy",
+     "learn": "Monte Carlo auction simulation."
+    }
+   ]
+  },
+  {
+   "id": "gt-ps-2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "ECON 159 problem sets on backward induction and repeated games",
+   "outcome": "Complete the OYC problem sets on SPE, bargaining and repeated games closed-book; ≥80% vs solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Yale ECON 159 later problem sets with solutions (OYC)",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "learn": "Game trees, SPE, grim-trigger thresholds."
+    }
+   ]
+  },
+  {
+   "id": "gt-final-a",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "ECON 159 final, part A (90 min)",
+   "outcome": "First half of the ECON 159 final exam (OYC), timed, closed-book; mark strictly with solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Yale ECON 159 final exam with solutions",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "learn": "Exam conditions."
+    }
+   ]
+  },
+  {
+   "id": "gt-t2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T2: ECON 159 final ≥75% + 3 Bayesian exercises",
+   "outcome": "Second half the same weekend; combined ≥75% AND 3 unseen Osborne ch. 9 exercises correct → tier 2.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Yale ECON 159 final exam (second half) + Osborne ch. 9 exercises",
+     "url": "https://oyc.yale.edu/economics/econ-159",
+     "learn": "Proof of tier 2."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "kuhn-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Kuhn poker solver, step {n}: {t}",
+   "outcome": "{t}: done when the check in the item passes.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Neller & Lanctot — 'An Introduction to Counterfactual Regret Minimization' (2013 tutorial)",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "rules, game tree, analytic equilibrium",
+     "kind": "learn",
+     "learn": "3-card deck, ante 1, bet 1; 12 information sets; known family: P1 bets J with α ∈ [0,1/3], bets K with 3α; value −1/18.",
+     "outcome": "Draw the full tree, enumerate the 12 information sets, and verify by hand that the α-family gives P1 value −1/18."
+    },
+    {
+     "t": "regret matching on rock-paper-scissors",
+     "learn": "Regret matching; average strategy (not current) converges; self-play.",
+     "outcome": "RPS self-play average strategy within 0.01 of (1/3,1/3,1/3) after 10⁵ iterations."
+    },
+    {
+     "t": "vanilla CFR on Kuhn poker",
+     "learn": "Recursive cfr(history, p0, p1); counterfactual values weighted by opponent reach; regret and strategy sums per info set.",
+     "outcome": "After 10⁵ iterations the average game value is −0.0556 ± 0.001."
+    },
+    {
+     "t": "best response and exploitability",
+     "learn": "Best-response computation by tree walk against a fixed strategy; exploitability = (BR1 + BR2)/2.",
+     "outcome": "Exploitability < 0.001 chips/hand; plot exploitability vs iterations on log–log axes."
+    },
+    {
+     "t": "CFR+ and comparison",
+     "learn": "Regret floor at 0 and linear averaging; why it converges faster.",
+     "outcome": "CFR+ reaches the same exploitability in ≤ 1/5 of the iterations; plot both curves."
+    }
+   ]
+  },
+  {
+   "id": "gt-t4",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone T4: Kuhn poker solver published",
+   "outcome": "Public repo with CFR/CFR+, unit tests asserting value −1/18 ± 0.001, exploitability < 0.001 and the strategy in the α-family; README with plots → tier 4.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Public GitHub repo",
+     "learn": "Proof of tier 4."
+    }
+   ],
+   "grants": 4
+  },
+  {
+   "id": "osb-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Osborne textbook: {t}",
+   "outcome": "Attempt ≥50% of the chapter's exercises; ≥80% correct vs Osborne's published solutions to selected exercises; log in the chapter sheet.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Osborne, An Introduction to Game Theory — {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "ch. 3 (NE illustrations: Cournot, Bertrand, electoral, auctions)",
+     "learn": "Continuous-strategy NE via best-response functions."
+    },
+    {
+     "t": "ch. 5–6 (extensive games with perfect information; illustrations)",
+     "learn": "SPE, Stackelberg, ultimatum and bargaining."
+    },
+    {
+     "t": "ch. 7 (extensive games: extensions — chance moves, simultaneous moves)",
+     "learn": "Exogenous uncertainty and simultaneous moves inside trees."
+    },
+    {
+     "t": "ch. 10 (extensive games with imperfect information, PBE)",
+     "learn": "Beliefs, sequential rationality, signalling games — the bridge to poker."
+    },
+    {
+     "t": "ch. 14–15 (repeated games)",
+     "learn": "Folk theorem statements; discount-factor thresholds for many strategies."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+{
+ "id": "repair",
+ "name": "Appliance and instrument repair",
+ "group": "Intellectual",
+ "glyph": "⚒",
+ "comparison": "Compared with adults who fix things at home.",
+ "combine": "max",
+ "summary": "A photo-and-measurement repair log built from ¥110–2,000 junk (Hard Off ジャンク, Yahoo Auctions salvage) and your own flat's taps, drains and cistern, plus volunteering at Kyoto おもちゃ病院 toy-repair clinics. Every repair records a number before and after. Anything with refrigerant, microwave/SMPS primaries or live mains is replaced by an unpowered bench test of the same part.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Repair",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Flat tyre, dripping tap, blocked drain, blown fuse and dead Wi-Fi",
+     "proof": "Five repair-log entries, each with before/after photos and a number: patched tube loses < 10% pressure in 24 h; tap drips 0 times in 10 min; 5 L of water drains ≥2× faster; fused device works and the cause of the blown fuse is identified; Wi-Fi fault diagnosed with ping/throughput before vs after.",
+     "workaround": "If nothing at home is broken, the same skills run on junk: a Hard Off junk device with a blown fuse, staged faults on a ¥330 junk router, preventive コマパッキン replacement on your own tap with the 止水栓 shut."
+    },
+    {
+     "tier": 2,
+     "text": "Washing machine pump or belt, vacuum cleaner, fan, toilet cistern, laptop battery and a phone screen",
+     "proof": "Six log entries with before/after photos + measurement: drain pump bench-tested and a belt drive re-belted; junk vacuum's suction measured on a water manometer before/after; junk fan spins down ≥2× longer after bearing service; cistern dye test clean for 30 min; junk laptop battery replaced with full-charge capacity read before/after; junk phone screen replaced and passes a full touch-grid test.",
+     "workaround": "A whole junk washing machine won't fit in a Kyoto flat: the drain pump is bench-tested on its own (Yahoo Auctions salvage) and belt-drive skill is done on a junk belt-drive device. Laptop and phone are ¥1,000–1,500 ジャンク units, so a mistake costs nothing. Mains appliances are only ever diagnosed unplugged; they are plugged in only when fully reassembled."
+    },
+    {
+     "tier": 3,
+     "text": "Refrigerator or air conditioner electrical fault, car starter and alternator, a dead power supply, and leaking pipe joints",
+     "proof": "Log entries: salvaged fridge start relay / defrost thermostat / heater bench-tested unpowered with readings that classify each good/bad; a junk alternator bench-tested (rotor, stator, diodes, brushes) and lights a 12 V bulb when driven; a junk motorcycle starter rebuilt and free-spins on a fused 12 V battery; a dead low-voltage power supply (power bank / DC-DC / your LM317 supply) fault-found and repaired; a deliberately leaking threaded joint re-sealed and holding pressure 30 min.",
+     "workaround": "Refrigerant circuits need a licence and microwave/SMPS primaries can kill: compressor-side electrical parts are tested off the appliance and unpowered, power-supply work stays on the low-voltage side, and the car parts are salvaged units on a bench instead of a car you don't own."
+    },
+    {
+     "tier": 4,
+     "text": "Almost any household appliance, car or motorbike, network, or measuring instrument, without a model-specific guide",
+     "proof": "Fix 10 consecutive unfamiliar items (repair café / おもちゃ病院 / junk bin) without a model-specific guide, ≥8 working, each logged with measurements."
+    },
+    {
+     "tier": 5,
+     "text": "Board-level repair of phones, laptops and test equipment, plus full engine rebuilds, reliably enough to be paid for it",
+     "proof": "Paid repair income from ≥20 board-level jobs (microsoldering, schematic-driven fault-finding) and one full engine rebuild."
+    },
+    {
+     "tier": 6,
+     "text": "Repair and calibrate specialist equipment, such as medical, laboratory or aircraft instruments",
+     "proof": "Certified/employed to repair and calibrate specialist instruments against traceable standards."
+    },
+    {
+     "tier": 7,
+     "text": "Be the person manufacturers call when their own experts are stuck",
+     "proof": "Retained by a manufacturer as an escalation expert for failures their own engineers could not resolve."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "rep-log",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Set up the repair log and safety rules",
+   "outcome": "Create a repair-log template (Markdown/Notion) with the 7 fields below and a one-page safety rulebook (unplug + wait, no microwave/HV internals, no refrigerant, no open mains-side PSUs, LiPo on a metal tray, eye protection for springs/batteries); first entry = a photo inventory of your tools.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "article",
+     "title": "iFixit — repair basics and tool guides",
+     "url": "https://www.ifixit.com/",
+     "learn": "How to open devices without breaking clips; pry tool vs spudger use."
+    }
+   ]
+  },
+  {
+   "id": "rep-method",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Troubleshooting method: from symptom to measurement",
+   "outcome": "Write a one-page diagnostic flow (verify the complaint → simplest causes first → half-split → measure, don't guess → confirm fix) and apply it on paper to 3 scenarios from the book with the right answer.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Michael Jay Geier — How to Diagnose and Fix Everything Electronic, troubleshooting-approach chapters",
+     "learn": "His order of checks and how to read symptoms."
+    },
+    {
+     "type": "drill",
+     "title": "Multimeter for repair",
+     "learn": "Continuity, resistance of motors/heaters/coils (expected ranges), diode test — always on unplugged items."
+    }
+   ]
+  },
+  {
+   "id": "rep-tyre",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Flat tyre: find, patch, verify",
+   "outcome": "Remove wheel/tube, locate the hole in a water bowl, find and remove the cause in the tyre, patch, reinstall without pinching; pressure (gauge) drops < 10% over 24 h. Log with photos. (If done in the ME bike service, log that repair here.)",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "article",
+     "title": "Park Tool — tire and tube removal and installation",
+     "url": "https://www.parktool.com/",
+     "learn": "Lever technique; checking the tyre casing for the culprit."
+    }
+   ]
+  },
+  {
+   "id": "rep-tap",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Dripping tap: washer or cartridge",
+   "outcome": "Identify the tap type (two-handle コマパッキン or single-lever cartridge), shut the 止水栓, replace the washer/cartridge (match part by brand: TOTO/LIXIL/KVK), restore water; drip count in 10 min = 0 (cup test). If nothing drips, do it as preventive maintenance and log the old washer's wear.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Japanese tap anatomy: 止水栓, スピンドル, コマパッキン, 三角パッキン, single-lever cartridges",
+     "learn": "Buy the right part at Cainz/Kohnan first time."
+    }
+   ],
+   "cost": 6,
+   "where": "japan"
+  },
+  {
+   "id": "rep-drain",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Blocked drain: trap clean-out",
+   "outcome": "Time how long 5 L takes to drain; dismantle the bath/sink 排水トラップ, remove hair/grease, use a ¥500 drain wire for further in; reassemble with seals seated; drain time at least halved and no leaks after 10 min (paper towel under joints).",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "kit",
+     "title": "Drain wire / パイプクリーナー, gloves, bucket",
+     "learn": "No caustic chemicals mixed together."
+    }
+   ],
+   "cost": 4,
+   "where": "japan"
+  },
+  {
+   "id": "rep-fuse",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Blown fuse: find it, and find why",
+   "outcome": "On a Hard Off junk device with a fuse (12 V car accessory, audio amp's DC side, or your multimeter's own A-range fuse): confirm the blown fuse by continuity, find the downstream cause (shorted cap, pinched wire, user error) before replacing with the same rating; device works; log.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Fuse ratings: current, voltage, fast vs slow-blow; why you never up-rate a fuse",
+     "learn": "A fuse is a symptom, not the fault."
+    }
+   ],
+   "cost": 3,
+   "where": "japan"
+  },
+  {
+   "id": "rep-wifi",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Dead Wi-Fi: staged-fault drill",
+   "outcome": "On the junk router (or home network, non-destructively): diagnose 5 staged faults — router hung, WAN/ONU link down, DHCP pool exhausted, wrong DNS, congested 2.4 GHz channel — using link lights, `ping 192.168.x.1`, `ping 1.1.1.1`, `nslookup`, Wi-Fi analyzer; log ping/throughput (fast.com) before and after each fix.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "drill",
+     "title": "Layered diagnosis: physical → link → IP → DNS → application",
+     "learn": "Ask 'can I reach the router? the internet by IP? by name?'."
+    }
+   ]
+  },
+  {
+   "id": "rep-t1-proof",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Repair tier 1 proof: five logged repairs",
+   "outcome": "Five complete log entries (tyre, tap, drain, fuse, Wi-Fi) each with before/after photos and the measurement stated in the tier proof.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "rep-fan",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Junk electric fan: bearing and capacitor service",
+   "outcome": "Buy a ¥330 junk 扇風機 that's stiff or slow; unplugged: measure motor winding resistances and the run capacitor (meter capacitance mode, after shorting its leads through a resistor), clean and oil the shaft/bearing, reassemble; spin-down time by hand-flick before vs after (phone video) ≥2× longer; runs on all speeds when reassembled and plugged in.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Shaded-pole / capacitor-run fan motors",
+     "learn": "Why a dried-out bearing or weak capacitor gives 'slow start'."
+    }
+   ],
+   "cost": 3,
+   "where": "japan"
+  },
+  {
+   "id": "rep-vacuum",
+   "track": "main",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "project",
+   "min": 150,
+   "title": "Junk vacuum cleaner: suction and power faults",
+   "outcome": "Buy a ¥550 junk vacuum; build a water U-tube manometer (clear tube on a board); measure suction (cm H₂O) before; check hose/filter blockages, cord-reel continuity, switch, and carbon brush length (unplugged); fix; suction after vs before recorded.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "kit",
+     "title": "1 m clear vinyl tube + ruler (water manometer)",
+     "learn": "A ¥200 instrument that turns 'sucks better' into a number."
+    }
+   ],
+   "cost": 5,
+   "where": "japan"
+  },
+  {
+   "id": "rep-washer",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 45,
+   "title": "Washing-machine pump and belt (bench proxy)",
+   "outcome": "Bench-test a salvaged washer drain pump (Yahoo Auctions ≈¥1,000): coil resistance vs spec, impeller free and undamaged; re-belt a junk belt-drive device (cassette deck / turntable / bread maker) with correct tension and alignment and verify speed with a phone strobe/tuner app; also clean your own washer's 糸くずフィルター and drain hose and log drain time.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "video",
+     "title": "Any 'washing machine drain pump replacement' video for a Japanese vertical washer (Panasonic/Hitachi)",
+     "learn": "Pause before the reveal and predict the failed part."
+    }
+   ],
+   "cost": 6
+  },
+  {
+   "id": "rep-cistern",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Toilet cistern: level, flapper and dye test",
+   "outcome": "Identify ボールタップ, float, フロートゴム (flapper), overflow pipe; set water level to the mark; add food colouring to the tank — no colour in the bowl after 30 min; if it fails, replace the flapper (≈¥1,000, match brand) and re-test.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Gravity cistern anatomy (TOTO/LIXIL)",
+     "learn": "Shut the 止水栓 before touching the fill valve."
+    }
+   ],
+   "cost": 7,
+   "where": "japan"
+  },
+  {
+   "id": "rep-laptop",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Junk laptop battery replacement",
+   "outcome": "Buy a ¥1,100 junk laptop with an iFixit guide (e.g. older ThinkPad); boot the live USB, record battery design vs full-charge capacity with `upower -i`; replace the battery (≈$18) per the iFixit guide; capacity reading and a 30-min runtime test after.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "article",
+     "title": "iFixit battery replacement guide for your model",
+     "url": "https://www.ifixit.com/",
+     "learn": "Battery connector removal before any other work."
+    }
+   ],
+   "cost": 25,
+   "where": "japan"
+  },
+  {
+   "id": "rep-phone-prep",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Phone screen: choose a model and prepare",
+   "outcome": "Choose a cheap ジャンク 画面割れ Android with a full iFixit screen guide; read it end to end; list every step that risks the battery or flex cables; order the screen with adhesive and tools.",
+   "items": [
+    {
+     "type": "article",
+     "title": "iFixit screen replacement guide for the chosen model",
+     "url": "https://www.ifixit.com/",
+     "learn": "Heat, suction, flex connectors, adhesive."
+    },
+    {
+     "type": "topic",
+     "title": "Lithium battery safety",
+     "learn": "Never pry against the battery; metal tray nearby; a swollen battery means stop."
+    }
+   ],
+   "cost": 25
+  },
+  {
+   "id": "rep-phone-screen",
+   "track": "main",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Replace the phone screen",
+   "outcome": "Swap the screen per the guide; phone boots; a touch-grid/draw test app shows no dead zones; display uniform; buttons, earpiece, proximity sensor work; log with photos.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "kit",
+     "title": "Hair dryer (as heat source), suction cup, picks, spudger",
+     "learn": "Work slowly at the adhesive."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "rep-video-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Video diagnosis challenge {n}: {t}",
+   "outcome": "Watch 3 repair videos from the channel; pause before each diagnosis is revealed and write your top-3 causes; score = reveals that were in your top 3 (pass ≥2/3).",
+   "items": [
+    {
+     "type": "video",
+     "title": "{t} (YouTube)",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Hugh Jeffreys — phone/laptop repairs",
+     "learn": "How he isolates a dead device: charger current, visual inspection, swap tests."
+    },
+    {
+     "t": "ChrisFix — car diagnosis videos",
+     "learn": "Symptom → test (scan tool, smoke test, multimeter) → part."
+    },
+    {
+     "t": "Louis Rossmann — board repair",
+     "learn": "Diode-mode measurements and finding shorts on a rail."
+    },
+    {
+     "t": "Mend It Mark / repair café appliance repairs",
+     "learn": "Common appliance failure modes: switches, thermal fuses, brushes, capacitors."
+    }
+   ]
+  },
+  {
+   "id": "rep-toyhospital",
+   "track": "main",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 180,
+   "title": "Volunteer at an おもちゃ病院 (toy hospital) or repair café",
+   "outcome": "Attend a Kyoto おもちゃ病院 (volunteer toy-repair clinic) or repair café session as a helper; work on ≥2 items under a senior volunteer; log both.",
+   "items": [
+    {
+     "type": "place",
+     "title": "おもちゃ病院 sessions in Kyoto (日本おもちゃ病院協会 listings) or a repair café / makerspace repair night",
+     "learn": "Mostly battery-powered toys: perfect low-voltage practice and a real community signal."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "rep-t2-proof",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Repair tier 2 proof: six logged repairs",
+   "outcome": "Log entries for pump/belt, vacuum, fan, cistern, laptop battery and phone screen, each with before/after photo and the stated measurement.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "rep-fridge-theory",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Fridge and air-conditioner electrics (no refrigerant)",
+   "outcome": "Draw the fridge electrical schematic (compressor with PTC start relay + overload, defrost timer/board, defrost heater, bimetal defrost thermostat, fans) and an AC outdoor unit's (run capacitor, contactor/inverter board, fan); write a 'not cooling' flowchart with the expected reading at each test point.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Domestic refrigerator electrical system and defrost cycle",
+     "learn": "Which failures are electrical (fixable) vs sealed-system (licence only)."
+    },
+    {
+     "type": "video",
+     "title": "Appliance repair videos on 'fridge not cooling / frost on evaporator' diagnosis",
+     "learn": "Pause-and-predict each step."
+    }
+   ]
+  },
+  {
+   "id": "rep-fridge-parts",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Bench-test salvaged fridge parts (unpowered)",
+   "outcome": "Buy a salvaged PTC start relay, defrost thermostat and defrost heater (Yahoo Auctions); PTC cold resistance and rise when warmed with a hair dryer; defrost thermostat open at room temperature and closed after 30 min in your freezer; heater resistance → wattage at 100 V (P = V²/R) vs label. Classify each good/bad.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "drill",
+     "title": "Freezer test for a bimetal thermostat",
+     "learn": "A free environmental chamber in your kitchen."
+    }
+   ],
+   "cost": 6
+  },
+  {
+   "id": "rep-peltier",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 45,
+   "title": "Junk Peltier cooler: a refrigerant-free cooling fault",
+   "outcome": "On a junk thermoelectric mini-fridge/cool box (12 V input): test the fan, TEC module resistance and thermostat; power from your 12 V supply; measure inside temperature drop over 30 min after repair.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Peltier (thermoelectric) coolers",
+     "learn": "Hot side must shed heat; a dead fan looks like a dead cooler."
+    }
+   ],
+   "cost": 4,
+   "where": "japan"
+  },
+  {
+   "id": "rep-auto-elec",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Starter motors and alternators",
+   "outcome": "Explain from memory: alternator rotor (field) + 3-phase stator + rectifier + regulator; starter solenoid pull-in/hold-in windings, brushes, commutator, overrunning clutch; list the bench test and expected reading for each part.",
+   "items": [
+    {
+     "type": "video",
+     "title": "Engineering Explained (YouTube) — how an alternator works / how a starter motor works",
+     "learn": "Why output rises with field current."
+    },
+    {
+     "type": "book",
+     "title": "Haynes Techbook — Automotive Electrical and Electronic Systems Manual (library/used)",
+     "learn": "Bench test procedures."
+    }
+   ]
+  },
+  {
+   "id": "rep-alternator",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Bench-test and rebuild a junk alternator",
+   "outcome": "Junk alternator (Yahoo Auctions ≈¥2,000) clamped in a vice: rotor slip-ring resistance (≈2–5 Ω), rotor-to-shaft insulation, stator continuity, rectifier diodes in diode mode, brush length vs limit; reassemble; excite the field from your 12 V supply, spin with a drill via the pulley, and light a 12 V bulb — log voltage vs drill speed.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "place",
+     "title": "Makerspace or balcony bench with a vice and borrowed drill",
+     "learn": "Eye protection; keep fingers clear of the pulley."
+    }
+   ],
+   "cost": 12,
+   "where": "japan"
+  },
+  {
+   "id": "rep-starter",
+   "track": "main",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 150,
+   "title": "Bench-test and rebuild a junk motorcycle starter",
+   "outcome": "Junk motorcycle starter (≈¥1,000) + 12 V 7 Ah sealed battery: brush length, commutator bar-to-bar and bar-to-shaft readings, clean and reassemble; free-spin test with short heavy leads through a 40 A inline fuse, motor clamped; log.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "kit",
+     "title": "12 V 7 Ah sealed lead-acid battery, 40 A inline fuse, heavy leads",
+     "learn": "Connect the fuse last; never short the battery."
+    }
+   ],
+   "cost": 20,
+   "where": "japan"
+  },
+  {
+   "id": "rep-psu",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 45,
+   "title": "Dead power supply (low-voltage side only)",
+   "outcome": "Repair a dead junk USB power bank or DC-DC module (cell voltages, BMS, connector, inductor/diode checks), or fault-find the LM317 bench supply after someone injects a fault; output verified under a 0.5 A load. Mains-side switch-mode supplies stay closed.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "SMPS danger zone: why the primary bulk capacitor stays charged",
+     "learn": "Know where the line is and stay on the safe side of it."
+    }
+   ],
+   "cost": 3
+  },
+  {
+   "id": "rep-pipe-joint",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Leaking pipe joints: make one, fix one",
+   "outcome": "On the balcony PVC rig (Engineering → civil) or two threaded fittings: assemble a threaded joint dry so it weeps; then re-make it with thread-seal tape (correct direction, 5–7 wraps) and fix a compression fitting on a flexible tap hose; both hold tap pressure 30 min with dry paper towels.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Sealing threaded vs compression vs solvent joints",
+     "learn": "Which joints can be re-made and which must be cut out."
+    }
+   ],
+   "cost": 5,
+   "where": "japan"
+  },
+  {
+   "id": "rep-meter-cal",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Check a measuring instrument against references",
+   "outcome": "Verify your multimeter against references: 3 resistors of 0.1% tolerance, a fresh LM4040/REF-type 2.5 V voltage reference (or a TL431 set to 2.495 V), and a second meter; table of readings vs reference and vs the meter's spec accuracy; replace/clean its battery and probe tips if out of spec.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    },
+    {
+     "type": "topic",
+     "title": "Reading an accuracy spec: ±(0.5% + 2 digits)",
+     "learn": "Turn the spec into an allowed error band for each reading."
+    }
+   ],
+   "cost": 3
+  },
+  {
+   "id": "rep-t3-proof",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Repair tier 3 proof",
+   "outcome": "Log entries for fridge parts, alternator, starter, power supply and pipe joints with readings and before/after photos.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Repair log entry",
+     "learn": "Symptom → hypotheses → tests with readings → fix → before/after photos → cost/time."
+    }
+   ],
+   "grants": 3
+  }
+ ]
+}

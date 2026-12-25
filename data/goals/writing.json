@@ -1,0 +1,1616 @@
+{
+ "id": "writing",
+ "name": "Creative writing and public speaking",
+ "group": "Intellectual",
+ "glyph": "✎",
+ "comparison": "Compared with people who write or present.",
+ "combine": "max",
+ "summary": "Two tracks advanced together: a writing track (Le Guin/King/Saunders/Zinsser/Pinker craft study feeding a 10-piece Substack cadence, then free-to-submit paying markets tracked on The Submission Grinder) and a speaking track built on an English Toastmasters club in Kyoto/Osaka (Pathways, Table Topics, the contest ladder as the regional contest). The tier-3 Feynman explain-test links them; total cost ≈ $140 (Toastmasters dues only, books from library/used).",
+ "tracks": [
+  {
+   "id": "writing",
+   "name": "Creative writing",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Finish one short story and give a 5-minute talk without reading it",
+     "proof": "A finished 1,500–3,000-word short story with two revision passes and one outside critique, saved as a dated PDF."
+    },
+    {
+     "tier": 2,
+     "text": "Publish 10 pieces and speak to a room of 30 people",
+     "proof": "10 distinct public URLs (Substack/Medium; ≥2 fiction, each ≥500 words) logged in the tracker.",
+     "workaround": "Self-publishing counts as 'publish' in 2027; magazine acceptances count double toward motivation, not the proof."
+    },
+    {
+     "tier": 3,
+     "text": "Explain one hard topic to a child, a layperson and an expert, and have each restate it correctly",
+     "proof": "A published three-version explainer (expert/layperson/child) whose readers each restate ≥4/5 rubric points in their own words.",
+     "workaround": "Readers can be remote (video call); for the child, a friend's or relative's child, including during the India trip."
+    },
+    {
+     "tier": 4,
+     "text": "Win a regional speaking contest or get paid for your writing",
+     "proof": "Cash payment for one accepted piece (magazine, paid essay, or contest prize) from a free-to-submit market.",
+     "workaround": "No reading fees: use The Submission Grinder to find paying, free-to-submit markets."
+    },
+    {
+     "tier": 5,
+     "text": "Publish a book with an established publisher or be paid to give keynotes",
+     "proof": "A book contract with an established (non-vanity) publisher.",
+     "workaround": "Beyond 2027 reach."
+    },
+    {
+     "tier": 6,
+     "text": "Reach a million people with your work",
+     "proof": "Cumulative documented reach ≥1,000,000 (views/readers/listeners) across platforms."
+    },
+    {
+     "tier": 7,
+     "text": "Be a communicator on the level of Sagan or Feynman",
+     "proof": "Recognised as a defining science communicator (major awards, works taught widely)."
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "name": "Public speaking",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Finish one short story and give a 5-minute talk without reading it",
+     "proof": "Video of a ≥5-minute talk (e.g. Toastmasters Ice Breaker) delivered without notes, within time, ≤3 fillers/min."
+    },
+    {
+     "tier": 2,
+     "text": "Publish 10 pieces and speak to a room of 30 people",
+     "proof": "Recording or organiser confirmation of a ≥10-minute talk to ≥30 people (meetup lightning talk, open house, area event).",
+     "workaround": "Toastmasters clubs are often 10–20 people; get the 30-person room via a Kyoto/Osaka tech meetup or university English club."
+    },
+    {
+     "tier": 3,
+     "text": "Explain one hard topic to a child, a layperson and an expert, and have each restate it correctly",
+     "proof": "Spoken explain-test: child, layperson and expert each restate ≥4/5 points of a pre-written rubric.",
+     "workaround": "If no child is available in Kyoto, run it on video with a relative's child or during the India visit."
+    },
+    {
+     "tier": 4,
+     "text": "Win a regional speaking contest or get paid for your writing",
+     "proof": "1st place in an Area-level or higher Toastmasters contest (International, Humorous, Table Topics or Evaluation; District 76 Japan).",
+     "workaround": "The Toastmasters contest ladder (club → area → division → district) is the cheapest real 'regional contest' open to an English speaker in Kansai."
+    },
+    {
+     "tier": 5,
+     "text": "Publish a book with an established publisher or be paid to give keynotes",
+     "proof": "A paid keynote (fee received) at a conference or corporate event.",
+     "workaround": "Beyond 2027 reach."
+    },
+    {
+     "tier": 6,
+     "text": "Reach a million people with your work",
+     "proof": "Talks/videos with ≥1,000,000 cumulative documented views."
+    },
+    {
+     "tier": 7,
+     "text": "Be a communicator on the level of Sagan or Feynman",
+     "proof": "Sagan/Feynman-level public communicator."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "king-{n}",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "King, On Writing: {t}",
+   "outcome": "Write a 150-word note of the 3 rules from this section you will apply, plus one 300-word practice paragraph applying one of them.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Stephen King — On Writing: {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "C.V. + What Writing Is",
+     "learn": "Writing as telepathy; King's apprenticeship through rejection slips on a nail — the volume habit you are copying."
+    },
+    {
+     "t": "Toolbox",
+     "learn": "Vocabulary as-is, grammar basics, avoid passive voice and adverbs (esp. dialogue attributions); the paragraph as the unit of rhythm."
+    },
+    {
+     "t": "On Writing (first half: read a lot, write a lot; the door-shut first draft)",
+     "learn": "Daily word quota; situation over plot; write the first draft with the door shut and fast."
+    },
+    {
+     "t": "On Writing (second half: description, dialogue, character, theme) + And Furthermore Part I: Door Shut, Door Open",
+     "learn": "Study the 'Hotel Story' draft vs. edit line by line: 2nd draft = 1st draft − 10%; copy his cut pattern."
+    }
+   ]
+  },
+  {
+   "id": "tm-find",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Find English Toastmasters clubs in Kyoto/Osaka",
+   "outcome": "List ≥2 English-language clubs in Kyoto/Osaka (Find a Club search) with meeting days; email both to visit as a guest.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Toastmasters — Find a Club (search Kyoto, Osaka; check language = English)",
+     "learn": "Meeting frequency, location, whether they compete in District 76 contests.",
+     "url": "https://www.toastmasters.org/find-a-club"
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "leguin-{n}",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Le Guin, Steering the Craft ch. {n}: {t}",
+   "outcome": "Complete the chapter's exercise as specified in the book ({learn}) and write 3 lines of self-critique against her 'Thinking it over' questions.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Ursula K. Le Guin — Steering the Craft (2015 ed.), chapter {n}: {t}",
+     "learn": "Read the chapter and the example passages aloud; then do the exercise: {learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "The Sound of Your Writing",
+     "learn": "a narrative paragraph (≤1 page) written for sound — read it aloud, revise until it scans"
+    },
+    {
+     "t": "Punctuation and Grammar",
+     "learn": "a page of narrative with no punctuation and no paragraphing, then note what you lost"
+    },
+    {
+     "t": "Sentence Length and Complex Syntax",
+     "learn": "one paragraph of only short sentences, then one half-page single sentence"
+    },
+    {
+     "t": "Repetition",
+     "learn": "a paragraph that deliberately repeats a word/phrase/structure as a device"
+    },
+    {
+     "t": "Adjective and Adverb",
+     "learn": "a paragraph of description with zero adjectives and adverbs"
+    },
+    {
+     "t": "Subject Pronoun and Verb (person and tense)",
+     "learn": "the same short scene in past and in present tense; note which shifts in time work"
+    },
+    {
+     "t": "Point of View and Voice",
+     "learn": "one 200–350-word scene with several characters told from each POV option she lists"
+    },
+    {
+     "t": "Changing Point of View",
+     "learn": "the same scene with a deliberate, controlled POV shift mid-scene"
+    },
+    {
+     "t": "Indirect Narration, or What Tells",
+     "learn": "a scene told almost entirely through dialogue or implication, exposition smuggled in"
+    },
+    {
+     "t": "Crowding and Leaping",
+     "learn": "cut an earlier 400–1000-word exercise by half without losing its core"
+    }
+   ]
+  },
+  {
+   "id": "tm-guest-{n}",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "Guest visit {n}: Toastmasters meeting",
+   "outcome": "Attend; volunteer for one Table Topics question; write 5 observations (best speaker's techniques, evaluation format).",
+   "items": [
+    {
+     "type": "place",
+     "title": "English Toastmasters club meeting (Kyoto/Osaka)",
+     "learn": "How a meeting runs: prepared speeches, Table Topics, evaluations, timer lights."
+    }
+   ],
+   "repeat": 2,
+   "where": "japan"
+  },
+  {
+   "id": "story1-plan",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Short story #1: premise, character, ending",
+   "outcome": "One page: protagonist wants X, obstacle Y, final image Z; a 10-beat outline for a 1,500–3,000-word story.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Saunders' 'what does the reader want next?' + King's 'situation first'",
+     "learn": "Pick a situation from your own life (Kyoto, Uttarakhand, engineering) and a character who must choose."
+    }
+   ]
+  },
+  {
+   "id": "tm-join",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Join a club + open Pathways",
+   "outcome": "Membership paid (≈$20 new-member fee + ≈$60 six-month dues); Pathways path chosen (e.g. Presentation Mastery) and Level 1 opened in Base Camp.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Toastmasters Pathways (Base Camp)",
+     "learn": "Choose a path; read the Level 1 project list and speech time limits. (Program details may have changed — follow what Base Camp shows.)"
+    }
+   ],
+   "cost": 80,
+   "where": "japan"
+  },
+  {
+   "id": "story1-draft-{n}",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Short story #1: door-shut draft, part {n}/3",
+   "outcome": "Add ≥ 800 new words to the draft without rereading earlier parts.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Timed drafting sprint (2 × 18 min)",
+     "learn": "Fast, no editing; leave [TK] for facts. King's quota mindset."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "icebreaker-write",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Ice Breaker: write and outline (4–6 min)",
+   "outcome": "Full script, then reduced to a 5-keyword card; story structure with one vivid personal story.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Pathways Level 1 — Ice Breaker",
+     "learn": "Opening hook, 3 sections, closing callback; ~130 words/min → ~650 words."
+    }
+   ]
+  },
+  {
+   "id": "story1-rev-{n}",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Short story #1: revision pass {n}/2",
+   "outcome": "Pass 1: structure (every scene earns its place, ending lands). Pass 2: line edit to −10% length (King's formula); word count logged before/after.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "King's 2nd draft = 1st − 10%; Le Guin ch. 10 crowding/leaping",
+     "learn": "Cut adverbs, attributions, throat-clearing openings; read aloud once."
+    }
+   ],
+   "repeat": 2
+  },
+  {
+   "id": "record-{n}",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Recorded rehearsal {n}: no notes",
+   "outcome": "Phone-record a full no-notes run; log time, filler count per minute and 2 fixes. Pass when run is within 4–6 min with ≤3 fillers/min.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Phone video + filler tally",
+     "learn": "Watch once with sound off (body language), once audio only (fillers, pace)."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "story1-critique",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Short story #1: get one outside critique",
+   "outcome": "Post to a free critique community (e.g. r/DestructiveReaders or Critique Circle) or give to a reader; receive ≥1 critique and log the 3 most-repeated issues.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Critique Circle / r/DestructiveReaders (search; both require critiquing others first)",
+     "learn": "Give one critique to earn one; separate taste from craft notes."
+    }
+   ]
+  },
+  {
+   "id": "tm-meet-{n}",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "Club meeting: {t}",
+   "outcome": "Perform the role; get written feedback or note the evaluator's 2 main points.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Toastmasters meeting",
+     "learn": "{learn}"
+    }
+   ],
+   "where": "japan",
+   "each": [
+    {
+     "t": "Timer + Table Topics attempt",
+     "learn": "Feel the 1–2 min impromptu limit; observe speech structure under time."
+    },
+    {
+     "t": "Ah-Counter",
+     "learn": "Hear filler patterns in others to notice your own."
+    }
+   ]
+  },
+  {
+   "id": "w-ms1",
+   "track": "writing",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: finished short story #1",
+   "outcome": "Final story 1,500–3,000 words, two revision passes, critique notes addressed, saved as a dated PDF. Pass = complete arc with a resolved ending and a reader can summarise it in 2 sentences.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 1 proof (writing half)",
+     "learn": "Finished, not perfect."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "icebreaker-deliver",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Deliver the Ice Breaker at club",
+   "outcome": "Delivered 4–6 min, no notes; evaluator form collected; video recorded.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Toastmasters meeting",
+     "learn": "Apply rehearsal fixes; note the evaluator's commend/recommend points."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "s-ms1",
+   "track": "speaking",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: 5-minute talk without reading",
+   "outcome": "Video shows a ≥5-minute talk (Ice Breaker or equivalent) delivered without notes or reading, within time, ≤3 fillers/min. Pass/fail on the recording.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 1 proof (speaking half)",
+     "learn": "Together with the finished story, tier 1 is complete."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "substack-setup",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Set up the publication + tracker",
+   "outcome": "Free Substack live with About page and 1-line promise; a spreadsheet tracker (piece, date, words, URL, views) created.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Substack (free)",
+     "learn": "Publication name, about page, welcome email; cross-post option to Medium.",
+     "url": "https://substack.com"
+    }
+   ]
+  },
+  {
+   "id": "l1-{n}",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Pathways Level 1 project: {t}",
+   "outcome": "{learn} Delivered at club within time, no notes, evaluator form collected.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Pathways Level 1 — {t}",
+     "learn": "Write → 2 recorded rehearsals → deliver; apply last evaluator's top recommendation."
+    }
+   ],
+   "where": "japan",
+   "each": [
+    {
+     "t": "Writing a Speech with Purpose",
+     "learn": "5–7 min speech with one stated purpose sentence and audience takeaway."
+    },
+    {
+     "t": "Introduction to Vocal Variety and Body Language",
+     "learn": "Deliberate pitch/pace/pause changes marked in the script; purposeful stage movement."
+    },
+    {
+     "t": "Evaluation and Feedback",
+     "learn": "Give a speech, then later evaluate another member's speech using commend–recommend–commend."
+    },
+    {
+     "t": "Researching and Presenting",
+     "learn": "Research-based speech citing ≥3 sources aloud, 5–7 min."
+    }
+   ]
+  },
+  {
+   "id": "zinsser-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Zinsser, On Writing Well: {t}",
+   "outcome": "Apply the chapter rules to a 300-word paragraph of an old piece; show before/after with ≥15% clutter removed.",
+   "items": [
+    {
+     "type": "book",
+     "title": "William Zinsser — On Writing Well: {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "ch. 1–3 (The Transaction, Simplicity, Clutter)",
+     "learn": "Every word must do work; bracket-the-unneeded-words method."
+    },
+    {
+     "t": "ch. 4–7 (Style, The Audience, Words, Usage)",
+     "learn": "Write for yourself as reader; prefer short Anglo-Saxon words; kill jargon."
+    },
+    {
+     "t": "ch. 8–10 (Unity, The Lead and the Ending, Bits & Pieces)",
+     "learn": "Unity of pronoun/tense/mood; the lead must hook in sentence one; stop when you're done."
+    },
+    {
+     "t": "ch. 11–14 (Nonfiction as Literature, Interview, Travel, Memoir)",
+     "learn": "Interview technique and quote handling; travel = find the specific; memoir = narrow the frame."
+    },
+    {
+     "t": "ch. 15–19 (Science, Business, Sports, Arts, Humor)",
+     "learn": "Science writing as a step-by-step linear sequence; humor as serious intent."
+    },
+    {
+     "t": "ch. 20–25 (Voice, Enjoyment/Fear, Tyranny of the Final Product, Decisions)",
+     "learn": "His annotated decisions on his own essay: copy his revision checklist."
+    }
+   ]
+  },
+  {
+   "id": "tt-{n}",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Table Topics drill set {n}",
+   "outcome": "Answer 5 random prompts aloud, 1–2 min each, recorded; each answer has a point, an example and a close (PREP). Pass when ≥4/5 hit 1–2 min with structure.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Random prompts (any Table Topics question list or a random-question app)",
+     "learn": "PREP: Point–Reason–Example–Point; start with a 1-sentence answer, never 'um, well'."
+    }
+   ],
+   "repeat": 6
+  },
+  {
+   "id": "pub1-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #1 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Why I'm learning everything at once (the polymath year, honestly)",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #1, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "tm-role-{n}",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "Club meeting: {t}",
+   "outcome": "Perform the role; log one technique observed in another speaker.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Toastmasters meeting",
+     "learn": "{learn}"
+    }
+   ],
+   "where": "japan",
+   "each": [
+    {
+     "t": "Speech Evaluator",
+     "learn": "2–3 min structured evaluation; specific, actionable, kind."
+    },
+    {
+     "t": "Table Topics Master",
+     "learn": "Designing questions trains question-framing."
+    },
+    {
+     "t": "Grammarian",
+     "learn": "Word of the day; spotting vivid vs. flat phrasing."
+    },
+    {
+     "t": "Toastmaster of the Evening",
+     "learn": "Running a room: transitions, introductions, energy."
+    },
+    {
+     "t": "General Evaluator",
+     "learn": "Evaluating the whole meeting; seeing the room from the front."
+    },
+    {
+     "t": "Table Topics speaker + Speech Evaluator",
+     "learn": "Impromptu plus evaluation in one meeting."
+    }
+   ]
+  },
+  {
+   "id": "pub2-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #2 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "A Kyoto place essay — Zinsser ch. 13 travel-article rules",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #2, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "room30-find",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Find a 30-person room",
+   "outcome": "Booked a 10–15 min slot in front of ≥30 people: e.g. a Kyoto/Osaka tech meetup lightning talk, a university English club, a club open house or an area event. Date confirmed in writing.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Meetup / connpass event listings for Kyoto & Osaka (English or bilingual tech meetups)",
+     "learn": "Pitch a talk from your CS/AI work or the polymath year; organisers want speakers."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "pinker-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Pinker, The Sense of Style ch. {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "Steven Pinker — The Sense of Style, ch. {n}: {t}",
+     "learn": "Extract the chapter's 3–5 key diagnostics into your revision checklist."
+    }
+   ],
+   "each": [
+    {
+     "t": "Good Writing",
+     "learn": "Reverse-engineer one paragraph you admire (from Saunders/Zinsser) sentence by sentence; list 5 moves."
+    },
+    {
+     "t": "A Window onto the World",
+     "learn": "Rewrite a 200-word technical passage of yours into classic style (writer shows reader something; no metadiscourse, no hedging)."
+    },
+    {
+     "t": "The Curse of Knowledge",
+     "learn": "Have a non-expert read one of your drafts and mark every place they stalled; fix all; list 5 'zombie nouns' you converted to verbs."
+    },
+    {
+     "t": "The Web, the Tree, and the String",
+     "learn": "Diagram 3 of your own long sentences as trees; fix any garden paths and end-weight problems."
+    },
+    {
+     "t": "Arcs of Coherence",
+     "learn": "Mark topic/theme and connectives through a full essay of yours; fix ≥3 coherence breaks."
+    },
+    {
+     "t": "Telling Right from Wrong",
+     "learn": "Make a 10-item personal usage cheat sheet (which 'rules' are myths, which matter)."
+    }
+   ]
+  },
+  {
+   "id": "room30-prep-{n}",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "30-room talk prep {n}/3",
+   "outcome": "{t}",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Talk build (slides minimal, story-led)",
+     "learn": "One idea; open with a story; 3 sections; memorable close."
+    }
+   ],
+   "each": [
+    {
+     "t": "Outline + slides (≤10 slides, mostly images); full talk drafted."
+    },
+    {
+     "t": "Two recorded full run-throughs; cut to fit 90% of the slot."
+    },
+    {
+     "t": "Final run-through in front of 1–2 people or the club; incorporate feedback."
+    }
+   ]
+  },
+  {
+   "id": "pub3-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #3 (flash fiction): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Expand the best Reedsy-prompt flash rep into a finished 1,000-word story",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–2,500-word story draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #3, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "room30-deliver",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Deliver the 30-person talk",
+   "outcome": "Delivered to ≥30 attendees (headcount noted or photo); recording or organiser confirmation saved.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Meetup / event venue (Kyoto or Osaka)",
+     "learn": "Eye contact by sections of the room; handle Q&A by repeating the question."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "pub4-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #4 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "An explainer from your CS/AI work in classic style (Pinker ch. 2)",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #4, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "s-ms2",
+   "track": "speaking",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: spoke to a room of 30",
+   "outcome": "Evidence of a ≥10-min talk to ≥30 people plus Pathways Level 1 complete. Pass/fail.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 2 proof (speaking half)",
+     "learn": "Combine with 10 published pieces for tier 2 overall."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "saunders-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Saunders, A Swim in a Pond in the Rain: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "George Saunders — A Swim in a Pond in the Rain: {t}",
+     "learn": "Read the story first, then his essay; note where your attention rose and fell."
+    }
+   ],
+   "each": [
+    {
+     "t": "'In the Cart' (Chekhov), one page at a time",
+     "learn": "Do his page-by-page exercise: after each page write what you now know and expect; compare with his notes."
+    },
+    {
+     "t": "'The Singers' (Turgenev)",
+     "learn": "List every digression and what it does for the escalation; 150-word note on pattern-and-variation."
+    },
+    {
+     "t": "'The Darling' (Chekhov)",
+     "learn": "Do the structure exercise: map the repeating pattern of Olenka's attachments and the variation each time."
+    },
+    {
+     "t": "'Master and Man' (Tolstoy) — part 1",
+     "learn": "Track how Tolstoy makes Vasili's choices feel inevitable; note 3 'telling' details."
+    },
+    {
+     "t": "'Master and Man' (Tolstoy) — part 2 + Afterthought (the kernel exercise)",
+     "learn": "Do the kernel exercise from the book; write the 1-sentence kernel of your story #1."
+    },
+    {
+     "t": "'The Nose' (Gogol)",
+     "learn": "Write 300 words in a deliberately 'wrong' narrative voice; note what makes voice credible."
+    },
+    {
+     "t": "'Gooseberries' (Chekhov)",
+     "learn": "Identify how the frame story undercuts the sermon; 150-word note on resisting moralising."
+    },
+    {
+     "t": "'Alyosha the Pot' (Tolstoy) + the cutting exercise",
+     "learn": "Do the book's cutting exercise: reduce a 200-word passage of yours to 100 and then 50 words."
+    }
+   ]
+  },
+  {
+   "id": "pub5-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #5 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Memoir piece — Zinsser ch. 14: one specific episode, not a life",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #5, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "pub6-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #6 (short story): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Second short story (1,500–2,500 words) built from a Saunders lesson",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–2,500-word story draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #6, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "flash-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Flash rep #{n}: Reedsy weekly prompt",
+   "outcome": "A complete 500–1,000-word flash story drafted and lightly revised in the session; best ones become published pieces or contest entries (Reedsy contest is free to enter).",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Reedsy Prompts — weekly creative writing prompts",
+     "learn": "Pick one prompt; beginning, turn, end; final line rewritten twice.",
+     "url": "https://blog.reedsy.com/creative-writing-prompts/"
+    }
+   ],
+   "repeat": 8
+  },
+  {
+   "id": "pub7-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #7 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "A 'what I learned this quarter' essay with one surprising number",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #7, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "pub8-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #8 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Interview profile — Zinsser ch. 12: interview one person (club member, colleague)",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #8, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "pub9-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #9 (essay): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Uttarakhand / Himalaya essay, or a science essay (Zinsser ch. 15)",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–1,800-word essay draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #9, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "pub10-{n}",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Published piece #10 (flash fiction): {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Flash piece ≤1,000 words, written to the Flash Fiction Online guidelines",
+     "learn": "Apply this month's craft reading; publish on Substack (free) and cross-post to Medium."
+    }
+   ],
+   "each": [
+    {
+     "t": "outline + door-shut draft",
+     "learn": "A complete 1,000–2,500-word story draft exists, with a one-sentence point written at the top."
+    },
+    {
+     "t": "revise (structure, then −10%)",
+     "learn": "Lead rewritten 3 ways and best kept; Pinker classic-style check; length cut ≥10%; read aloud once."
+    },
+    {
+     "t": "polish + publish",
+     "learn": "Live public URL for piece #10, logged in the publishing tracker with date and word count."
+    }
+   ]
+  },
+  {
+   "id": "w-ms2",
+   "track": "writing",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: 10 published pieces",
+   "outcome": "Tracker shows 10 distinct public URLs (≥2 fiction), each ≥500 words and revised at least once. Pass/fail.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 2 proof (writing half)",
+     "learn": "Count only finished, publicly accessible pieces."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "feyn-w-topic",
+   "track": "writing",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Three-audience explainer: choose topic + rubric",
+   "outcome": "Pick one hard topic you genuinely know (e.g. entropy, backpropagation, eigenvectors); write a 5-point 'must restate' rubric that all three versions must convey.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Feynman technique",
+     "learn": "Find the gaps in your own understanding by explaining simply; fix gaps from source material first."
+    }
+   ]
+  },
+  {
+   "id": "feyn-s-plan",
+   "track": "speaking",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Explain-test: recruit three listeners + rubric",
+   "outcome": "Three listeners confirmed: a child ~10–12 (friend's or colleague's child, or a relative during the India trip), a layperson, and an expert (colleague/online forum member who knows the topic). Same 5-point rubric as the written explainer.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Feynman technique — explain-test protocol",
+     "learn": "Restatement must be in their words, before seeing the rubric; score each point 0/1."
+    }
+   ]
+  },
+  {
+   "id": "feyn-w-{n}",
+   "track": "writing",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Three-audience explainer: {t} version",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Pinker ch. 3 (curse of knowledge) applied",
+     "learn": "Same 5 rubric points, different vocabulary and examples per audience."
+    }
+   ],
+   "each": [
+    {
+     "t": "expert",
+     "learn": "800–1,200 words, correct notation, one worked example; checked against a textbook."
+    },
+    {
+     "t": "layperson",
+     "learn": "800–1,000 words, zero jargon, one everyday analogy, every rubric point present."
+    },
+    {
+     "t": "child (10–12 y.o.)",
+     "learn": "≤400 words, concrete story or game, sentence length ≤15 words on average (check with a readability tool)."
+    }
+   ]
+  },
+  {
+   "id": "feyn-s-rehearse-{n}",
+   "track": "speaking",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Explain-test rehearsal: {t}",
+   "outcome": "Recorded 5–8-min spoken version for this audience; self-score against rubric; one friend restates as dry run.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Spoken explainer, audience-tuned",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "child",
+     "learn": "Props, a game or a story; check understanding with questions every minute."
+    },
+    {
+     "t": "layperson",
+     "learn": "One analogy, no jargon, a concrete payoff."
+    },
+    {
+     "t": "expert",
+     "learn": "Precise terms, the non-obvious insight, invite them to find errors."
+    }
+   ]
+  },
+  {
+   "id": "feyn-w-publish",
+   "track": "writing",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Publish the three-version explainer",
+   "outcome": "Post as one Substack piece with the three versions; send to the readers used in the speaking test.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Substack",
+     "learn": "Ask readers to restate in their own words before seeing the rubric."
+    }
+   ]
+  },
+  {
+   "id": "feyn-s-run-{n}",
+   "track": "speaking",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Explain-test session: {t}",
+   "outcome": "Explain (≤10 min), then ask them to restate. Pass = ≥4/5 rubric points restated correctly; record score.",
+   "items": [
+    {
+     "type": "place",
+     "title": "In person or video call",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "child",
+     "learn": "Ask: 'Can you teach it back to me?'"
+    },
+    {
+     "t": "layperson",
+     "learn": "Ask them to explain it as if to a friend."
+    },
+    {
+     "t": "expert",
+     "learn": "Ask for a restatement plus any correction."
+    }
+   ]
+  },
+  {
+   "id": "w-ms3",
+   "track": "writing",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: written explainer restated by all three readers",
+   "outcome": "A child, a layperson and an expert each read their version and restate ≥4/5 rubric points in their own words. Pass/fail.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 3 proof (writing track)",
+     "learn": "Same rubric as the spoken test."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "s-ms3",
+   "track": "speaking",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: child, layperson and expert each restate it",
+   "outcome": "All three restatements score ≥4/5 on the pre-written rubric (repeat a failed session after revising). Pass/fail.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 3 proof",
+     "learn": "This proof covers both tracks: spoken test passed + written three-version explainer published."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "markets-1",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Paying-market research: shortlist",
+   "outcome": "Using The Submission Grinder (free), list 10 free-to-submit paying markets matching your genres with word limits, response times and simultaneous-submission policies (e.g. Clarkesworld, Strange Horizons, Flash Fiction Online, Reedsy weekly contest).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "The Submission Grinder",
+     "learn": "Filter: pays, no reading fee, your genre/length; note acceptance rates.",
+     "url": "https://thegrinder.diabolicalplots.com"
+    },
+    {
+     "type": "article",
+     "title": "Clarkesworld submission guidelines",
+     "learn": "Read format/length rules exactly; standard manuscript format.",
+     "url": "https://clarkesworldmagazine.com/submissions/"
+    }
+   ]
+  },
+  {
+   "id": "contest-rules",
+   "track": "speaking",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Contest path: rules and calendar",
+   "outcome": "Read the current Toastmasters speech contest rulebook; list your club's contest dates and the area → division → District 76 dates (International Speech usually Feb–May; Humorous/Table Topics/Evaluation usually autumn — confirm locally). Eligibility checklist done (member in good standing; International requires ≥6 completed projects/speeches — verify current rule).",
+   "items": [
+    {
+     "type": "article",
+     "title": "Toastmasters Speech Contest Rulebook (current year)",
+     "learn": "Eligibility, time limits (5–7 min International), originality, disqualification rules."
+    }
+   ]
+  },
+  {
+   "id": "markets-2",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Read the markets: 2 recent issues",
+   "outcome": "Read ≥4 recently published stories from your top 3 markets; 1 paragraph each on what the editors buy.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Recent issues of Flash Fiction Online / Strange Horizons / Clarkesworld (free online)",
+     "learn": "Length, opening speed, how quickly the speculative/strange element arrives."
+    }
+   ]
+  },
+  {
+   "id": "tm-renew",
+   "track": "speaking",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Renew Toastmasters membership (6 months)",
+   "outcome": "Dues paid for the next period; Pathways Level 2 projects scheduled.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Toastmasters dues renewal",
+     "learn": "Renewal periods start Apr 1 / Oct 1; keep good standing for contest eligibility."
+    }
+   ],
+   "cost": 60,
+   "months": [
+    3,
+    4,
+    9,
+    10
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "paystory{n}-draft",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Market story #{n}: draft",
+   "outcome": "Complete draft written to one named market's length limit.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Door-shut draft to a target market",
+     "learn": "Choose market first, then write to its brief."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "contest-speech-{n}",
+   "track": "speaking",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Contest speech: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Contest speech craft",
+     "learn": "One message, one signature story, a callback close; every line earns laughs or meaning."
+    }
+   ],
+   "each": [
+    {
+     "t": "theme + story mining",
+     "learn": "10 candidate personal stories listed; pick the one with the clearest change; 1-sentence message."
+    },
+    {
+     "t": "full draft (5–7 min)",
+     "learn": "Script ≈ 800 words with marked pauses and vocal shifts."
+    },
+    {
+     "t": "cut + punch up",
+     "learn": "Cut 15%; add 3 laugh lines or vivid images; memorable first and last lines."
+    },
+    {
+     "t": "recorded run 1",
+     "learn": "Two full no-notes runs timed 5:30–6:30; log fillers and 3 fixes."
+    },
+    {
+     "t": "recorded run 2 with gestures/staging",
+     "learn": "Mapped stage positions per section; one run watched on mute."
+    },
+    {
+     "t": "club test run + feedback",
+     "learn": "Deliver at club as a project; collect ≥3 written evaluations; apply top 2."
+    }
+   ]
+  },
+  {
+   "id": "paystory{n}-rev",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Market story #{n}: revise + critique swap",
+   "outcome": "Two revision passes and ≥1 external critique applied; final manuscript in standard format.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Revision checklist (King −10%, Pinker, Saunders kernel)",
+     "learn": "Opening paragraph must contain character, place and tension."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "tt-adv-{n}",
+   "track": "speaking",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Table Topics contest drill {n}",
+   "outcome": "5 prompts, 1:00–2:00 each, recorded; ≥4/5 with a story and a clear close; also usable for the autumn Table Topics contest.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Impromptu story bank",
+     "learn": "Map each prompt to one of 10 rehearsed personal stories within 5 seconds."
+    }
+   ],
+   "repeat": 4
+  },
+  {
+   "id": "paystory{n}-submit",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 30,
+   "title": "Market story #{n}: submit",
+   "outcome": "Submitted to the top market on your list; logged in The Submission Grinder with date.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "The Submission Grinder tracker",
+     "learn": "Log submission; on rejection resubmit within 48 h to the next market.",
+     "url": "https://thegrinder.diabolicalplots.com"
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "contest-{n}",
+   "track": "speaking",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Contest: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "place",
+     "title": "Toastmasters {t} (Kyoto/Osaka area)",
+     "learn": "Arrive early, test stage; brief the timer; compete within 5:00–7:30."
+    }
+   ],
+   "months": [
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "where": "japan",
+   "each": [
+    {
+     "t": "club contest",
+     "learn": "Compete; top 1–2 advance to area. Pass = advance."
+    },
+    {
+     "t": "area contest",
+     "learn": "Compete with judges' feedback in mind. Win = tier 4 proof."
+    },
+    {
+     "t": "division contest",
+     "learn": "If you advance: compete; any placing logged."
+    }
+   ]
+  },
+  {
+   "id": "essay-pitch-{n}",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Paid nonfiction pitch #{n}",
+   "outcome": "A 150–250-word pitch sent to a paying outlet that accepts freelance pitches (tech/science/Japan-life), or a finished essay submitted to a paid essay contest; logged.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Pitch structure: hook, why now, why you, proposed length",
+     "learn": "Use your best published Substack pieces as clips."
+    }
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "s-ms4",
+   "track": "speaking",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: win a regional speaking contest",
+   "outcome": "1st place at an Area-level (or higher) Toastmasters contest — International, Humorous, Table Topics or Evaluation — certificate or official result as evidence. Pass/fail.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 4 proof (speaking half)",
+     "learn": "Either this or paid writing reaches tier 4."
+    }
+   ],
+   "grants": 4
+  },
+  {
+   "id": "resubmit-{n}",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Submission round {n}: resubmit rejections + new flash",
+   "outcome": "All rejected pieces resubmitted to the next market; one new flash piece submitted to the Reedsy weekly contest. Tracker updated (target: ≥20 submissions in 2027).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "The Submission Grinder",
+     "learn": "Rejection count is the progress metric; read any personal feedback twice.",
+     "url": "https://thegrinder.diabolicalplots.com"
+    }
+   ],
+   "repeat": 4
+  },
+  {
+   "id": "w-ms4",
+   "track": "writing",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone: paid for your writing",
+   "outcome": "One acceptance with payment (any amount, contest prize included) received. Pass/fail on payment confirmation.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Tier 4 proof (writing half)",
+     "learn": "Any market paying cash counts; exposure-only does not."
+    }
+   ],
+   "grants": 4
+  }
+ ]
+}

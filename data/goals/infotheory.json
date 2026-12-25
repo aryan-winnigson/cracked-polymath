@@ -1,0 +1,670 @@
+{
+ "id": "infotheory",
+ "name": "Information theory",
+ "group": "Intellectual",
+ "glyph": "H",
+ "comparison": "Compared with people who have studied it.",
+ "combine": "max",
+ "summary": "Work through MacKay's free book and Cambridge lectures to hand-calculation fluency (tier 1). Then build working Huffman and arithmetic coders in Python and write outlines of the coding theorems from memory (tier 2). Tier 3 is the problems in Cover & Thomas ch. 2–8 from a library or used copy, with a log of attempts and a sealed random exam. An LDPC decoder written from MacKay & Neal is the backlog path to tier 4.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Information theory",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Calculate entropy, KL divergence and mutual information by hand",
+     "proof": "20 unseen hand calculations (H, joint/conditional H, D(p‖q), I(X;Y) from joint tables, binary entropy values) in 60 min with a basic calculator; ≥18 correct vs worked answers (MacKay ch. 2/8 solutions, Cover & Thomas ch. 2)."
+    },
+    {
+     "tier": 2,
+     "text": "Outline the source and channel coding theorems, and code a Huffman and an arithmetic coder",
+     "proof": "(a) Blank-page outline of both theorems (statement, typical-set proof sketch, converse idea) checked against MacKay ch. 4 & 10; (b) public GitHub repo with Python Huffman + arithmetic coders that losslessly round-trip all Canterbury Corpus files, with compressed size within 2% of the order-0 empirical entropy bound (arithmetic) and tests in CI."
+    },
+    {
+     "tier": 3,
+     "text": "Solve most problems in Cover and Thomas, chapters 1 to 8",
+     "proof": "Log of Cover & Thomas (2nd ed.) ch. 2–8 problems: ≥60% of problems attempted per chapter, ≥75% of attempts correct by the solutions manual, plus a sealed 3-hour exam of 8 random problems from ch. 2–8 with ≥5 correct.",
+     "workaround": "No course to enrol in: a randomly sampled, sealed, timed problem set from the book stands in for a graduate exam and is hard to game."
+    },
+    {
+     "tier": 4,
+     "text": "Implement a modern error-correcting decoder from a paper",
+     "proof": "Public repo: LDPC belief-propagation decoder (Gallager 1962 / MacKay & Neal 1996) or polar successive-cancellation decoder (Arıkan 2009) whose BER-vs-Eb/N0 curve on AWGN matches a figure in the source paper within ~0.2 dB."
+    },
+    {
+     "tier": 5,
+     "text": "Publish at ISIT, the field's main conference",
+     "proof": "Accepted paper at IEEE ISIT."
+    },
+    {
+     "tier": 6,
+     "text": "Write widely cited papers in IEEE Transactions on Information Theory",
+     "proof": "Multiple IEEE Trans. IT papers with ≥100 citations each."
+    },
+    {
+     "tier": 7,
+     "text": "Invent codes used worldwide, such as polar codes",
+     "proof": "A code you invented adopted in a global standard."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "it-mk-1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "MacKay ch. 1: the noisy channel, repetition and Hamming codes",
+   "outcome": "Do MacKay exercises 1.2, 1.3, 1.5–1.7 (solutions at chapter end); all correct; compute the bit-error rate of R3 at f = 0.1 by hand (≈0.028).",
+   "items": [
+    {
+     "type": "book",
+     "title": "MacKay — Information Theory, Inference, and Learning Algorithms (free PDF), ch. 1",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Rate vs error trade-off; (7,4) Hamming code syndrome decoding; why Shannon says we can do better than R3."
+    },
+    {
+     "type": "video",
+     "title": "David MacKay — Information Theory, Pattern Recognition and Neural Networks, lecture 1 (Cambridge, 2012, YouTube)",
+     "learn": "The question the whole course answers: reliable communication over an unreliable channel."
+    }
+   ]
+  },
+  {
+   "id": "it-mk-2",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "MacKay ch. 2: probability, entropy and inference",
+   "outcome": "Exercises 2.4–2.8, 2.14, 2.16 (log-sum / Jensen), 2.25–2.28; ≥80% correct vs book solutions.",
+   "items": [
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 2",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Shannon information content h(x) = log2 1/p(x); entropy as average; Jensen's inequality; why H ≤ log|A|."
+    },
+    {
+     "type": "video",
+     "title": "MacKay lecture 2 (YouTube)",
+     "learn": "Inference with Bayes; weighing problem intro."
+    }
+   ]
+  },
+  {
+   "id": "it-ent",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Hand drill: entropy, joint and conditional entropy",
+   "outcome": "From 4 joint tables (2×2, 2×3, 3×3, the MacKay ch. 8 example), compute H(X), H(Y), H(X,Y), H(X|Y), H(Y|X) by hand; verify the chain rule numerically; all correct (check with a 10-line Python script afterwards).",
+   "items": [
+    {
+     "type": "book",
+     "title": "Cover & Thomas, Elements of Information Theory (2nd ed.) ch. 2.1–2.2 (library/used copy)",
+     "learn": "Definitions and chain rule H(X,Y) = H(X) + H(Y|X)."
+    },
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 8 (Dependent random variables)",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Venn-diagram picture of H, I and its limits (3 variables)."
+    }
+   ]
+  },
+  {
+   "id": "it-kl",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Hand drill: KL divergence and mutual information",
+   "outcome": "Compute D(p‖q) and D(q‖p) for 3 pairs (show asymmetry), I(X;Y) = H(X) − H(X|Y) for the 4 tables, and the BSC(0.1) capacity 1 − H2(0.1) ≈ 0.531; all correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Cover & Thomas ch. 2.3–2.6",
+     "learn": "Relative entropy, mutual information as D(p(x,y)‖p(x)p(y)); Gibbs' inequality D ≥ 0."
+    },
+    {
+     "type": "problem",
+     "title": "Cover & Thomas ch. 2 problems 2.1, 2.2, 2.4, 2.6, 2.12",
+     "learn": "Classic short calculations (coin flips, functions of RVs, example joint distribution)."
+    }
+   ]
+  },
+  {
+   "id": "it-binent",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Binary entropy and the weighing problem",
+   "outcome": "Plot H2(p) in Python; by hand give H2(0.1), H2(0.25), H2(0.5) to 2 dp; solve MacKay's 12-balls weighing puzzle (exercise 4.1) with an information-theoretic argument (each weighing ≤ log2 3 bits).",
+   "items": [
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 4.1 (the weighing problem)",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Choose experiments that maximise expected information — outcomes as equiprobable as possible."
+    }
+   ]
+  },
+  {
+   "id": "it-xent",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Cross-entropy and KL in machine learning",
+   "outcome": "Show on paper that cross-entropy H(p,q) = H(p) + D(p‖q); compute it for a 3-class softmax example; explain in 3 sentences why minimising log-loss = minimising KL to the data distribution. All checks pass in a 10-line numpy script.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Chris Olah — 'Visual Information Theory' (colah.github.io)",
+     "learn": "Code-length picture of entropy, cross-entropy and KL; why KL is asymmetric."
+    },
+    {
+     "type": "tool",
+     "title": "numpy",
+     "learn": "Numerical check of the identity."
+    }
+   ]
+  },
+  {
+   "id": "it-mk-8a",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "MacKay ch. 8: dependent random variables",
+   "outcome": "Exercises 8.1–8.3, 8.6, 8.8 (solutions in chapter); ≥80% correct; draw the H/I Venn diagram and state where it misleads for 3 variables.",
+   "items": [
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 8",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Joint entropy, conditional entropy, mutual information, data-processing inequality."
+    }
+   ]
+  },
+  {
+   "id": "it-t1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 60,
+   "title": "Milestone T1: 20 hand calculations in 60 min",
+   "outcome": "20 unseen calculations (prepared in advance from MacKay ch. 2/8 exercises and C&T ch. 2 problems, sealed) in 60 min, calculator only; ≥18 correct → tier 1.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Sealed self-assembled sheet: MacKay ch. 2 & 8 exercises + C&T ch. 2 problems",
+     "learn": "Proof of tier 1."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "it-mk-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "MacKay ch. {t}",
+   "outcome": "Do the listed exercises; ≥80% correct vs the book's solutions; write the chapter's main theorem in one sentence from memory.",
+   "items": [
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. {t} (free PDF)",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "{learn}"
+    },
+    {
+     "type": "video",
+     "title": "MacKay Cambridge lectures (YouTube) covering this chapter",
+     "learn": "Hear the argument once at speed before working exercises."
+    }
+   ],
+   "each": [
+    {
+     "t": "4: The source coding theorem",
+     "id": "it-mk-4",
+     "learn": "Typical sets; raw bit content; H as the compressibility limit (statement + proof sketch). Exercises 4.1, 4.6, 4.9, 4.10."
+    },
+    {
+     "t": "5: Symbol codes",
+     "id": "it-mk-5",
+     "learn": "Prefix codes, Kraft inequality, Huffman optimality; L ∈ [H, H+1). Exercises 5.8, 5.16, 5.19, 5.22."
+    },
+    {
+     "t": "6: Stream codes (arithmetic coding, Lempel–Ziv)",
+     "id": "it-mk-6",
+     "learn": "Arithmetic coding as interval subdivision; adaptive models (Laplace / KT estimator); LZ idea. Exercises 6.2, 6.3, 6.7."
+    },
+    {
+     "t": "3: More about inference",
+     "id": "it-mk-3",
+     "learn": "Bayesian model comparison, Occam factor; the bent-coin problem as the model for adaptive coding later. Exercises 3.3, 3.10, 3.12."
+    },
+    {
+     "t": "9: Communication over a noisy channel",
+     "id": "it-mk-9",
+     "learn": "Channel matrix, capacity as max I(X;Y); BSC, BEC, Z-channel capacities. Exercises 9.7, 9.10, 9.14, 9.17."
+    },
+    {
+     "t": "10: The noisy-channel coding theorem",
+     "id": "it-mk-10",
+     "learn": "Jointly typical decoding; random codes achieve rates < C; converse via Fano. Write the 3-part proof skeleton."
+    },
+    {
+     "t": "11: Error-correcting codes and real channels",
+     "id": "it-mk-11",
+     "learn": "Gaussian channel capacity ½log(1+SNR); Eb/N0; what 'Shannon limit' means on a BER plot (needed for tier 4)."
+    }
+   ]
+  },
+  {
+   "id": "it-huff-1",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Huffman coder in Python: build the code",
+   "outcome": "Implement frequency counting + heap-based Huffman tree + canonical codes in ≤150 lines; unit test: Kraft sum = 1 and average length within [H, H+1) for 5 random distributions.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Python 3 + heapq + pytest",
+     "learn": "Tree construction, tie-breaking, canonical code assignment so the header is just code lengths."
+    },
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 5.5 (Huffman algorithm)",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Algorithm + optimality argument."
+    }
+   ]
+  },
+  {
+   "id": "it-huff-2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Huffman coder: bit I/O, header, round-trip",
+   "outcome": "Encode/decode files with a bit-packing writer and canonical-length header; round-trips all Canterbury Corpus files byte-exactly; report bits/byte vs order-0 entropy per file in a table.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Canterbury Corpus (corpus.canterbury.ac.nz)",
+     "learn": "Standard compression test files."
+    },
+    {
+     "type": "tool",
+     "title": "Python bit writer/reader",
+     "learn": "Byte padding, EOF handling."
+    }
+   ]
+  },
+  {
+   "id": "it-ac-1",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Arithmetic coder: integer range coding with a static model",
+   "outcome": "Implement 32-bit integer arithmetic encoder/decoder with underflow (E3) handling (Witten–Neal–Cleary 1987 style); round-trips a 1 MB random file and all Canterbury files.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Witten, Neal & Cleary — 'Arithmetic Coding for Data Compression', Communications of the ACM 1987",
+     "learn": "Integer implementation, scaling, the underflow/follow-bits trick."
+    },
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 6.2",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Why arithmetic coding gets within ~2 bits of the total information content."
+    }
+   ]
+  },
+  {
+   "id": "it-ac-2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Arithmetic coder: adaptive order-0 and order-2 context models",
+   "outcome": "Add an adaptive frequency model and an order-2 context model; on Canterbury 'alice29.txt' achieve ≤ 4.6 bits/char order-0 adaptive and report order-2 result; compressed size within 2% of the static order-0 entropy for the static model.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Python + pytest + GitHub Actions",
+     "learn": "Model/coder separation; CI that round-trips every corpus file."
+    },
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 6.2–6.3 (adaptive models, Dirichlet/Laplace)",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Prediction = compression."
+    }
+   ]
+  },
+  {
+   "id": "it-lz",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "LZ77 / LZW in Python and a comparison table",
+   "outcome": "Implement LZW (or LZ77 with a 4 KB window) encode/decode; round-trip Canterbury files; table comparing bits/byte of Huffman, adaptive arithmetic order-0/order-2, LZW and gzip -9.",
+   "items": [
+    {
+     "type": "book",
+     "title": "MacKay ITILA ch. 6.4 (Lempel–Ziv)",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "Universal coding without an explicit model; why it approaches the entropy rate."
+    }
+   ]
+  },
+  {
+   "id": "it-chan-sim",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Simulate BSC and Hamming(7,4) vs capacity",
+   "outcome": "Python simulation of BSC(f) for f from 0.01 to 0.2: plot bit error vs rate for R3 and Hamming(7,4) next to the capacity curve 1 − H2(f); plot matches MacKay fig. 1.18 qualitatively.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "numpy + matplotlib",
+     "learn": "Monte Carlo error rates; seeing the gap Shannon promises to close."
+    }
+   ]
+  },
+  {
+   "id": "it-retr",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Retrieval: prove Kraft, Huffman optimality, capacity of BSC",
+   "outcome": "On a blank page: prove Kraft's inequality for prefix codes, sketch Huffman optimality (exchange argument), derive C_BSC = 1 − H2(f) and C_BEC = 1 − e; check against MacKay; all four complete.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Blank-page derivations",
+     "learn": "Retrieval practice before the milestone."
+    }
+   ]
+  },
+  {
+   "id": "it-t2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 50,
+   "title": "Milestone T2: blank-page theorem outlines + coder repo",
+   "outcome": "Write both theorem outlines (statements, typical-set achievability sketch, converse idea) from memory in 40 min, check against MacKay ch. 4 & 10 with no missing step; repo with both coders passes CI and the 2% entropy check → tier 2.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Blank-page proof outline",
+     "learn": "Proof of tier 2 (theory half)."
+    },
+    {
+     "type": "tool",
+     "title": "Your public GitHub repo",
+     "learn": "Proof of tier 2 (code half)."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "ct-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Cover & Thomas problems: {t}",
+   "outcome": "Attempt the listed problems; log attempted/correct in the tier-3 tally sheet; ≥75% of attempts correct by the solutions manual.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Cover & Thomas, Elements of Information Theory (2nd ed.) — {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "ch. 2 problems 2.1–2.10",
+     "learn": "Entropy of functions, grouping, inequalities; conditions for equality in Jensen."
+    },
+    {
+     "t": "ch. 2 problems 2.11–2.25",
+     "learn": "Data-processing inequality, Fano's inequality applications, sufficient statistics."
+    },
+    {
+     "t": "ch. 3 reading: AEP and typical sets (worked examples)",
+     "kind": "learn",
+     "outcome": "Reproduce the proof of Theorem 3.1.2 (properties of the typical set) on paper; matches the book.",
+     "learn": "Weak law of large numbers → AEP; size of the typical set ≈ 2^(nH)."
+    },
+    {
+     "t": "ch. 3 (AEP) problems 3.1–3.8",
+     "learn": "Typical sets, Markov/Chebyshev bounds, AEP for products."
+    },
+    {
+     "t": "ch. 4 (entropy rates of a stochastic process) problems 4.1–4.10",
+     "learn": "Markov chain entropy rates, stationary distributions, random walk on a graph."
+    },
+    {
+     "t": "ch. 4 reading: Markov chains and entropy rate",
+     "kind": "learn",
+     "outcome": "Compute the entropy rate of a 2-state Markov chain and of a random walk on a weighted graph by hand; both match the book's formulas.",
+     "learn": "Stationarity, entropy rate H(X2|X1) for stationary Markov chains."
+    },
+    {
+     "t": "ch. 5 (data compression) problems 5.1–5.12",
+     "learn": "Kraft–McMillan, Huffman edge cases, Shannon–Fano–Elias codes, competitive optimality."
+    },
+    {
+     "t": "ch. 5 problems 5.13–5.30",
+     "learn": "Huffman vs Shannon codes, 20-questions game, optimal codes for dyadic distributions."
+    },
+    {
+     "t": "ch. 6 (gambling and data compression) problems 6.1–6.10",
+     "learn": "Kelly criterion, doubling rate = log m − H, side information worth I(X;Y)."
+    },
+    {
+     "t": "ch. 7 (channel capacity) problems 7.1–7.12",
+     "learn": "Capacity of symmetric channels, erasure, Z-channel; computing max I(X;Y) by calculus."
+    },
+    {
+     "t": "ch. 7 problems 7.13–7.25",
+     "learn": "Channels with memory/feedback, Fano + converse, source–channel separation."
+    },
+    {
+     "t": "ch. 8 reading: differential entropy and the Gaussian",
+     "kind": "learn",
+     "outcome": "Derive h(N(0,σ²)) = ½log(2πeσ²) and prove the max-entropy property via D ≥ 0; both on paper without notes.",
+     "learn": "Relationship of h to discrete H under quantisation; why h can be negative."
+    },
+    {
+     "t": "ch. 8 (differential entropy) problems 8.1–8.10",
+     "learn": "h(X) of uniform/Gaussian/exponential; Gaussian maximizes h for given variance; AEP for continuous."
+    }
+   ]
+  },
+  {
+   "id": "ct-review",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Cover & Thomas ch. 7 reading: proof of the channel coding theorem",
+   "outcome": "Reproduce the C&T 7.7 achievability proof and 7.9 converse on paper with all ε-bookkeeping; compare line by line; no gaps.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Cover & Thomas ch. 7.6–7.9",
+     "learn": "The rigorous version of the outline you did at tier 2: random codebooks, joint typicality, error probability averaging, Fano."
+    }
+   ]
+  },
+  {
+   "id": "ct-exam-a",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "Sealed C&T exam, part A (90 min)",
+   "outcome": "4 randomly drawn (dice/random.org) unseen problems from ch. 2–8 sealed in advance; 90 min; mark with solutions manual.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Cover & Thomas ch. 2–8 random problems",
+     "learn": "Exam conditions."
+    }
+   ]
+  },
+  {
+   "id": "it-t3",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T3: sealed C&T exam part B + tally",
+   "outcome": "4 more random unseen problems in 90 min; ≥5/8 correct overall AND tally ≥60% attempted / ≥75% correct per chapter → tier 3.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Cover & Thomas ch. 2–8 random problems",
+     "learn": "Proof of tier 3."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "ldpc-{n}",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "LDPC decoder from the paper, step {n}: {t}",
+   "outcome": "{t} — done when the stated check passes.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "MacKay & Neal 'Near Shannon limit performance of low density parity check codes' (1996) + MacKay ITILA ch. 47",
+     "url": "http://www.inference.org.uk/itprnn/book.pdf",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "read MacKay ch. 47 + paper, write the sum-product update equations by hand",
+     "learn": "Tanner graph, variable/check messages in LLR form, tanh rule.",
+     "kind": "learn",
+     "outcome": "Sum-product LLR update equations written from memory and matched to ch. 47."
+    },
+    {
+     "t": "build a regular (3,6) parity-check matrix (Gallager construction) and encoder via Gaussian elimination",
+     "learn": "Systematic form, girth avoidance of 4-cycles.",
+     "outcome": "H·cᵀ = 0 for 1000 random encoded words."
+    },
+    {
+     "t": "implement BPSK over AWGN and the LLR sum-product decoder (numpy, vectorised)",
+     "learn": "Channel LLR 2y/σ², early stopping on zero syndrome.",
+     "outcome": "Decoder corrects all errors at Eb/N0 = 4 dB on 1000 frames (n ≈ 1000)."
+    },
+    {
+     "t": "BER-vs-Eb/N0 curve and comparison with the paper's figure",
+     "learn": "Monte Carlo confidence: ≥100 frame errors per point.",
+     "outcome": "Curve within ~0.2–0.5 dB of the published one; write-up in the repo README."
+    }
+   ]
+  },
+  {
+   "id": "polar-1",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Polar codes: channel polarisation (Arıkan 2009), sections I–III",
+   "outcome": "Compute Bhattacharyya parameters for N = 8 on BEC(0.5) by the recursion Z⁻ = 2Z − Z², Z⁺ = Z² by hand and in Python; the frozen set for rate ½ matches the paper's example.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "E. Arıkan — 'Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels', IEEE Trans. IT 2009",
+     "learn": "The 2×2 kernel, recursive construction, why synthetic channels polarise toward capacity 0 or 1."
+    }
+   ]
+  },
+  {
+   "id": "polar-2",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Polar successive-cancellation decoder (N = 1024) over AWGN",
+   "outcome": "Implement SC decoding with f/g LLR functions (min-sum) in numpy; BER curve for N = 1024, R = ½ plotted against your LDPC result; README compares both.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "Arıkan 2009 sec. VIII (SC decoder) + any tutorial on LLR-domain SC decoding",
+     "learn": "Recursive f(a,b) = sign·min, g(a,b,u) = b + (1−2u)a; frozen bits set to 0."
+    }
+   ]
+  },
+  {
+   "id": "it-t4",
+   "track": "main",
+   "tier": 4,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone T4: decoder matches the paper",
+   "outcome": "Public repo where your LDPC (or polar) BER curve sits within ~0.2–0.5 dB of the source paper's figure, with code, plots and method in the README → tier 4.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Public GitHub repo with reproducible script",
+     "learn": "Proof of tier 4."
+    }
+   ],
+   "grants": 4
+  }
+ ]
+}

@@ -1,0 +1,688 @@
+{
+ "id": "flying",
+ "name": "Paragliding and skydiving",
+ "group": "Physical",
+ "glyph": "PG",
+ "comparison": "Compared with people who have tried the sport.",
+ "combine": "max",
+ "summary": "Paragliding is the main line: ten free ground-school sessions in winter, one ground-handling day at a Kansai JHF school, then a two-week Bir Billing beginner→novice course during the India trip. The first instructed high flight grants tier 1 (no tandem), and radio-silent solo flights grant tier 2. In autumn a JHF school in Kansai converts the logbook toward the NP licence (≈IPPI 3). Used gear is bought only with the instructor's sign-off. Skydiving is backlog (AFF ≈ $3,000).",
+ "tracks": [
+  {
+   "id": "paragliding",
+   "name": "Paragliding",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "One tandem flight",
+     "proof": "Logbook entry of the first instructed high flight (Billing → Chowgan) signed by the instructor.",
+     "workaround": "Skip the paid tandem: the first high flight of the licence course gives the same 'been airborne from a mountain' experience and the money goes to the licence."
+    },
+    {
+     "tier": 2,
+     "text": "First solo flights under instruction",
+     "proof": "Logbook with ≥5 radio-silent solo high flights signed by the instructor."
+    },
+    {
+     "tier": 3,
+     "text": "Novice rating, flying alone at easy sites (IPPI 3)",
+     "proof": "JHF NP licence or an IPPI-3 stamped card (APPI/FAI-recognised) + ≥40 logged flights.",
+     "workaround": "Bir course (~$1,000) supplies most flights cheaply; a Kansai JHF school finishes the NP tasks, since flying in Japan runs through JHF schools anyway."
+    },
+    {
+     "tier": 4,
+     "text": "Independent pilot rating (IPPI 4) and an IPPI card for flying abroad",
+     "proof": "JHF P licence (≈IPPI 4) + IPPI card.",
+     "workaround": "Needs own gear (used, instructor-approved), ~100 flights and an SIV course — mostly backlog for 2028."
+    },
+    {
+     "tier": 5,
+     "text": "Advanced rating (IPPI 5) and a 100 km cross-country flight",
+     "proof": "JHF XC licence (≈IPPI 5) + XContest track ≥100 km (Bir in Oct–Nov is a classic place for this)."
+    },
+    {
+     "tier": 6,
+     "text": "Compete nationally",
+     "proof": "Results in a JHF national-series / Paragliding Japan Cup or Indian national competition."
+    },
+    {
+     "tier": 7,
+     "text": "World championship podium",
+     "proof": "FAI World Paragliding Championship podium."
+    }
+   ]
+  },
+  {
+   "id": "skydiving",
+   "name": "Skydiving",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "One tandem jump",
+     "proof": "AFF level 1 logbook entry.",
+     "workaround": "Backlog. If ever done, start AFF directly: Level 1 counts instead of a tandem."
+    },
+    {
+     "tier": 2,
+     "text": "First solo freefall under instruction",
+     "proof": "AFF levels 1–7 passed, logbook signed."
+    },
+    {
+     "tier": 3,
+     "text": "A licence: 25+ jumps, no longer a student",
+     "proof": "USPA (or national) A licence card."
+    },
+    {
+     "tier": 4,
+     "text": "B or C licence: up to 200 jumps",
+     "proof": "B or C licence card."
+    },
+    {
+     "tier": 5,
+     "text": "D licence: 500+ jumps, or an instructor rating",
+     "proof": "D licence or instructor rating."
+    },
+    {
+     "tier": 6,
+     "text": "Compete nationally",
+     "proof": "National championship results."
+    },
+    {
+     "tier": 7,
+     "text": "World championship podium",
+     "proof": "FAI world championship podium."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "pg-ground-{n}",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Ground school: {t}",
+   "outcome": "Pass.",
+   "items": [
+    {
+     "type": "book",
+     "title": "{learn}",
+     "learn": "Turn the chapter into a one-page checklist kept in the flight-log app."
+    }
+   ],
+   "each": [
+    {
+     "t": "How a paraglider flies",
+     "outcome": "Explain on paper: lift/drag, glide ratio (e.g. 8:1 from 1,000 m = 8 km in still air), angle of attack, trim speed, what brakes and speed bar change. 10-question self-quiz ≥8.",
+     "learn": "Dennis Pagen — Paragliding Flight (or Noel Whittall — Paragliding: The Complete Guide), aerodynamics chapters"
+    },
+    {
+     "t": "Stalls, spins and collapses",
+     "outcome": "Write the cause, symptoms and pilot response for: asymmetric collapse, frontal collapse, full stall, spin, parachutal stall. Recite 'look, lean, brake opposite side to hold heading'.",
+     "learn": "Paragliding Flight — incidents chapter; EN-A certification behaviour"
+    },
+    {
+     "t": "Launch theory: forward and reverse",
+     "outcome": "List the forward-launch sequence (check, inflate, control, decide, run) and reverse-launch steps; state wind limits for each (forward <~10 km/h, reverse above).",
+     "learn": "Paragliding Flight — launching; school handbook"
+    },
+    {
+     "t": "Approach and landing",
+     "outcome": "Draw an aircraft landing pattern (downwind, base, final) for a landing field with wind from the west; explain flare timing and the 'figure-8 vs S-turns' height-loss methods.",
+     "learn": "Paragliding Flight — landing chapter"
+    },
+    {
+     "t": "Micromet I: thermals",
+     "outcome": "Explain thermal triggers, lapse rates (dry 9.8 °C/km), inversion caps and cumulus base estimate (temp − dew point)×125 m. Compute cloud base for 3 example days.",
+     "learn": "Dennis Pagen — Understanding the Sky, thermals chapters"
+    },
+    {
+     "t": "Micromet II: wind, rotor, venturi",
+     "outcome": "Sketch rotor behind a ridge/treeline, wind gradient near the ground, venturi on a pass, and the ridge-lift band. State 'never launch/land downwind of an obstacle within ~10× its height'.",
+     "learn": "Understanding the Sky — wind and turbulence chapters"
+    },
+    {
+     "t": "Micromet III: valley winds, Bir",
+     "outcome": "Explain anabatic/katabatic and valley winds; write Bir-specific rules: fly mornings in May, land before the afternoon valley wind/overdevelopment, monsoon onset late June.",
+     "learn": "Understanding the Sky — local winds; school site briefing notes"
+    },
+    {
+     "t": "Forecasting with free tools",
+     "outcome": "For 3 forecast days produce a go/no-go note using Windy (wind at 800/1,500 m), a skew-T (thermal top, inversion), and cloud cover; compare with the actual day.",
+     "learn": "Windy.com + a skew-T tutorial (e.g. 'How to read a skew-T for paragliding')"
+    },
+    {
+     "t": "Air law and right of way",
+     "outcome": "Recite: ridge-soaring right-of-way (ridge on your right has priority), head-on turn right, overtaking, thermal entry direction; Japan airspace basics and why flights must be under a school/club area.",
+     "learn": "JHF textbook air-law section; FAI/IPPI right-of-way rules"
+    },
+    {
+     "t": "Emergency procedures",
+     "outcome": "Write and rehearse: reserve throw sequence (look, grab, pull, throw away, gather the main), tree landing, water landing, power-line avoidance.",
+     "learn": "School handbook; Paragliding Flight — emergencies"
+    }
+   ]
+  },
+  {
+   "id": "pg-book-bir",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Book a Bir Billing beginner→novice course (school that issues an IPPI card)",
+   "outcome": "Shortlist 3 Bir schools; confirm in writing: instructor ratio, own EN-A school wings, radio for every student, insurance, certificate issued (APPI/FAI-recognised card stating IPPI stage) and price. Book dates inside the India window.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Bir Billing, Himachal Pradesh (take-off Billing ~2,400 m, landing Chowgan/Bir ~1,400 m)",
+     "learn": "Season ≈ Mar–Jun and Oct–Nov; reviews of safety record matter more than price."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "pg-jhf-gh",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 300,
+   "title": "One ground-handling day at a JHF school near Kyoto (Shiga/Hyogo) before India",
+   "outcome": "On the school's training slope: 20 forward inflations with wing overhead and stable, 10 reverse inflations, 5 small slope runs. Instructor signs log.",
+   "items": [
+    {
+     "type": "place",
+     "title": "JHF-registered paragliding school (search パラグライダー スクール 滋賀 / 兵庫 / 京都)",
+     "learn": "Arrive in Bir already able to inflate: more course days become flying days."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "cost": 100,
+   "months": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "pg-bir-travel",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 480,
+   "title": "Travel Uttarakhand → Bir; site briefing",
+   "outcome": "Reach Bir (bus via Dehradun/Chandigarh–Baijnath or overnight Volvo), settle lodging (~2 weeks), attend school site briefing; walk the Chowgan landing field and note obstacles/power lines.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Bus fares + ~14 nights guesthouse",
+     "learn": "≈ $200 total."
+    }
+   ],
+   "cost": 200,
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "pg-bir-{n}",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Bir course {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Bir Billing beginner→novice paragliding course",
+     "learn": "Instructor-led, school EN-A wing, radio guidance."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "each": [
+    {
+     "t": "Day 1 — ground handling",
+     "outcome": "≥30 forward inflations, 15 reverse inflations on flat ground, 10 min kiting with wing overhead. Instructor signs log. Course fee paid (≈$900–1,100 incl. school gear).",
+     "cost": 950
+    },
+    {
+     "t": "Day 2 — ground handling + slope hops",
+     "outcome": "Kiting 20 min total; 5 slope-launches on training hill with clean takeoff runs. Instructor signs log."
+    },
+    {
+     "t": "Day 3 — training hill flights",
+     "outcome": "8 short flights from the training slope, controlled landing on target ±20 m. Instructor signs log."
+    }
+   ]
+  },
+  {
+   "id": "pg-t1-first-high",
+   "track": "paragliding",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 420,
+   "title": "Tier 1: first instructed high flight from Billing (replaces a tandem)",
+   "outcome": "First flight from Billing take-off to Chowgan landing under radio instruction; logged with instructor signature. This grants tier 1 instead of paying for a tandem.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Bir course day 4",
+     "learn": "Launch, straight glide, gentle turns, landing pattern."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "grants": 1
+  },
+  {
+   "id": "pg-bir-solo-{n}",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Bir course high-flight day {n}/3",
+   "outcome": "2–3 high flights/day with decreasing radio input: 360° turns both ways, big-ears descent, landing pattern flown unprompted, landing within 30 m of target.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Bir course",
+     "learn": "Pilot decision-making with the instructor only monitoring."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "repeat": 3
+  },
+  {
+   "id": "pg-t2-solo",
+   "track": "paragliding",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 420,
+   "title": "Tier 2: first solo flights under instruction (≥5 radio-silent high flights)",
+   "outcome": "Log ≥5 high flights in which the instructor gave no radio input beyond safety monitoring; instructor signature.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "grants": 2
+  },
+  {
+   "id": "pg-bir-p2-{n}",
+   "track": "paragliding",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Bir novice phase day {n}/6",
+   "outcome": "2–3 flights/day: ridge soaring in morning lift, weight-shift turns, pitch/roll control drills, landing ±15 m of target; target total ≥30 flights by day 6. Log each.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Bir course novice (P2-style) phase",
+     "learn": "Independent pre-flight checks, site assessment, choosing to not fly."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "repeat": 6
+  },
+  {
+   "id": "pg-bir-exam",
+   "track": "paragliding",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 45,
+   "title": "Novice written exam (school / IPPI-3 syllabus)",
+   "outcome": "Pass the school's theory exam (≥75%) covering aerodynamics, meteorology, air law and emergencies.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "School written exam",
+     "learn": "Exam result scanned into the flight log."
+    }
+   ],
+   "where": "india",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "pg-jhf-join",
+   "track": "paragliding",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Register with a JHF school in Kansai + JHF pilot registration; convert logbook",
+   "outcome": "Show the Bir logbook and card to a JHF school; agree which JHF level (A/B/NP) they will sign you to and what flights/exams remain. Pay JHF registration/insurance.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Japan Hang & Paraglider Federation (JHF) licence ladder: A → B → NP (≈IPPI 3) → P (≈IPPI 4) → XC (≈IPPI 5)",
+     "learn": "Flying in Japan normally happens at school/club areas under JHF rules."
+    }
+   ],
+   "cost": 120,
+   "months": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "pg-jhf-day-{n}",
+   "track": "paragliding",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "JHF school flying day {n}/4 (Kansai)",
+   "outcome": "Under school supervision: 3–4 flights; work the NP tasks (planned landing pattern, landing within 10 m of target, 360s on cue, active piloting in light thermals). Instructor signs log.",
+   "items": [
+    {
+     "type": "place",
+     "title": "JHF school flying area (Shiga/Hyogo)",
+     "learn": "Local site rules, rotor spots, landing approach."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "cost": 60,
+   "months": [
+    9,
+    10,
+    11,
+    12,
+    3,
+    4
+   ],
+   "repeat": 4
+  },
+  {
+   "id": "pg-jhf-np-exam",
+   "track": "paragliding",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 45,
+   "title": "JHF NP written exam",
+   "outcome": "Pass the JHF NP written exam (school-administered) — practice paper ≥80% first.",
+   "items": [
+    {
+     "type": "book",
+     "title": "JHF教本 (JHF textbook) — NP question bank",
+     "learn": "Japanese aviation terms list (e.g. 失速 stall, 翼端折れ collapse)."
+    }
+   ],
+   "cost": 30
+  },
+  {
+   "id": "pg-t3-novice",
+   "track": "paragliding",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 420,
+   "title": "Tier 3: novice rating (JHF NP or IPPI-3 card) and flying alone at easy sites",
+   "outcome": "Hold a JHF NP licence or an IPPI-3 stamped card, ≥40 logged flights, and log one day flying an easy site solo with only site-briefing supervision.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "pg-gear",
+   "track": "paragliding",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 300,
+   "title": "Buy used EN-A/B wing + harness + reserve (only with instructor sign-off)",
+   "outcome": "Instructor approves the model/size; wing has a recent check (porosity, line trim, cloth test) < 12 months; reserve repacked; harness with back protector. Ground-handle it 1 h on a field with the instructor.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Used wing (EN-A/low EN-B, ≤5 years, in weight range) + harness + reserve via reputable used sources",
+     "learn": "Never buy without a porosity/trim test sheet; ≈ $1,000–1,800 total."
+    }
+   ],
+   "cost": 1400
+  },
+  {
+   "id": "pg-t4-thermal-{n}",
+   "track": "paragliding",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 480,
+   "title": "IPPI-4 phase: thermal soaring day {n}/12",
+   "outcome": "Aim per day: ≥45 min soaring, core thermals both directions, top-landing practice when allowed; log altitude gain and duration.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Burkhard Martens — Thermal Flying",
+     "learn": "Thermal centring methods and reading the day."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "cost": 40,
+   "repeat": 12
+  },
+  {
+   "id": "pg-t4-siv",
+   "track": "paragliding",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "learn",
+   "min": 480,
+   "title": "SIV (manoeuvres over water) course",
+   "outcome": "Under instruction over water: induced asymmetric/frontal collapses, B-line stall, spiral dive exit, reserve throw.",
+   "items": [
+    {
+     "type": "course",
+     "title": "SIV course (search SIV course Japan / Ölüdeniz / Annecy)",
+     "learn": "Recovery reflexes before IPPI 4."
+    }
+   ],
+   "cost": 800
+  },
+  {
+   "id": "pg-t4-licence",
+   "track": "paragliding",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 300,
+   "title": "Tier 4: JHF P licence (≈IPPI 4) + IPPI card",
+   "outcome": "JHF P licence and IPPI card in hand (pilot rating usable abroad).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "cost": 50,
+   "grants": 4
+  },
+  {
+   "id": "pg-t5-xc-{n}",
+   "track": "paragliding",
+   "tier": 5,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 540,
+   "title": "XC day {n}/10 (Bir in Oct–Nov ideal)",
+   "outcome": "Plan a triangle/out-and-return on XContest/flight-planning tool; fly ≥30 km, then ≥50 km; log on XContest.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "XContest + XCTrack (Android)",
+     "learn": "Flight planning and track upload."
+    },
+    {
+     "type": "tool",
+     "title": "Flight log (date, site, wing, wind, duration, launch/landing grade, instructor notes)",
+     "learn": "Every flight logged; licences are issued against this log."
+    }
+   ],
+   "cost": 30,
+   "repeat": 10
+  },
+  {
+   "id": "sky-theory",
+   "track": "skydiving",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "AFF ground school theory (free reading)",
+   "outcome": "Write the AFF level-1 dive flow, altitude awareness (pull at ~1,700 m / 5,500 ft), and malfunction procedures (cutaway → reserve) from memory.",
+   "items": [
+    {
+     "type": "article",
+     "title": "USPA Skydiver's Information Manual — Category A–B",
+     "learn": "Student progression and emergency procedures."
+    }
+   ]
+  },
+  {
+   "id": "sky-aff-1",
+   "track": "skydiving",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 480,
+   "title": "AFF Level 1 jump (replaces a tandem) at a USPA/national DZ during travel",
+   "outcome": "Complete AFF ground school + Level 1 with two instructors; logbook signed. Grants tier 1 instead of a tandem.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Accelerated Freefall (AFF) at a dropzone abroad",
+     "learn": "Only if budget allows; AFF full ≈ $3,000+."
+    }
+   ],
+   "cost": 450,
+   "grants": 1
+  },
+  {
+   "id": "sky-aff-2-7",
+   "track": "skydiving",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 600,
+   "title": "AFF Levels 2–7: first solo freefall under instruction",
+   "outcome": "Pass AFF levels 2–7; logbook signed for solo release.",
+   "items": [
+    {
+     "type": "course",
+     "title": "AFF levels 2–7"
+    }
+   ],
+   "cost": 1800,
+   "grants": 2
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+ "id": "physics",
+ "name": "Classical physics",
+ "group": "Intellectual",
+ "glyph": "⚛",
+ "comparison": "Compared with adults who study physics after school.",
+ "combine": "max",
+ "summary": "Free MIT OCW + OpenStax path: 8.01SC mechanics to a timed Exam 2 (tier 1), then rotation/oscillations and 8.02-level E&M to two self-proctored past finals (tier 2). Uses the calculus being rebuilt in the maths goal; Lagrangian (Tong's notes) and Maxwell differential form are the 2027 stretch into tier 3.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Classical physics",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Solve basic mechanics problems with forces, energy and momentum",
+     "proof": "Self-proctored MIT 8.01SC practice Exam 2 material (energy, momentum, collisions) plus Exam 1 (kinematics, Newton's laws): ≥70% on each, 90 min timed, marked with the official OCW solutions."
+    },
+    {
+     "tier": 2,
+     "text": "Pass first-year mechanics and electromagnetism finals",
+     "proof": "Two timed past finals, self-proctored and marked with official solutions: MIT 8.01SC final ≥60% and an MIT 8.02 (Electricity & Magnetism) OCW final ≥60%, each sat in two 90-min halves on the same weekend.",
+     "workaround": "Not enrolled anywhere: MIT OCW publishes exams with solutions, which is the same bar MIT freshmen face; mark strictly (no partial credit for unjustified answers)."
+    },
+    {
+     "tier": 3,
+     "text": "Solve Lagrangian mechanics and Maxwell's equations problems",
+     "proof": "Solve 8 unseen problems (4 Lagrangian from Tong's Classical Dynamics example sheets / Taylor ch. 7 end-of-chapter; 4 Maxwell from Griffiths Electrodynamics ch. 7 or 8.02 problem sets) in 3 h, ≥6 fully correct."
+    },
+    {
+     "tier": 4,
+     "text": "Pass final-year electrodynamics and statistical mechanics",
+     "proof": "Timed MIT 8.07 (Electromagnetism II) and 8.333 / 8.08 (Statistical Physics) OCW finals ≥60%, marked against solutions."
+    },
+    {
+     "tier": 5,
+     "text": "Pass a PhD qualifying exam",
+     "proof": "Score at passing level on a published physics PhD qualifier (e.g. a past Princeton or Berkeley prelim with solutions), timed."
+    },
+    {
+     "tier": 6,
+     "text": "Publish original physics in a leading journal",
+     "proof": "First-author paper accepted in Physical Review Letters or equivalent."
+    },
+    {
+     "tier": 7,
+     "text": "Have a result named after you in textbooks",
+     "proof": "A standard textbook names an effect, equation or method after you."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "phys-diag",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Diagnostic: vectors, units, kinematics",
+   "outcome": "Do OpenStax UP1 ch. 2 problems 2.31–2.40 and ch. 3 problems 3.45–3.55 cold; record score. ≥70% → skip to Newton's laws; below → do both kinematics units slowly.",
+   "items": [
+    {
+     "type": "book",
+     "title": "OpenStax University Physics Vol. 1, ch. 2 (Vectors) and ch. 3 (Motion Along a Straight Line)",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Component decomposition, dot/cross product, v = dx/dt and a = dv/dt as slopes; constant-acceleration equations and when they apply."
+    }
+   ]
+  },
+  {
+   "id": "mech-kin1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: 1D kinematics and calculus of motion",
+   "outcome": "Solve OpenStax UP1 ch. 3 problems 3.57–3.70 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — 1D kinematics and calculus of motion (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Derive x(t), v(t) for constant a by integration; read motion off x–t and v–t graphs."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 3 problems 3.57–3.70",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-kin2",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: 2D kinematics, projectiles, relative velocity",
+   "outcome": "Solve OpenStax UP1 ch. 4 problems 4.40–4.55 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — 2D kinematics, projectiles, relative velocity (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Split motion into independent x/y; time of flight, range; Galilean velocity addition."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 4 problems 4.40–4.55",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-newton",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Newton's laws and free-body diagrams",
+   "outcome": "Solve OpenStax UP1 ch. 5 problems 5.40–5.60 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Newton's laws and free-body diagrams (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Identify every force by its agent; choose axes; F=ma per component; Newton's 3rd-law pairs act on different bodies."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 5 problems 5.40–5.60",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-apps",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Friction, inclines, pulleys and constraints",
+   "outcome": "Solve OpenStax UP1 ch. 6 problems 6.10–6.30 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Friction, inclines, pulleys and constraints (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Static vs kinetic friction (inequality vs equality); constraint equations linking accelerations of connected masses."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 6 problems 6.10–6.30",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-circ",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Circular motion",
+   "outcome": "Solve OpenStax UP1 ch. 6 problems 6.55–6.70 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Circular motion (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "a = v²/r toward the centre is kinematics, not a force; find which real forces supply it (banked curve, conical pendulum, loop)."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 6 problems 6.55–6.70",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-pset-a",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Problem set: Newton's laws mixed",
+   "outcome": "Complete 8.01SC Problem Set 2 or 3 (Newton's laws / circular motion) closed-book in 40 min; ≥6/8 parts correct vs official solutions; log every error type.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC problem set (Newton's laws, circular motion) with solutions",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Speed + method: draw FBD, write equations, solve symbolically, plug numbers last."
+    }
+   ]
+  },
+  {
+   "id": "mech-work",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Work and kinetic energy",
+   "outcome": "Solve OpenStax UP1 ch. 7 problems 7.30–7.50 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Work and kinetic energy (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "W = ∫F·dr; work–energy theorem; work by friction is path-dependent."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 7 problems 7.30–7.50",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-pe",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Potential energy and energy conservation",
+   "outcome": "Solve OpenStax UP1 ch. 8 problems 8.30–8.55 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Potential energy and energy conservation (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "U(x) and F = −dU/dx; energy diagrams, turning points; when mechanical energy is conserved."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 8 problems 8.30–8.55",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-mom",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Momentum and impulse",
+   "outcome": "Solve OpenStax UP1 ch. 9 problems 9.30–9.50 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Momentum and impulse (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Impulse = Δp = ∫F dt; conservation when net external force is zero; choose system boundaries."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 9 problems 9.30–9.50",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-coll",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Collisions and centre of mass",
+   "outcome": "Solve OpenStax UP1 ch. 9 problems 9.60–9.85 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Collisions and centre of mass (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Elastic vs inelastic; 1D elastic collision formulas via CM frame; r_cm and its motion under external forces."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 9 problems 9.60–9.85",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-pset-b",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Problem set: energy and momentum mixed",
+   "outcome": "8.01SC problem set on energy/momentum, closed-book 40 min; ≥6/8 parts correct; for each, state why you chose energy vs momentum vs Newton.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC problem set (energy, momentum, collisions) with solutions",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Method selection: energy for speeds/heights, momentum for collisions, Newton for forces/times."
+    }
+   ]
+  },
+  {
+   "id": "mech-review",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Mixed retrieval: 20 classic mechanics problems",
+   "outcome": "20 short problems drawn at random from units done so far (OpenStax UP1 ch. 4–9 'conceptual questions' + 5 numeric); ≥16 correct in 40 min.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "OpenStax UP1 ch. 4–9 conceptual questions",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Interleaved practice: choosing the method is the skill."
+    }
+   ]
+  },
+  {
+   "id": "mech-exam1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "Timed practice: 8.01SC Exam 1",
+   "outcome": "Sit 8.01SC Exam 1 (kinematics, Newton's laws, circular motion) in 90 min closed-book; ≥70% by official solutions, else redo weakest unit and retake a week later.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC Exam 1 with solutions",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Exam pacing; partial-credit discipline (clear FBDs, symbolic answers)."
+    }
+   ]
+  },
+  {
+   "id": "mech-t1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T1: 8.01SC Exam 2 timed",
+   "outcome": "Sit 8.01SC Exam 2 (energy, momentum, collisions) in 90 min; ≥70% by official solutions → tier 1 reached.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC Exam 2 with solutions",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Proof of tier 1: forces, energy and momentum problems solved under time."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "mech-rot",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Rotational kinematics, torque and moment of inertia",
+   "outcome": "Solve OpenStax UP1 ch. 10 problems 10.40–10.70 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Rotational kinematics, torque and moment of inertia (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "τ = r×F; I = Σmr² and parallel-axis theorem; τ = Iα for fixed axis."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 10 problems 10.40–10.70",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-roll",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Rolling, rotational energy and angular momentum",
+   "outcome": "Solve OpenStax UP1 ch. 11 problems 11.20–11.45 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Rolling, rotational energy and angular momentum (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Rolling without slipping v = ωR; KE split translation+rotation; L = Iω conserved (spinning skater)."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 11 problems 11.20–11.45",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-static",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Static equilibrium and elasticity",
+   "outcome": "Solve OpenStax UP1 ch. 12 problems 12.20–12.40 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Static equilibrium and elasticity (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "ΣF = 0 and Στ = 0 about any point; choose pivot to kill unknowns (ladder problem)."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 12 problems 12.20–12.40",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-grav",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Gravitation and orbits",
+   "outcome": "Solve OpenStax UP1 ch. 13 problems 13.20–13.50 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Gravitation and orbits (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Universal gravitation, U = −GMm/r, escape velocity, circular orbits, Kepler's 3rd law from F = ma."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 13 problems 13.20–13.50",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-osc",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "8.01SC: Simple harmonic motion and pendulums",
+   "outcome": "Solve OpenStax UP1 ch. 15 problems 15.20–15.50 and the 8.01SC in-class problems for this topic; ≥80% correct against the answer key, every solution starting from a free-body diagram or stated conservation law.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.01SC Classical Mechanics — Simple harmonic motion and pendulums (lesson videos + worked examples)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "x'' = −ω²x and its solution; energy in SHM; small-angle pendulum; damped/driven qualitatively."
+    },
+    {
+     "type": "problem",
+     "title": "OpenStax University Physics Vol. 1 — ch. 15 problems 15.20–15.50",
+     "url": "https://openstax.org/details/books/university-physics-volume-1",
+     "learn": "Practice the method on standard numbers; check each answer by units and limiting cases."
+    }
+   ]
+  },
+  {
+   "id": "mech-pset-c",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 45,
+   "title": "Problem set: rotation and angular momentum",
+   "outcome": "8.01SC problem set on rotation/angular momentum, closed-book 45 min; ≥70% vs official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC problem set (rotation, angular momentum) with solutions",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Torque about a well-chosen point; combined translation + rotation equations."
+    }
+   ]
+  },
+  {
+   "id": "mech-final-a",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "8.01SC final, part A (90 min)",
+   "outcome": "Sit the first half of the 8.01SC final exam timed; mark with official solutions; record score.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC final exam with solutions (first half)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Full-course recall under time."
+    }
+   ]
+  },
+  {
+   "id": "mech-final-b",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "8.01SC final, part B (90 min)",
+   "outcome": "Sit the second half the same weekend; combined score ≥60% counts toward tier 2 (mechanics half). Below → 2 review sessions on weakest topics and retake a different year's final.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.01SC final exam with solutions (second half)",
+     "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+     "learn": "Full-course recall under time."
+    }
+   ]
+  },
+  {
+   "id": "em-vcalc",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Vector calculus for E&M: divergence, curl, flux",
+   "outcome": "Compute div and curl of 6 given fields (e.g. r̂/r², (−y,x,0)) and state which is a possible static E field; all 6 correct.",
+   "items": [
+    {
+     "type": "video",
+     "title": "3Blue1Brown — Divergence and curl: The language of Maxwell's equations, fluid flow, and more",
+     "learn": "Divergence = source density, curl = local rotation; read Maxwell's equations as statements about sources and circulation."
+    },
+    {
+     "type": "article",
+     "title": "Khan Academy — Multivariable calculus: divergence, curl, Green's/Stokes'/divergence theorem intro",
+     "learn": "Mechanics of computing ∇·F and ∇×F; what the integral theorems relate."
+    }
+   ]
+  },
+  {
+   "id": "em-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "E&M: {t}",
+   "outcome": "Solve the listed OpenStax UP2 problems; ≥75% correct against the answer key; write the governing law from memory at the top of the page.",
+   "items": [
+    {
+     "type": "book",
+     "title": "OpenStax University Physics Vol. 2 — {t}",
+     "url": "https://openstax.org/details/books/university-physics-volume-2",
+     "learn": "{learn}"
+    },
+    {
+     "type": "video",
+     "title": "MIT 8.02 lecture on the same topic (Walter Lewin 8.02 or OCW 8.02 Spring 2007)",
+     "learn": "Watch the demonstrations for physical intuition; pause and predict each demo's outcome before it is shown."
+    }
+   ],
+   "each": [
+    {
+     "t": "Electric charges and fields (ch. 5)",
+     "learn": "Coulomb's law as vectors; field of a dipole and of a line charge by integration; superposition.",
+     "id": "em-charge",
+     "outcome": "Solve OpenStax UP2 problems 5.40–5.70 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Gauss's law (ch. 6)",
+     "learn": "Flux; choosing Gaussian surfaces by symmetry (sphere, cylinder, plane); conductors in equilibrium.",
+     "id": "em-gauss",
+     "outcome": "Solve OpenStax UP2 problems 6.20–6.50 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Electric potential (ch. 7)",
+     "learn": "V = −∫E·dl, E = −∇V; equipotentials; potential of point charges and charged sphere.",
+     "id": "em-pot",
+     "outcome": "Solve OpenStax UP2 problems 7.30–7.60 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Capacitance (ch. 8)",
+     "learn": "C = Q/V; parallel-plate derivation; series/parallel; energy ½CV²; dielectrics.",
+     "id": "em-cap",
+     "outcome": "Solve OpenStax UP2 problems 8.20–8.45 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Current, resistance and DC circuits (ch. 9–10)",
+     "learn": "Ohm's law, power, Kirchhoff's rules on 2-loop circuits; RC charging τ = RC.",
+     "id": "em-circ",
+     "outcome": "Solve OpenStax UP2 problems 10.30–10.60 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Magnetic forces and fields (ch. 11)",
+     "learn": "F = qv×B, F = IL×B; cyclotron radius; torque on a current loop.",
+     "id": "em-magf",
+     "outcome": "Solve OpenStax UP2 problems 11.30–11.55 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Sources of magnetic fields (ch. 12)",
+     "learn": "Biot–Savart for a loop axis; Ampère's law for wire, solenoid, toroid.",
+     "id": "em-ampere",
+     "outcome": "Solve OpenStax UP2 problems 12.30–12.60 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Electromagnetic induction (ch. 13)",
+     "learn": "Faraday's law and Lenz's law with sign; motional EMF; induced E fields.",
+     "id": "em-induct",
+     "outcome": "Solve OpenStax UP2 problems 13.20–13.50 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Inductance and RL/LC circuits (ch. 14)",
+     "learn": "L, energy ½LI²; RL time constant; LC oscillation ω = 1/√(LC) as the electrical SHM.",
+     "id": "em-ind",
+     "outcome": "Solve OpenStax UP2 problems 14.20–14.45 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    },
+    {
+     "t": "Maxwell's equations and EM waves (ch. 16)",
+     "learn": "Displacement current; the four equations in integral form; c = 1/√(μ₀ε₀); Poynting vector.",
+     "id": "em-waves",
+     "outcome": "Solve OpenStax UP2 problems 16.10–16.35 (every 3rd); ≥75% correct against the answer key; write the governing law from memory at the top of the page."
+    }
+   ]
+  },
+  {
+   "id": "em-pset-1",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Problem set: electrostatics and circuits mixed",
+   "outcome": "One MIT 8.02 OCW problem set on Coulomb/Gauss/potential/capacitors closed-book in 50 min; ≥70% vs official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.02 Electricity & Magnetism (OCW) problem set with solutions (electrostatics)",
+     "learn": "Symmetry choice, potential vs field route, sign of work."
+    }
+   ]
+  },
+  {
+   "id": "em-review",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Retrieval session: one-page E&M formula derivations",
+   "outcome": "From a blank page derive: field of infinite plane, capacitor C, solenoid B, LC frequency, wave speed c; all 5 correct in 40 min.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Blank-page derivation drill",
+     "learn": "Derivation chains instead of memorized formulas."
+    }
+   ]
+  },
+  {
+   "id": "em-pset",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Problem set: 8.02 Gauss/Ampère/Faraday mixed",
+   "outcome": "One MIT 8.02 OCW problem set closed-book in 50 min; ≥70% vs official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.02 Electricity & Magnetism (OCW) problem set with solutions",
+     "learn": "Symmetry arguments + sign conventions for flux and EMF."
+    }
+   ]
+  },
+  {
+   "id": "em-final-a",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "8.02 final, part A (90 min)",
+   "outcome": "Sit the first half of an MIT 8.02 OCW final exam timed; mark with official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.02 OCW final exam with solutions (first half)",
+     "learn": "Full-course recall under time."
+    }
+   ]
+  },
+  {
+   "id": "phys-t2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T2: 8.02 final part B + mechanics final ≥60%",
+   "outcome": "Sit the second half of the 8.02 final; combined 8.02 score ≥60% AND 8.01SC final ≥60% (from mech-final-b) → tier 2 reached.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.02 OCW final exam with solutions (second half)",
+     "learn": "Proof of tier 2: first-year mechanics and E&M finals passed under exam conditions."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "lag-1",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Principle of least action and Euler–Lagrange",
+   "outcome": "Derive the Euler–Lagrange equation from δS = 0 on paper without notes; use it to recover F = ma for a particle in U(x).",
+   "items": [
+    {
+     "type": "book",
+     "title": "David Tong — Classical Dynamics (Cambridge lecture notes), ch. 2.1–2.2",
+     "url": "http://www.damtp.cam.ac.uk/user/tong/dynamics.html",
+     "learn": "Action S = ∫L dt, L = T − U; calculus of variations; why generalized coordinates make constraints disappear."
+    },
+    {
+     "type": "video",
+     "title": "Susskind — The Theoretical Minimum: Classical Mechanics, lecture 3 (Lagrangian)",
+     "learn": "Physical motivation for stationary action."
+    }
+   ]
+  },
+  {
+   "id": "lag-2",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Lagrangian problems: pendulum, bead on rotating hoop, Atwood",
+   "outcome": "Write L and the equations of motion for simple pendulum, bead on a rotating hoop, and Atwood machine; all three match Newtonian results.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Taylor, Classical Mechanics ch. 7 problems 7.8, 7.14, 7.29 (library copy) or Tong example sheet 1",
+     "learn": "Choose generalized coordinates; T in those coordinates; check by Newton."
+    }
+   ]
+  },
+  {
+   "id": "lag-3",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Noether, cyclic coordinates, double pendulum",
+   "outcome": "Identify the conserved quantity from each cyclic coordinate in central-force L; derive (not solve) double-pendulum equations; simulate in Python with scipy solve_ivp and show energy conserved to 1e-6.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Tong — Classical Dynamics ch. 2.4–2.5 (Noether's theorem, conserved quantities)",
+     "url": "http://www.damtp.cam.ac.uk/user/tong/dynamics.html",
+     "learn": "Symmetry ↔ conservation law; momentum and energy as Noether charges."
+    },
+    {
+     "type": "tool",
+     "title": "Python + scipy.integrate.solve_ivp",
+     "learn": "Numerical integration of Euler–Lagrange equations; energy as a correctness check."
+    }
+   ]
+  },
+  {
+   "id": "max-1",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Maxwell's equations in differential form",
+   "outcome": "Convert all four integral equations to differential form using divergence/Stokes; derive the wave equation for E in vacuum on paper, unaided.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Griffiths, Introduction to Electrodynamics ch. 7.3 (library) or Fleisch, A Student's Guide to Maxwell's Equations",
+     "learn": "From integral to differential form; displacement current fixes ∇·(∇×B) consistency."
+    },
+    {
+     "type": "book",
+     "title": "OpenStax UP2 ch. 16.1–16.2",
+     "url": "https://openstax.org/details/books/university-physics-volume-2",
+     "learn": "Integral-form review."
+    }
+   ]
+  },
+  {
+   "id": "max-2",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "Maxwell problems: fields from given sources, plane waves",
+   "outcome": "Solve Griffiths ch. 7 problems 7.1, 7.7, 7.12, 7.34 (or 4 equivalent 8.02 'challenge' problems); ≥3 fully correct.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Griffiths Introduction to Electrodynamics ch. 7 problems (library)",
+     "learn": "Apply Faraday/Ampère–Maxwell in differential + integral form; verify plane-wave solutions."
+    }
+   ]
+  },
+  {
+   "id": "phys-t3",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T3: 8-problem Lagrangian + Maxwell exam",
+   "outcome": "3 h (split 2×90 min), 8 unseen problems (4 Lagrangian, 4 Maxwell) from Tong example sheets / Taylor ch. 7 / Griffiths ch. 7; ≥6 fully correct → tier 3.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Self-assembled exam from unseen problems (pick before studying, seal in a folder)",
+     "learn": "Proof of tier 3."
+    }
+   ],
+   "grants": 3
+  }
+ ]
+}

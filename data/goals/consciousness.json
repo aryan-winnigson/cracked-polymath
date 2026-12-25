@@ -1,0 +1,244 @@
+{
+  "id": "consciousness",
+  "name": "Consciousness studies",
+  "group": "Intellectual",
+  "glyph": "◉",
+  "comparison": "Compared with people who read about it.",
+  "combine": "max",
+  "summary": "Read primary sources, not pop summaries: Chalmers 1995, the Seth & Bayne review, then each theory's own key paper. Each theory gets a one-page comparison on a fixed template. Tier 3 goes back to Tononi, Chalmers and Kastrup in the original. Tier 4 is in reach because the learner can code: compute phi with PyPhi on a 3-node network, then write up the critics' case (Aaronson's expander grid, the 2023 'pseudoscience' letter and its replies). Everything is free.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Consciousness studies",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Explain the hard problem and name five theories",
+          "proof": "Closed book, in 30 minutes: state Chalmers' easy/hard distinction and why functional explanation leaves a further question, then give a 3-sentence account of GWT, IIT, higher-order theory, predictive processing and illusionism (plus idealism). Check against Chalmers 1995 and Seth & Bayne 2022 (every theory's core claim correct).",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Compare IIT, analytic idealism, subjective idealism and emergentism fairly, one page each",
+          "proof": "Four one-page write-ups on the same six headings (core claim, what consciousness is, relation to the physical, main argument, best objection, what would count against it), each cited to a primary source. Post them to a philosophy of mind community (r/PhilosophyofMind or r/askphilosophy 'is this fair?') and get no 'strawman' verdict from someone who holds that view.",
+          "workaround": "Fairness is tested by asking proponents (e.g. Kastrup-sympathetic forums for analytic idealism) whether they'd accept the page."
+        },
+        {
+          "tier": 3,
+          "text": "Critique Tononi, Chalmers and Kastrup from their original texts",
+          "proof": "Three 800-word critiques, each quoting the original (Tononi 2008 manifesto / IIT 3.0, Chalmers 1995 and The Conscious Mind, Kastrup 2018), stating the target premise with page refs and arguing against it. At least one critique posted for feedback with no 'you misread the text' correction.",
+          "workaround": ""
+        },
+        {
+          "tier": 4,
+          "text": "Calculate phi for a small network and explain the critics' case against it",
+          "proof": "A Jupyter notebook using PyPhi that reproduces the documentation's example network value, then computes phi for 3 networks of your own and explains the differences; plus a 1,000-word explainer of Aaronson's expander-grid objection, the 2023 'pseudoscience' letter and IIT proponents' replies, and the 2025 Cogitate adversarial-collaboration results.",
+          "workaround": ""
+        },
+        {
+          "tier": 5,
+          "text": "Publish a peer-reviewed paper",
+          "proof": "Acceptance in a peer-reviewed venue such as Journal of Consciousness Studies or Neuroscience of Consciousness."
+        },
+        {
+          "tier": 6,
+          "text": "Lead an experiment that tests rival theories",
+          "proof": "PI on a preregistered adversarial or theory-testing experiment."
+        },
+        {
+          "tier": 7,
+          "text": "Originate a theory the field tests",
+          "proof": "A theory of your own that independent labs design experiments to test."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "con-chalmers-{n}",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Chalmers 1995 'Facing Up to the Problem of Consciousness', part {n}",
+      "outcome": "{learn}",
+      "items": [
+        { "type": "paper", "title": "David Chalmers (1995) 'Facing Up to the Problem of Consciousness', JCS 2(3): {t}", "url": "https://consc.net/papers/facing.html", "learn": "{learn}" }
+      ],
+      "each": [
+        { "t": "sections 1–4 (easy vs hard problem; functional explanation)", "learn": "Write the hard-problem argument as numbered premises (explaining functions leaves 'why is it accompanied by experience?'). Pass = 5 easy problems listed and the argument valid as written." },
+        { "t": "sections 5–7 (nonreductive theory, the three principles)", "learn": "Write one line each for structural coherence, organizational invariance (fading/dancing qualia), double-aspect theory of information. Pass = all three correct against the text." }
+      ]
+    },
+    {
+      "id": "con-dennett-reply",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "The deflationary reply: Dennett 'Facing Backwards on the Problem of Consciousness'",
+      "outcome": "One paragraph stating Dennett's 'vitalism' analogy and why he says the hard problem is an artefact; one paragraph on how Chalmers would reply. Pass = both paragraphs written without strawmanning either side.",
+      "items": [
+        { "type": "paper", "title": "Daniel Dennett (1996) 'Facing Backwards on the Problem of Consciousness', JCS 3(1)", "learn": "The vitalism analogy; why listing the easy problems might exhaust what needs explaining." }
+      ]
+    },
+    {
+      "id": "con-review",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Map of the field: Seth & Bayne 2022",
+      "outcome": "A table with a row per theory family (higher-order, global workspace, re-entry and predictive processing, IIT) and columns: core claim, key brain signature, what it explains well, main weakness. Pass = every cell filled from the paper.",
+      "items": [
+        { "type": "paper", "title": "Anil Seth & Tim Bayne (2022) 'Theories of consciousness', Nature Reviews Neuroscience 23", "learn": "The four families and how each answers which states are conscious and why." }
+      ]
+    },
+    {
+      "id": "con-theory-{n}",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "Theory {n}: {t}",
+      "outcome": "Three-sentence summary (claim, mechanism, evidence) plus the best single objection. Pass = summary matches the source's own abstract or intro on every point.",
+      "items": [],
+      "each": [
+        { "t": "Global Workspace / Global Neuronal Workspace",
+          "items": [ { "type": "book", "title": "Stanislas Dehaene — Consciousness and the Brain, ch.5 'Theorizing Consciousness'", "learn": "Ignition, broadcast and the P3b signature; why conscious access is all-or-none." } ] },
+        { "t": "Integrated Information Theory",
+          "items": [ { "type": "paper", "title": "Tononi, Boly, Massimini & Koch (2016) 'Integrated information theory: from consciousness to its physical substrate', Nature Reviews Neuroscience", "learn": "The five axioms and postulates; phi as integrated cause-effect power; posterior hot zone prediction." } ] },
+        { "t": "Higher-order theories",
+          "items": [ { "type": "article", "title": "SEP — Higher-Order Theories of Consciousness", "url": "https://plato.stanford.edu/entries/consciousness-higher/", "learn": "HOT vs HOP; Rosenthal's higher-order thought; the 'empty higher-order state' problem." } ] },
+        { "t": "Predictive processing ('controlled hallucination')",
+          "items": [ { "type": "paper", "title": "Andy Clark (2013) 'Whatever next? Predictive brains, situated agents, and the future of cognitive science', Behavioral and Brain Sciences 36", "learn": "Hierarchical prediction error minimisation; precision weighting; why PP is a theory of perception more than of consciousness per se." },
+                     { "type": "video", "title": "Anil Seth — 'Your brain hallucinates your conscious reality' (TED 2017)", "learn": "Seth's beast-machine view: experience as the brain's best guess, interoception and selfhood." } ] },
+        { "t": "Illusionism",
+          "items": [ { "type": "paper", "title": "Keith Frankish (2016) 'Illusionism as a Theory of Consciousness', JCS 23(11-12)", "learn": "Phenomenal consciousness as an introspective illusion; quasi-phenomenal properties; the illusion problem." } ] },
+        { "t": "Idealisms (overview)",
+          "items": [ { "type": "article", "title": "SEP — Idealism", "url": "https://plato.stanford.edu/entries/idealism/", "learn": "Metaphysical vs epistemological idealism; Berkeley's subjective idealism vs modern cosmopsychism and analytic idealism." } ] }
+      ]
+    },
+    {
+      "id": "con-t1-milestone",
+      "track": "main", "tier": 1, "mode": "mind", "kind": "milestone", "min": 40, "grants": 1,
+      "title": "Tier 1 proof: hard problem + theories, closed book",
+      "outcome": "30 minutes closed book: hard problem argument + 3 sentences per theory (GWT, IIT, HOT, PP, illusionism, idealism). Pass = every core claim correct against Chalmers 1995 and Seth & Bayne 2022.",
+      "items": [
+        { "type": "drill", "title": "Blank-page recall, then check", "learn": "Mark any theory you confused with another and re-read only that source." }
+      ]
+    },
+    {
+      "id": "con-template",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "practice", "min": 40,
+      "title": "Fair-comparison template and a test run on physicalism",
+      "outcome": "Write the six-heading template (core claim; what consciousness is; relation to the physical; main argument; best objection; what would count against it) and fill it for type-B physicalism. Pass = one page, every heading cited.",
+      "items": [
+        { "type": "article", "title": "SEP — Physicalism", "url": "https://plato.stanford.edu/entries/physicalism/", "learn": "A neutral source to practise the template on before the four target views." }
+      ]
+    },
+    {
+      "id": "con-cmp-{n}",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "project", "min": 40,
+      "title": "Fair comparison: {t}",
+      "outcome": "{learn}",
+      "items": [],
+      "each": [
+        { "t": "IIT, read", "learn": "Read the axioms and postulates and the mechanism-level definition of phi. Notes under all six template headings, each with a page cite.",
+          "items": [ { "type": "paper", "title": "Albantakis et al. (2023) 'Integrated information theory (IIT) 4.0', PLoS Computational Biology", "learn": "Axioms of existence, intrinsicality, information, integration, exclusion, composition; the 'complex' and 'Φ-structure'." } ] },
+        { "t": "IIT, one page", "learn": "Write the one-page IIT comparison. Pass = ≤1 page, six headings, and the objection is one IIT proponents acknowledge in print.",
+          "items": [ { "type": "drill", "title": "Template + IIT notes", "learn": "Steelman first, then the objection." } ] },
+        { "t": "Analytic idealism, read", "learn": "Read Kastrup's argument. Notes under all six headings with page cites.",
+          "items": [ { "type": "paper", "title": "Bernardo Kastrup (2018) 'The Universe in Consciousness', Journal of Consciousness Studies 25(5-6)", "learn": "Cosmopsychism; dissociation (DID) as the answer to the decombination problem; the physical world as the extrinsic appearance of mental processes." } ] },
+        { "t": "Analytic idealism, one page", "learn": "Write the one-page analytic idealism comparison. Pass = ≤1 page; objection (e.g. explanatory payoff, or DID-as-model) stated in a form Kastrup addresses.",
+          "items": [ { "type": "drill", "title": "Template + Kastrup notes", "learn": "Separate the metaphysical claim from the empirical analogies." } ] },
+        { "t": "Subjective idealism (Berkeley), read", "learn": "Read Principles §§1–33 and the First Dialogue. Notes under all six headings with section refs.",
+          "items": [ { "type": "book", "title": "Berkeley — A Treatise Concerning the Principles of Human Knowledge §§1–33; Three Dialogues, First Dialogue (free at earlymoderntexts.com)", "url": "https://www.earlymoderntexts.com/", "learn": "Esse est percipi; the master argument (§23); the attack on the primary/secondary distinction." },
+                     { "type": "article", "title": "SEP — George Berkeley", "url": "https://plato.stanford.edu/entries/berkeley/", "learn": "Check your reading of the master argument." } ] },
+        { "t": "Subjective idealism, one page", "learn": "Write the one-page Berkeley comparison. Pass = master argument in numbered premises; God's role in continuity stated.",
+          "items": [ { "type": "drill", "title": "Template + Berkeley notes", "learn": "Contrast with Kastrup in one sentence: one mind vs many finite minds plus God." } ] },
+        { "t": "Emergentism, read", "learn": "Read on weak vs strong emergence. Notes under all six headings.",
+          "items": [ { "type": "article", "title": "SEP — Emergent Properties", "url": "https://plato.stanford.edu/entries/properties-emergent/", "learn": "British emergentism (Broad); downward causation and Kim's exclusion argument." },
+                     { "type": "paper", "title": "David Chalmers (2006) 'Strong and Weak Emergence'", "learn": "Why consciousness is Chalmers' only candidate for strong emergence." } ] },
+        { "t": "Emergentism, one page", "learn": "Write the one-page emergentism comparison. Pass = Kim's exclusion argument stated as the best objection, with the emergentist's reply.",
+          "items": [ { "type": "drill", "title": "Template + emergence notes", "learn": "Distinguish emergentism from physicalism and from dualism in one sentence each." } ] }
+      ]
+    },
+    {
+      "id": "con-t2-milestone",
+      "track": "main", "tier": 2, "mode": "mind", "kind": "milestone", "min": 40, "grants": 2,
+      "title": "Tier 2 proof: four fair pages, checked by readers",
+      "outcome": "Post the four pages (r/PhilosophyofMind, r/askphilosophy, or a forum where each view's proponents are active). Pass = no 'strawman' verdict from a proponent; fix any factual correction.",
+      "items": [
+        { "type": "topic", "title": "r/PhilosophyofMind", "url": "https://www.reddit.com/r/PhilosophyofMind/", "learn": "Feedback on fairness from people who hold each view." }
+      ]
+    },
+    {
+      "id": "con-crit-{n}",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "project", "min": 40,
+      "title": "Critique from the original: {t}",
+      "outcome": "{learn}",
+      "items": [],
+      "each": [
+        { "t": "Tononi, read", "learn": "Read the manifesto; list the 3 premises you find weakest with page refs.",
+          "items": [ { "type": "paper", "title": "Giulio Tononi (2008) 'Consciousness as integrated information: a provisional manifesto', Biological Bulletin 215", "learn": "How axioms are claimed to be self-evident, and how phi is derived from them; the photodiode and camera examples." } ] },
+        { "t": "Tononi, write", "learn": "800-word critique targeting one premise (e.g. that the axioms are self-evident and uniquely fix the postulates). Pass = premise quoted with page ref and an argument, not just an assertion.",
+          "items": [ { "type": "drill", "title": "Your Tononi notes", "learn": "One target, one argument, one anticipated reply." } ] },
+        { "t": "Chalmers, read", "learn": "Read the naturalistic dualism chapter; list the steps of the conceivability (zombie) argument with page refs.",
+          "items": [ { "type": "book", "title": "David Chalmers — The Conscious Mind (1996), ch.3 'Can Consciousness Be Reductively Explained?' and ch.4 'Naturalistic Dualism'", "learn": "The zombie and knowledge arguments; why Chalmers accepts property dualism with psychophysical laws." } ] },
+        { "t": "Chalmers, write", "learn": "800-word critique of one step (e.g. conceivability to possibility, or the paradox of phenomenal judgement). Pass = step quoted, with a published counter-move (type-B physicalism or illusionism) developed in your words.",
+          "items": [ { "type": "drill", "title": "Your Chalmers notes", "learn": "Engage his own anticipated replies in the chapter." } ] },
+        { "t": "Kastrup, write", "learn": "Re-read Kastrup 2018 sections on dissociation; write an 800-word critique (e.g. does DID explain why other minds and the brain-mind correlation look as they do?). Pass = quotes and page refs, and you state what Kastrup would reply.",
+          "items": [ { "type": "paper", "title": "Bernardo Kastrup (2018) 'The Universe in Consciousness', JCS 25(5-6)", "learn": "The precise claim about dissociation and the brain as the image of a dissociative process." } ] }
+      ]
+    },
+    {
+      "id": "con-t3-milestone",
+      "track": "main", "tier": 3, "mode": "mind", "kind": "milestone", "min": 40, "grants": 3,
+      "title": "Tier 3 proof: three critiques, one checked",
+      "outcome": "All three critiques done with page refs; post one for feedback (r/PhilosophyofMind or a philosophy Discord). Pass = no 'you misread the text' correction left unfixed.",
+      "items": [
+        { "type": "drill", "title": "Critique audit", "learn": "Every target premise is quoted and cited." }
+      ]
+    },
+    {
+      "id": "con-pyphi-setup",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "practice", "min": 40,
+      "title": "PyPhi: install and run the documented example",
+      "outcome": "Install PyPhi in a clean env (use an older Python such as 3.8 via uv/conda if pip fails on current Python), build the docs' example 3-node network, compute big Phi, and match the value shown in the docs. Pass = your value equals the documented one.",
+      "items": [
+        { "type": "tool", "title": "PyPhi documentation (installation and 'Getting started' example)", "url": "https://pyphi.readthedocs.io/", "learn": "Network from TPM + connectivity matrix; Subsystem; pyphi.compute.phi; little-endian state ordering." }
+      ]
+    },
+    {
+      "id": "con-pyphi-own",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "project", "min": 40,
+      "title": "PyPhi: phi for three networks you design",
+      "outcome": "Notebook computing Phi for (a) 3 nodes in a feed-forward chain, (b) 3 nodes with full recurrent OR/AND/XOR, (c) 2 disconnected pairs; explain why (a) and (c) give 0. Pass = results match IIT's prediction that feed-forward and disconnected systems have zero Phi.",
+      "items": [
+        { "type": "tool", "title": "PyPhi — building a TPM by hand", "url": "https://pyphi.readthedocs.io/", "learn": "Write state-by-node TPMs for logic gates; check the minimum information partition." }
+      ]
+    },
+    {
+      "id": "con-critics-{n}",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "learn", "min": 40,
+      "title": "The critics' case: {t}",
+      "outcome": "{learn}",
+      "items": [],
+      "each": [
+        { "t": "Aaronson's expander-grid objection", "learn": "Write the reductio in numbered steps (a simple expander graph or 2D grid of XOR gates has larger Phi than a human brain), plus Tononi's bite-the-bullet reply. Pass = both stated in their authors' terms.",
+          "items": [ { "type": "article", "title": "Scott Aaronson (2014) 'Why I Am Not An Integrated Information Theorist (or, The Unconscious Expander)'", "url": "https://scottaaronson.blog/?p=1799", "learn": "The construction, why Phi scales, and the 'pretheoretic intuitions' methodological point." } ] },
+        { "t": "The 2023 'pseudoscience' letter, replies, and the Cogitate results", "learn": "Half page each: the letter's claim (IIT is untestable as a whole, and was promoted beyond its evidence); the proponents' replies; what the 2025 Nature adversarial collaboration (GNWT vs IIT) found. Pass = each side's strongest point stated.",
+          "items": [ { "type": "paper", "title": "Fleming et al. (2023) 'The Integrated Information Theory of Consciousness as Pseudoscience', PsyArXiv", "learn": "Exactly which claims the 124 signatories object to, and why." },
+                     { "type": "paper", "title": "Cogitate Consortium (2025) 'Adversarial testing of global neuronal workspace and integrated information theories of consciousness', Nature", "learn": "Which preregistered predictions of each theory failed." },
+                     { "type": "article", "title": "Search: IIT proponents' replies to the pseudoscience letter (Tononi, Koch, et al.)", "learn": "The testability defence and the charge that the letter was not peer reviewed." } ] }
+      ]
+    },
+    {
+      "id": "con-explainer",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "project", "min": 40,
+      "title": "1,000-word explainer: computing phi and why critics doubt it",
+      "outcome": "Write 1,000 words with one figure from your notebook: what Phi measures, your results, the expander objection, the pseudoscience dispute and the adversarial results. Pass = a non-specialist reader can restate the expander objection after reading.",
+      "items": [
+        { "type": "drill", "title": "Notebook + critics notes", "learn": "Lead with your own numbers, then the critique." }
+      ]
+    },
+    {
+      "id": "con-t4-milestone",
+      "track": "main", "tier": 4, "mode": "mind", "kind": "milestone", "min": 40, "grants": 4,
+      "title": "Tier 4 proof: notebook + critics' case published",
+      "outcome": "Publish the notebook (GitHub) and explainer; it reproduces the documented example and has 3 networks of your own. Pass = notebook runs top-to-bottom clean in a fresh env.",
+      "items": [
+        { "type": "tool", "title": "GitHub repo with environment file", "learn": "Reproducibility: pinned PyPhi and Python versions." }
+      ]
+    }
+  ]
+}

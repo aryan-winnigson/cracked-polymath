@@ -1,0 +1,578 @@
+{
+  "id": "philosophy",
+  "name": "Philosophy",
+  "group": "Intellectual",
+  "glyph": "∴",
+  "comparison": "Compared with people who read philosophy.",
+  "combine": "max",
+  "summary": "Maintenance pace, but every session ends in a written argument: five classic problems via Nagel, Blackburn and the SEP, then full reads of Descartes' Meditations, Hume's Enquiry and Plato's Republic (free public-domain texts), each section reduced to a premise-conclusion map. Writing replaces seminars: a 1,500-word essay, then a 3,000-word defence against the best objection. Online readers and a self-applied marking rubric stand in for a tutor.",
+  "tracks": [
+    {
+      "id": "main",
+      "name": "Philosophy",
+      "levels": [
+        {
+          "tier": 1,
+          "text": "Explain five classic problems across metaphysics, epistemology and meta-ethics",
+          "proof": "In one 90-minute closed-book sitting, write one page each on external-world scepticism, mind-body, free will, personal identity and moral realism: the problem as numbered premises, two main responses, the best objection to each. Self-grade against the matching SEP entries' section headings (≥4/5 complete and accurate), and post one page to r/askphilosophy as 'Is this a fair summary?' with no major correction from a panelist.",
+          "workaround": ""
+        },
+        {
+          "tier": 2,
+          "text": "Read Descartes' Meditations, Hume's Enquiry and Plato's Republic in full, and write a clear essay on one",
+          "proof": "A reading log with an argument map for every Meditation, every Enquiry section and every Republic book, plus a 1,500-word essay on one text that scores ≥60 (UK 2:1) when self-marked against a published UK undergraduate philosophy marking scheme and is judged 'clear, accurate on the text' by at least one outside reader (philosophy Discord feedback channel or a reading-group peer).",
+          "workaround": "No tutor: the marking scheme plus one outside reader replace the supervision essay."
+        },
+        {
+          "tier": 3,
+          "text": "Defend a position in 3,000 words against its best objection",
+          "proof": "A 3,000-word paper (±10%) whose objection section reconstructs the strongest published objection from the original source, with a reply. At least two outside readers (a philosophy Discord's paper-feedback channel, a PhilPapers/reading-group contact, or a grad student found via r/askphilosophy) confirm the objection is stated fairly and the reply engages it; you revise once in response.",
+          "workaround": "Online readers replace a seminar; the 'best objection' test is that a defender of the objection would accept your statement of it."
+        },
+        {
+          "tier": 4,
+          "text": "Earn top marks in final-year metaphysics, epistemology and meta-ethics",
+          "proof": "Sit three 3-hour timed papers assembled from Oxford FHS / Cambridge Part II past questions in metaphysics, epistemology and ethics, marked ≥70 (first) by a paid philosophy PhD tutor.",
+          "workaround": "Not enrolled: past finals questions under exam conditions, marked by an outside academic, stand in for a final-year transcript."
+        },
+        {
+          "tier": 5,
+          "text": "Complete a strong master's thesis",
+          "proof": "A 15,000-word thesis-length paper judged distinction-level by an academic philosopher, or accepted to a refereed graduate philosophy conference."
+        },
+        {
+          "tier": 6,
+          "text": "Publish in a leading peer-reviewed journal",
+          "proof": "Acceptance in a leading general journal (e.g. Mind, Nous, Philosophical Review, Philosophy and Phenomenological Research)."
+        },
+        {
+          "tier": 7,
+          "text": "Write a paper every student reads, as Gettier did",
+          "proof": "A paper that appears on standard undergraduate syllabi and is cited across the field."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "phil-arg-basics",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Argument reconstruction: premises, validity, soundness",
+      "outcome": "Reconstruct 3 arguments from Nagel ch.2 as numbered premises and conclusion; label each valid/invalid and name the premise a critic would attack. Pass = all three valid as written.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Jim Pryor — Philosophical Terms and Methods",
+          "url": "http://www.jimpryor.net/teaching/vocab/index.html",
+          "learn": "Definitions of valid, sound, necessary/sufficient condition, a priori, reductio; how to write an argument as numbered premises."
+        },
+        {
+          "type": "book",
+          "title": "Thomas Nagel — What Does It All Mean? ch.1 'Introduction' and ch.2 'How Do We Know Anything?'",
+          "learn": "The three arguments to reconstruct: dream/scepticism, solipsism, and why we cannot step outside our own minds to check."
+        }
+      ],
+      "cost": 8
+    },
+    {
+      "id": "phil-problem-{n}",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Classic problem {n}: {t}",
+      "outcome": "Write 400 words: the problem as ≤5 numbered premises, the two main responses, and the strongest objection to each. Pass = every heading in the SEP entry's main sections maps to something you wrote.",
+      "items": [],
+      "each": [
+        {
+          "t": "Knowledge of the external world (epistemology)",
+          "items": [
+            {
+              "type": "book",
+              "title": "Blackburn — Think, ch.1 'Knowledge'",
+              "learn": "Descartes' dream and demon arguments; the gap between experience and world."
+            },
+            {
+              "type": "article",
+              "title": "SEP — Skepticism",
+              "url": "https://plato.stanford.edu/entries/skepticism/",
+              "learn": "The closure-based sceptical argument (I don't know I'm not a BIV; so I don't know I have hands); Moorean, contextualist and closure-denial responses."
+            }
+          ]
+        },
+        {
+          "t": "The mind-body problem (metaphysics)",
+          "items": [
+            {
+              "type": "book",
+              "title": "Nagel — What Does It All Mean? ch.4 'The Mind-Body Problem'; Blackburn — Think, ch.2 'Mind'",
+              "learn": "Why the taste of chocolate seems not to be a brain state; dualism vs physicalism vs functionalism in one line each."
+            },
+            {
+              "type": "article",
+              "title": "SEP — Dualism",
+              "url": "https://plato.stanford.edu/entries/dualism/",
+              "learn": "Substance vs property dualism; the interaction problem; the knowledge and conceivability arguments."
+            }
+          ]
+        },
+        {
+          "t": "Free will (metaphysics)",
+          "items": [
+            {
+              "type": "book",
+              "title": "Nagel — What Does It All Mean? ch.6 'Free Will'; Blackburn — Think, ch.3 'Free Will'",
+              "learn": "The dilemma: determinism removes control, indeterminism makes action random."
+            },
+            {
+              "type": "article",
+              "title": "SEP — Free Will",
+              "url": "https://plato.stanford.edu/entries/freewill/",
+              "learn": "Compatibilism vs libertarianism vs hard incompatibilism; Frankfurt cases; the Consequence Argument in outline."
+            }
+          ]
+        },
+        {
+          "t": "Personal identity (metaphysics)",
+          "items": [
+            {
+              "type": "book",
+              "title": "Blackburn — Think, ch.4 'The Self'",
+              "learn": "Locke's memory criterion, Reid's brave-officer objection, fission cases."
+            },
+            {
+              "type": "article",
+              "title": "SEP — Personal Identity",
+              "url": "https://plato.stanford.edu/entries/identity-personal/",
+              "learn": "Psychological vs biological (animalist) approaches; Parfit's claim that identity is not what matters."
+            }
+          ]
+        },
+        {
+          "t": "Is morality objective? (meta-ethics)",
+          "items": [
+            {
+              "type": "book",
+              "title": "Nagel — What Does It All Mean? ch.7 'Right and Wrong'; Blackburn — Think, ch.8 'What To Do'",
+              "learn": "Why 'how would you like it?' has force; relativism vs objectivity."
+            },
+            {
+              "type": "article",
+              "title": "SEP — Moral Realism",
+              "url": "https://plato.stanford.edu/entries/moral-realism/",
+              "learn": "Mackie's argument from queerness and from disagreement; realist replies; expressivism as the main anti-realist rival."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phil-t1-review",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "practice",
+      "min": 40,
+      "title": "Five problems: blank-page recall drill",
+      "outcome": "From a blank page, in 40 minutes, write the premise list for all five problems. Pass = each argument has a valid structure and the conclusion matches your session notes.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Your five 400-word explainers (closed)",
+          "learn": "Rebuild each argument without looking; mark any premise you forgot and re-read that SEP section only."
+        }
+      ]
+    },
+    {
+      "id": "phil-t1-milestone",
+      "track": "main",
+      "tier": 1,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 90,
+      "grants": 1,
+      "title": "Tier 1 proof: five problems, closed book",
+      "outcome": "90-minute closed-book: one page per problem (premises, two responses, best objection each). Self-grade ≥4/5 against SEP headings; post one to r/askphilosophy asking 'Is this a fair summary?' and get no major correction.",
+      "items": [
+        {
+          "type": "topic",
+          "title": "r/askphilosophy",
+          "url": "https://www.reddit.com/r/askphilosophy/",
+          "learn": "Panelist feedback on whether your summary misstates the problem."
+        }
+      ]
+    },
+    {
+      "id": "phil-desc-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Descartes, Meditations: {t}",
+      "outcome": "Argument map of the section's main argument (numbered premises) plus one objection in 2 sentences. Pass = map checked against SEP 'Descartes' Epistemology' and no premise missing that the SEP lists.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Descartes — Meditations on First Philosophy: {t} (Cottingham translation, or free Bennett version at earlymoderntexts.com)",
+          "url": "https://www.earlymoderntexts.com/",
+          "learn": "{learn}"
+        },
+        {
+          "type": "article",
+          "title": "SEP — Descartes' Epistemology",
+          "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+          "learn": "Check your map against the SEP's reconstruction."
+        }
+      ],
+      "each": [
+        {
+          "t": "Meditation I",
+          "learn": "The method of doubt in three waves: senses, dreaming, evil demon; what survives each."
+        },
+        {
+          "t": "Meditation II",
+          "learn": "The cogito as inference vs intuition; 'I am a thinking thing'; the wax argument's point that bodies are known by intellect."
+        },
+        {
+          "t": "Meditation III",
+          "learn": "Clear and distinct perception rule; formal vs objective reality; the trademark argument for God."
+        },
+        {
+          "t": "Meditations IV and V",
+          "learn": "Error from will outrunning intellect; the ontological argument and its triangle analogy."
+        },
+        {
+          "t": "Meditation VI",
+          "learn": "The divisibility and conceivability arguments for real distinction; the proof of external bodies via God's non-deception."
+        },
+        {
+          "t": "Objections: Arnauld's Cartesian Circle and Elisabeth's interaction problem",
+          "learn": "Fourth Objections (Arnauld): circularity of C&D rule and God; Elisabeth's 1643 letter: how can an unextended mind move a body? Write Descartes' best reply to each."
+        }
+      ]
+    },
+    {
+      "id": "phil-hume-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Hume, Enquiry concerning Human Understanding: {t}",
+      "outcome": "Argument map of the section(s) plus a one-paragraph statement of the thesis in your own words. Pass = map matches the SEP 'Hume' entry's account of the same section.",
+      "items": [
+        {
+          "type": "book",
+          "title": "Hume — An Enquiry concerning Human Understanding, {t} (free: Project Gutenberg or earlymoderntexts.com)",
+          "url": "https://www.gutenberg.org/ebooks/9662",
+          "learn": "{learn}"
+        },
+        {
+          "type": "article",
+          "title": "SEP — David Hume",
+          "url": "https://plato.stanford.edu/entries/hume/",
+          "learn": "Compare your reconstruction with the SEP's."
+        }
+      ],
+      "each": [
+        {
+          "t": "Sections I–III",
+          "learn": "Impressions vs ideas; the copy principle and its missing-shade-of-blue exception; the three principles of association."
+        },
+        {
+          "t": "Section IV",
+          "learn": "Relations of ideas vs matters of fact (Hume's fork); the problem of induction as a dilemma: demonstrative vs probable reasoning both fail."
+        },
+        {
+          "t": "Sections V–VII",
+          "learn": "Custom as the sceptical solution; belief as a feeling; the idea of necessary connexion traced to an internal impression; the two definitions of cause."
+        },
+        {
+          "t": "Section VIII",
+          "learn": "Liberty and necessity: the compatibilist reconciliation and its definition of liberty as a power of acting according to the will."
+        },
+        {
+          "t": "Sections IX–XII",
+          "learn": "Section X on miracles: the proportioning argument and the four empirical reasons; Section XII: mitigated scepticism and 'commit it then to the flames'."
+        }
+      ]
+    },
+    {
+      "id": "phil-rep-{n}",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Plato, Republic Book {t}",
+      "outcome": "One-page note: the book's main argument as numbered premises, the key image or analogy, and one objection. Pass = the note names every argument listed for this book in a standard study guide (e.g. Annas or Reeve's book introduction).",
+      "items": [
+        {
+          "type": "book",
+          "title": "Plato — Republic Book {t} (Grube/Reeve, or free Jowett translation on Project Gutenberg)",
+          "url": "https://www.gutenberg.org/ebooks/1497",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "I",
+          "learn": "Cephalus' and Polemarchus' definitions refuted; Thrasymachus' 'justice is the advantage of the stronger' and Socrates' function argument."
+        },
+        {
+          "t": "II",
+          "learn": "Glaucon's three classes of goods; the Ring of Gyges; the city-soul analogy; the healthy city vs the feverish city."
+        },
+        {
+          "t": "III",
+          "learn": "Censorship of poetry in education; the guardians' way of life; the noble lie (myth of the metals)."
+        },
+        {
+          "t": "IV",
+          "learn": "The four virtues in the city; the principle of opposites and the tripartite soul; justice as each part doing its own work."
+        },
+        {
+          "t": "V",
+          "learn": "The three waves: women guardians, abolition of the family, philosopher-kings; knowledge vs opinion argument."
+        },
+        {
+          "t": "VI",
+          "learn": "Why philosophers are useless or vicious; the ship of state; the Form of the Good; the Sun and Divided Line."
+        },
+        {
+          "t": "VII",
+          "learn": "The Cave allegory mapped onto the Line; the mathematical curriculum and why the philosopher must return."
+        },
+        {
+          "t": "VIII",
+          "learn": "Decline sequence: timocracy, oligarchy, democracy, tyranny, each with its matching soul."
+        },
+        {
+          "t": "IX",
+          "learn": "The tyrannical soul; the three proofs that the just life is happiest (incl. 729 times more pleasant)."
+        },
+        {
+          "t": "X",
+          "learn": "Art as imitation at third remove; the immortality argument; the Myth of Er and what it adds to the defence of justice."
+        }
+      ]
+    },
+    {
+      "id": "phil-essay-plan",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Essay 1: pick a question and outline",
+      "outcome": "One-sentence thesis on a question about one text (e.g. 'Does Hume's Section IV show that inductive beliefs are unjustified?'), plus a 5-part outline with word budgets totalling 1,500. Pass = the thesis is falsifiable (someone could reasonably deny it).",
+      "items": [
+        {
+          "type": "article",
+          "title": "Jim Pryor — Guidelines on Writing a Philosophy Paper",
+          "url": "http://www.jimpryor.net/teaching/guidelines/writing.html",
+          "learn": "Structure: thesis up front, argument, objection, reply; 'write for a lazy, stupid and mean reader'."
+        }
+      ]
+    },
+    {
+      "id": "phil-essay-draft",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Essay 1: full 1,500-word draft",
+      "outcome": "Complete draft of 1,350–1,650 words with at least two direct citations to the text by section number. Pass = word count met and every paragraph's first sentence states its role.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Your outline and argument maps from the reading log",
+          "learn": "Turn each outline part into one or two paragraphs; quote, then explain, then evaluate."
+        }
+      ]
+    },
+    {
+      "id": "phil-essay-revise",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Essay 1: revise against a marking scheme, get one reader",
+      "outcome": "Self-mark against a published UK undergraduate philosophy marking scheme (search 'philosophy essay marking criteria first class 2:1'), fix the two weakest criteria, and send to one outside reader (philosophy Discord feedback channel or peer). Pass = self-mark ≥60.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "UK university philosophy essay marking criteria (any department's published scheme)",
+          "learn": "What separates 60 from 70: independent critical evaluation and anticipating objections."
+        }
+      ]
+    },
+    {
+      "id": "phil-t2-milestone",
+      "track": "main",
+      "tier": 2,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 2,
+      "title": "Tier 2 proof: reading log complete + essay accepted",
+      "outcome": "Reading log has a map for all 6 Meditations, all 12 Enquiry sections and all 10 Republic books; final essay self-marked ≥60 and one outside reader calls it clear and accurate on the text.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Reading-log audit",
+          "learn": "Tick every section; re-do any missing map before claiming the tier."
+        }
+      ]
+    },
+    {
+      "id": "phil-def-thesis",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Defence paper: choose thesis and identify the best objection",
+      "outcome": "Thesis sentence plus the best objection in numbered premises with its original source (default: defend compatibilism against van Inwagen's Consequence Argument). Pass = the objection is the one the SEP entry treats as the main challenge.",
+      "items": [
+        {
+          "type": "article",
+          "title": "SEP — Compatibilism (sections on the Consequence Argument)",
+          "url": "https://plato.stanford.edu/entries/compatibilism/",
+          "learn": "Which objection to compatibilism is treated as strongest, and the main families of reply."
+        }
+      ]
+    },
+    {
+      "id": "phil-def-objection",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Defence paper: read the objection in the original",
+      "outcome": "Reconstruct the objection from the original paper with page references; write a one-paragraph version its author would sign. Pass = every premise has a page cite.",
+      "items": [
+        {
+          "type": "paper",
+          "title": "Peter van Inwagen (1975) 'The Incompatibility of Free Will and Determinism', Philosophical Studies 27",
+          "learn": "The three formal arguments; the rule beta (transfer of powerlessness) premise that later replies target."
+        }
+      ]
+    },
+    {
+      "id": "phil-def-replies",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "learn",
+      "min": 40,
+      "title": "Defence paper: read the best existing replies",
+      "outcome": "Half-page on each reply: what premise it denies and why. Choose the reply you will develop and state what you add. Pass = you can say in one sentence how your reply differs from both.",
+      "items": [
+        {
+          "type": "paper",
+          "title": "David Lewis (1981) 'Are We Free to Break the Laws?', Theoria 47",
+          "learn": "Weak vs strong ability to break laws; why the 'local miracle' reply blocks a premise."
+        },
+        {
+          "type": "paper",
+          "title": "Harry Frankfurt (1969) 'Alternate Possibilities and Moral Responsibility', Journal of Philosophy 66",
+          "learn": "Frankfurt cases: responsibility without the ability to do otherwise."
+        }
+      ]
+    },
+    {
+      "id": "phil-def-outline",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Defence paper: 3,000-word outline",
+      "outcome": "Outline with word budgets: intro 300, position 700, objection 700, reply 900, counter-reply and conclusion 400. Pass = budgets sum to 3,000 and the objection section comes before the reply.",
+      "items": [
+        {
+          "type": "article",
+          "title": "Jim Pryor — Guidelines on Writing a Philosophy Paper (sections on objections)",
+          "url": "http://www.jimpryor.net/teaching/guidelines/writing.html",
+          "learn": "How to state an objection at full strength before replying."
+        }
+      ]
+    },
+    {
+      "id": "phil-def-draft-{n}",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Defence paper: draft part {n} ({t})",
+      "outcome": "Write about 1,000 words covering {t}. Pass = word target met and every claim about the objection cites a page.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Outline and reading notes",
+          "learn": "{learn}"
+        }
+      ],
+      "each": [
+        {
+          "t": "intro and position",
+          "learn": "State the thesis in the first paragraph and define key terms precisely."
+        },
+        {
+          "t": "the objection at full strength",
+          "learn": "Write the objection so its defender would accept it; no straw."
+        },
+        {
+          "t": "reply, counter-reply, conclusion",
+          "learn": "Reply to the strongest premise; then give the objector's best comeback and answer it."
+        }
+      ]
+    },
+    {
+      "id": "phil-def-feedback",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "project",
+      "min": 40,
+      "title": "Defence paper: tighten and send to two readers",
+      "outcome": "Cut to 2,700–3,300 words, check every premise is stated once, and send to two outside readers asking 'Is the objection stated at its strongest? Does the reply engage it?'. Pass = two readers have it.",
+      "items": [
+        {
+          "type": "topic",
+          "title": "Philosophy Discord paper-feedback channel, reading group or grad-student contact via r/askphilosophy",
+          "learn": "Readers who know the free-will literature."
+        }
+      ]
+    },
+    {
+      "id": "phil-t3-milestone",
+      "track": "main",
+      "tier": 3,
+      "mode": "mind",
+      "kind": "milestone",
+      "min": 40,
+      "grants": 3,
+      "title": "Tier 3 proof: defence paper confirmed by readers",
+      "outcome": "Revise once in response to feedback; both readers confirm the objection is fair and the reply engages it. Final paper archived.",
+      "items": [
+        {
+          "type": "drill",
+          "title": "Reader feedback log",
+          "learn": "List each criticism and the change you made."
+        }
+      ]
+    }
+  ]
+}

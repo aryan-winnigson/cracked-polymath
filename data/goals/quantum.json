@@ -1,0 +1,500 @@
+{
+ "id": "quantum",
+ "name": "Quantum physics",
+ "group": "Intellectual",
+ "glyph": "ψ",
+ "comparison": "Compared with people who read about it.",
+ "combine": "max",
+ "summary": "Start myth-free and conceptual with Susskind's Theoretical Minimum, Mermin and Aaronson, and prove it with a recorded explanation checked against a written list of myths. Then do MIT 8.04 OCW plus Griffiths 2.2 and 4.4 to a sealed timed problem set on the box and spin-1/2. The Griffiths chapter units are the backlog leading to tier 3. Relies on the 2×2 linear algebra from the maths goal.",
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Quantum physics",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Explain superposition, measurement and entanglement without the common myths",
+     "proof": "Record a 10-min unscripted explanation of superposition, measurement (Born rule) and entanglement + Bell/CHSH; it must correctly rebut 8 listed myths (observer = consciousness, particle 'is in two places', entanglement sends signals, uncertainty = measurement disturbance, etc.). Self-grade against the myth checklist and a written CHSH derivation (2√2 vs 2) done from memory.",
+     "workaround": "No examiner available: the myth checklist + a derivation from memory is a stricter test than a conversation, and the recording is reviewable later."
+    },
+    {
+     "tier": 2,
+     "text": "Solve particle-in-a-box and spin-1/2 problems",
+     "proof": "Timed (90 min) set of 6 unseen problems drawn from MIT 8.04 problem sets/exams and Griffiths ch. 2.2 and 4.4: infinite well energies/expectation values/time evolution, Stern–Gerlach sequences, spin precession; ≥5 correct vs official solutions."
+    },
+    {
+     "tier": 3,
+     "text": "Work through Griffiths' Introduction to Quantum Mechanics with its problems",
+     "proof": "Griffiths ch. 1–5 completed with ≥60% of end-of-chapter problems attempted and ≥75% of those correct (checked against the solutions manual), plus a timed MIT 8.04 final ≥60%."
+    },
+    {
+     "tier": 4,
+     "text": "Solve graduate problems at the level of Sakurai's textbook",
+     "proof": "Timed MIT 8.321 or 8.05 final ≥60% with solutions."
+    },
+    {
+     "tier": 5,
+     "text": "Calculate one-loop corrections in quantum field theory",
+     "proof": "Reproduce the one-loop electron g−2 (Schwinger term) and QED vacuum polarisation from Peskin & Schroeder ch. 6–7 independently."
+    },
+    {
+     "tier": 6,
+     "text": "Publish original QFT research",
+     "proof": "First-author QFT paper in a peer-reviewed journal."
+    },
+    {
+     "tier": 7,
+     "text": "Do work at Nobel level",
+     "proof": "Recognition at Nobel level."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "qm-prereq",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Complex numbers and 2×2 linear algebra for QM",
+   "outcome": "Compute 10 exercises: complex modulus/phase, eigenvalues/eigenvectors of σx, σy, σz, normalisation, inner products; all 10 correct.",
+   "items": [
+    {
+     "type": "video",
+     "title": "3Blue1Brown — Essence of Linear Algebra, ch. 14 (Eigenvectors and eigenvalues)",
+     "learn": "Eigenvectors as directions unchanged by a map — the core picture behind measurement."
+    },
+    {
+     "type": "topic",
+     "title": "Pauli matrices σx, σy, σz",
+     "learn": "Write them, their eigenvalues ±1 and eigenvectors."
+    }
+   ]
+  },
+  {
+   "id": "qm-tm-{n}",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Theoretical Minimum QM {n}: {t}",
+   "outcome": "Do the book's exercises for this lecture (Susskind & Friedman, Quantum Mechanics: The Theoretical Minimum, matching chapter); ≥80% correct; write a 5-line summary without notes.",
+   "items": [
+    {
+     "type": "video",
+     "title": "Leonard Susskind — Stanford 'Theoretical Minimum: Quantum Mechanics' lecture {n} (YouTube)",
+     "learn": "{learn}"
+    },
+    {
+     "type": "book",
+     "title": "Susskind & Friedman — Quantum Mechanics: The Theoretical Minimum, ch. {n} (library or used)",
+     "learn": "Exercises at the matching chapter."
+    }
+   ],
+   "each": [
+    {
+     "t": "Systems and experiments: spin, qubits and why classical logic fails",
+     "learn": "A spin measurement gives ±1; repeated measurements; why the apparatus orientation matters; state vs measurement outcome."
+    },
+    {
+     "t": "Quantum states as vectors: bras, kets, inner products",
+     "learn": "Complex vector space, |u⟩, |d⟩, |r⟩, |l⟩, |i⟩, |o⟩ as superpositions; probabilities = |⟨a|b⟩|²."
+    },
+    {
+     "t": "Principles of QM: observables as Hermitian operators",
+     "learn": "Eigenvalues = possible outcomes; eigenvectors orthogonal; Pauli matrices; the 4 postulates."
+    },
+    {
+     "t": "Time evolution and the Schrödinger equation",
+     "learn": "Unitarity, Hamiltonian as generator; why |ψ| evolves deterministically and only measurement is probabilistic."
+    },
+    {
+     "t": "Uncertainty and time dependence",
+     "learn": "Robertson uncertainty from commutators — a property of states, not clumsy measurement; spin precession in a field."
+    },
+    {
+     "t": "Combining systems: entanglement",
+     "learn": "Tensor product; product vs entangled states; singlet; reduced density matrix of half a singlet is maximally mixed."
+    },
+    {
+     "t": "Entanglement and measurement; locality",
+     "learn": "Why entanglement cannot transmit signals (no-signalling from reduced density matrix); correlation ≠ causation."
+    }
+   ]
+  },
+  {
+   "id": "qm-bell",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Bell's theorem and CHSH",
+   "outcome": "Derive the CHSH bound |S| ≤ 2 for local hidden variables and S = 2√2 for the singlet with optimal angles, on paper without notes.",
+   "items": [
+    {
+     "type": "paper",
+     "title": "N. David Mermin — 'Is the moon there when nobody looks? Reality and the quantum theory', Physics Today 1985",
+     "learn": "Mermin's device: a no-maths version of Bell; why local instruction sets fail."
+    },
+    {
+     "type": "article",
+     "title": "Scott Aaronson — Quantum Computing Since Democritus, Lecture 9 (Quantum) and Lecture 12 (Bell inequalities)",
+     "learn": "QM as 'probability with complex amplitudes and the 2-norm'; CHSH game win probability cos²(π/8) ≈ 0.85 vs 0.75."
+    }
+   ]
+  },
+  {
+   "id": "qm-interp",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Measurement problem and interpretations, fairly",
+   "outcome": "Write one paragraph each on Copenhagen, many-worlds, pilot-wave (Bohm) and objective collapse (GRW): what each says happens at measurement and its main cost; ≤ 120 words each.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Stanford Encyclopedia of Philosophy — 'Philosophical Issues in Quantum Theory' (sections on the measurement problem)",
+     "learn": "What exactly the measurement problem is; that the interpretations agree on all standard predictions."
+    },
+    {
+     "type": "video",
+     "title": "Sean Carroll — 'The Many Worlds of Quantum Mechanics' talk (Royal Institution)",
+     "learn": "Decoherence explains why we don't see superpositions but not, by itself, single outcomes."
+    }
+   ]
+  },
+  {
+   "id": "qm-myths",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Myth checklist: write rebuttals",
+   "outcome": "Write 2–4 sentence correct rebuttals for 8 myths (consciousness causes collapse; particle is in two places at once; entanglement is FTL signalling; uncertainty = disturbance; quantum = randomness everywhere; 'observation' needs a human; quantum computers try all answers in parallel; wavefunction is a physical wave in 3D space for N particles). All 8 defensible against the TM book/Aaronson.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Myth checklist (your own document, kept for the T1 proof)",
+     "learn": "Precise language: amplitudes, basis, measurement, no-signalling."
+    },
+    {
+     "type": "article",
+     "title": "SMBC × Scott Aaronson — 'The Talk' (comic about quantum computing)",
+     "learn": "Why quantum computers are not 'try every answer in parallel': interference must cancel wrong answers."
+    }
+   ]
+  },
+  {
+   "id": "qm-t1",
+   "track": "main",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Milestone T1: 10-minute myth-free explanation",
+   "outcome": "Record a 10-min unscripted explanation (superposition, Born rule measurement, entanglement, Bell/CHSH); replay and check against the myth checklist — zero myths stated, CHSH derived correctly on paper → tier 1.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Phone voice recorder + myth checklist",
+     "learn": "Proof of tier 1."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "qm-804-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "MIT 8.04 (Adams, 2013): {t}",
+   "outcome": "Watch the listed lectures (1.5×) and solve the matching problem(s) from that week's 8.04 problem set; ≥70% vs official solutions.",
+   "items": [
+    {
+     "type": "course",
+     "title": "MIT 8.04 Quantum Physics I, Spring 2013 (Allan Adams) — {t}",
+     "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "Wavefunctions, Born rule and operators (lectures 1–4)",
+     "learn": "ψ(x) as amplitude; |ψ|² as probability density; normalisation; x̂ and p̂ = −iħ∂x; expectation values."
+    },
+    {
+     "t": "Schrödinger equation and stationary states (lectures 5–7)",
+     "learn": "Separation of variables → time-independent SE; stationary states e^{−iEt/ħ}; superpositions evolve non-trivially."
+    },
+    {
+     "t": "Infinite square well (lectures 7–8)",
+     "learn": "Boundary conditions → ψn = √(2/a) sin(nπx/a), En = n²π²ħ²/(2ma²); orthonormality; expansion coefficients cn."
+    },
+    {
+     "t": "Finite well, scattering and tunnelling (lectures 9–12)",
+     "learn": "Bound vs scattering states; transcendental equation for finite well; transmission coefficient qualitatively."
+    },
+    {
+     "t": "Harmonic oscillator, ladder operators (lectures 12–13)",
+     "learn": "a±, [a−, a+] = 1, En = (n+½)ħω; ground-state Gaussian."
+    }
+   ]
+  },
+  {
+   "id": "qm-box-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Griffiths ch. 2.2 box problems, set {n}",
+   "outcome": "Solve the listed Griffiths problems; ≥ all but one correct against the solutions manual (or 8.04 solutions for equivalents).",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Griffiths & Schroeter, Introduction to Quantum Mechanics (3rd ed.) ch. 2 problems — {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "2.4, 2.5, 2.7",
+     "learn": "⟨x⟩, ⟨p⟩, Δx Δp for box states; time evolution of a two-state superposition; sloshing frequency (E2−E1)/ħ."
+    },
+    {
+     "t": "2.8, 2.9, 2.38 (expanding well)",
+     "learn": "Expanding an arbitrary initial ψ(x,0) in box eigenstates; probability of measuring each En."
+    },
+    {
+     "t": "Python: plot |ψ(x,t)|² for a superposition and check normalisation numerically",
+     "learn": "numpy/matplotlib animation of a box superposition; verify Σ|cn|² = 1 to 1e-6."
+    }
+   ]
+  },
+  {
+   "id": "qm-spin-{n}",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Spin-1/2, part {n}: {t}",
+   "outcome": "Solve the listed problems; ≥80% correct vs solutions.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Griffiths & Schroeter (3rd ed.) ch. 4.4 Spin — {t}",
+     "learn": "{learn}"
+    },
+    {
+     "type": "course",
+     "title": "MIT 8.04 Spring 2016 (Zwiebach) / 8.05 notes on spin as cross-check",
+     "learn": "Same results in Dirac notation."
+    }
+   ],
+   "each": [
+    {
+     "t": "spinors, Pauli matrices, measurement along arbitrary axis (Problems 4.29, 4.31)",
+     "learn": "χ = (a, b); S = (ħ/2)σ; eigenstates of S·n̂; P(+) = cos²(θ/2)."
+    },
+    {
+     "t": "Larmor precession and Stern–Gerlach (Problems 4.33, 4.34; Example 4.3)",
+     "learn": "H = −γB·S; ⟨S⟩ precesses at ω = γB0; sequential Stern–Gerlach outcomes."
+    },
+    {
+     "t": "adding two spins: singlet and triplet (Problems 4.35, 4.36)",
+     "learn": "Clebsch–Gordan for ½⊗½; singlet antisymmetry; link back to CHSH correlations."
+    }
+   ]
+  },
+  {
+   "id": "qm-twostate",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Two-state systems and time evolution",
+   "outcome": "Solve: (a) general 2×2 Hamiltonian eigenproblem, (b) Rabi-style oscillation P(t) for a spin starting along +x in B along z, (c) Griffiths Problem 3.39 (3rd ed. numbering may differ: two-level system); all correct vs solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Griffiths ch. 3 two-level system problem + Susskind TM ch. 4 exercises",
+     "learn": "Every spin-1/2 problem is a 2×2 eigenproblem plus e^{−iHt/ħ}."
+    }
+   ]
+  },
+  {
+   "id": "qm-804-spin",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 50,
+   "title": "MIT 8.04 Spring 2016 spin problem set",
+   "outcome": "Do the spin-1/2 / Stern–Gerlach problems from the 8.04 (Zwiebach, Spring 2016) problem sets closed-book; ≥75% vs official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.04 Quantum Physics I, Spring 2016 — problem sets on spin and Stern–Gerlach (OCW)",
+     "learn": "Dirac-notation fluency for spin states and operators."
+    }
+   ]
+  },
+  {
+   "id": "qm-qiskit",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 50,
+   "title": "Simulate spin-1/2 measurements and a Bell test in Python",
+   "outcome": "Write a numpy script (no QM libraries) that samples measurement outcomes of a spin state along arbitrary axes and estimates CHSH S for the singlet over 10⁵ trials; S within 0.02 of 2√2.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Python + numpy",
+     "learn": "Born-rule sampling, projectors, tensor products as np.kron."
+    }
+   ]
+  },
+  {
+   "id": "qm-exam-a",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Timed practice: 8.04 exam problems on wells",
+   "outcome": "From an MIT 8.04 past midterm, do the infinite/finite-well and HO problems in 60 min closed-book; ≥70% vs official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.04 past exam with solutions (OCW)",
+     "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+     "learn": "Exam speed on standard 1D problems."
+    }
+   ]
+  },
+  {
+   "id": "qm-t2",
+   "track": "main",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T2: 6 unseen box + spin problems in 90 min",
+   "outcome": "6 unseen problems pre-selected and sealed (3 well from 8.04 psets/exams, 3 spin from Griffiths 4.4 / 8.04 2016); 90 min; ≥5 correct → tier 2.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Sealed self-assembled exam with official/solutions-manual answers",
+     "learn": "Proof of tier 2."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "qm-g-{n}",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Griffiths ch. {n} — {t}",
+   "outcome": "Attempt ≥8 end-of-chapter problems; ≥75% correct vs solutions manual; log each problem attempted for the tier-3 tally.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Griffiths & Schroeter, Introduction to Quantum Mechanics (3rd ed.), ch. {n}: {t}",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "The wave function (full chapter problems)",
+     "learn": "Probability current, Ehrenfest theorem, uncertainty principle statement."
+    },
+    {
+     "t": "Time-independent SE: delta potential, free particle, finite well",
+     "learn": "Wave packets and group velocity; delta-function bound state; reflection/transmission."
+    },
+    {
+     "t": "Formalism: Hilbert space, generalized statistical interpretation",
+     "learn": "Hermitian operators, continuous spectra, generalized uncertainty, Dirac notation."
+    },
+    {
+     "t": "QM in 3D: hydrogen atom, angular momentum",
+     "learn": "Separation in spherical coordinates, Ylm, hydrogen energies, L² and Lz algebra."
+    },
+    {
+     "t": "Identical particles: bosons, fermions, exchange",
+     "learn": "Symmetrisation, Pauli exclusion, exchange force; helium atom qualitatively."
+    }
+   ]
+  },
+  {
+   "id": "qm-ho",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Griffiths ch. 2.3 harmonic oscillator problems",
+   "outcome": "Solve Griffiths ch. 2 problems on the oscillator (algebraic method: a±, ⟨x²⟩, ⟨p²⟩ in state n, virial check); ≥75% correct.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "Griffiths & Schroeter ch. 2.3 end-of-chapter oscillator problems",
+     "learn": "Ladder-operator algebra as a tool, not a trick."
+    }
+   ]
+  },
+  {
+   "id": "qm-final-a",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 90,
+   "title": "MIT 8.04 final, part A (90 min)",
+   "outcome": "First half of an MIT 8.04 OCW final, timed, marked with official solutions.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.04 final exam with solutions (OCW)",
+     "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+     "learn": "Course-level recall."
+    }
+   ]
+  },
+  {
+   "id": "qm-t3",
+   "track": "main",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 90,
+   "title": "Milestone T3: 8.04 final ≥60% + Griffiths tally",
+   "outcome": "Second half of the 8.04 final; combined ≥60% AND Griffiths ch. 1–5 problem tally ≥60% attempted with ≥75% correct → tier 3.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "MIT 8.04 final exam with solutions (OCW), second half",
+     "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/",
+     "learn": "Proof of tier 3."
+    }
+   ],
+   "grants": 3
+  }
+ ]
+}

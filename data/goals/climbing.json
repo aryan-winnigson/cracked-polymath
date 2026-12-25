@@ -1,0 +1,1112 @@
+{
+ "id": "climbing",
+ "name": "Climbing and mountaineering",
+ "group": "Physical",
+ "glyph": "▲",
+ "comparison": "Compared with people who climb regularly.",
+ "combine": "max",
+ "summary": "Already V4, so 3 bouldering sessions/week in a Kyoto gym (limit bouldering, 4×4s, max hangs) push to V6; a rope-gym belay and lead course adds sport grades to 5.11a. Mountaineering uses free day hikes around Kyoto, the cheap 28-day NIM Uttarkashi Basic Mountaineering Course in India for snow/ice craft, and a summer Japan Alps Daikiretto traverse with a partner for an unguided alpine tier.",
+ "tracks": [
+  {
+   "id": "boulder",
+   "name": "Bouldering",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "V2",
+     "proof": "Send a gym V2 (≈5級)."
+    },
+    {
+     "tier": 2,
+     "text": "V4",
+     "proof": "Send a gym V4 (≈3級) — already done."
+    },
+    {
+     "tier": 3,
+     "text": "V6",
+     "proof": "Video of 3 different V6 (≈1級) gym problems or 1 outdoor V6."
+    },
+    {
+     "tier": 4,
+     "text": "V8",
+     "proof": "Video of an outdoor V8 or 3 gym V8 (≈初段–二段)."
+    },
+    {
+     "tier": 5,
+     "text": "V10",
+     "proof": "Outdoor V10 send on video."
+    },
+    {
+     "tier": 6,
+     "text": "V13",
+     "proof": "Outdoor V13 send."
+    },
+    {
+     "tier": 7,
+     "text": "V16",
+     "proof": "Outdoor V16 send."
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport climbing",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "5.10a",
+     "proof": "Clean ascent of a 5.10a on TR or lead, witnessed/filmed."
+    },
+    {
+     "tier": 2,
+     "text": "5.11a",
+     "proof": "Lead redpoint of a 5.11a, filmed."
+    },
+    {
+     "tier": 3,
+     "text": "5.12a",
+     "proof": "Lead redpoint of a 5.12a, filmed."
+    },
+    {
+     "tier": 4,
+     "text": "5.12d",
+     "proof": "Lead redpoint 5.12d."
+    },
+    {
+     "tier": 5,
+     "text": "5.13c",
+     "proof": "Lead redpoint 5.13c outdoors."
+    },
+    {
+     "tier": 6,
+     "text": "5.14c",
+     "proof": "Lead redpoint 5.14c outdoors."
+    },
+    {
+     "tier": 7,
+     "text": "5.15b",
+     "proof": "Lead redpoint 5.15b."
+    }
+   ]
+  },
+  {
+   "id": "mountain",
+   "name": "Mountaineering",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Full-day mountain hike",
+     "proof": "GPS track of a ≥7 h, ≥900 m gain hike (Atagoyama loop)."
+    },
+    {
+     "tier": 2,
+     "text": "Guided snow climb with axe and crampons",
+     "proof": "NIM Basic Mountaineering Course certificate (A/B grade) incl. a snow summit.",
+     "workaround": "NIM BMC in India (~$300 Indian-national fee, 28 days) instead of a ¥50,000+ guided Japan winter day: same axe/crampon skill, far more hours on snow, and it unlocks the Advanced course."
+    },
+    {
+     "tier": 3,
+     "text": "Easy alpine route with a partner, no guide",
+     "proof": "GPS track + photos of the Daikiretto traverse done with a partner, no guide.",
+     "workaround": "Summer Japan Alps grade-III scramble stands in for an easy alpine route; only after the BMC and a Yarigatake warm-up."
+    },
+    {
+     "tier": 4,
+     "text": "Lead technical alpine routes",
+     "proof": "Lead a technical alpine route (e.g. Hotaka rock routes or NIM Advanced course leads) with a partner.",
+     "workaround": "Backlog: NIM Advanced course is the cheap path."
+    },
+    {
+     "tier": 5,
+     "text": "A hard classic, such as the Matterhorn's Hörnli Ridge, unguided",
+     "proof": "Unguided ascent of a hard classic with GPS track."
+    },
+    {
+     "tier": 6,
+     "text": "An 8,000 m peak without bottled oxygen",
+     "proof": "Summit certificate."
+    },
+    {
+     "tier": 7,
+     "text": "A landmark first ascent",
+     "proof": "Published first-ascent report."
+    }
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "id": "vgrade",
+   "track": "boulder",
+   "label": "Hardest boulder",
+   "unit": "V-grade",
+   "source": "manual",
+   "thresholds": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    13,
+    16
+   ]
+  },
+  {
+   "id": "ydsgrade",
+   "track": "sport",
+   "label": "Hardest sport redpoint",
+   "unit": "5.x as decimal e.g. 10.1=5.10a, 11.1=5.11a, 12.1=5.12a, 12.4=5.12d, 13.3=5.13c, 14.3=5.14c, 15.2=5.15b",
+   "source": "manual",
+   "thresholds": [
+    10.1,
+    11.1,
+    12.1,
+    12.4,
+    13.3,
+    14.3,
+    15.2
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "bld-kit",
+   "track": "boulder",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "Buy shoes + chalk; join a Kyoto bouldering gym (month 1)",
+   "outcome": "Buy entry/mid shoes (try on in shop, snug not painful) and chalk bag; first session: flash-test 5 gym 3級 (≈V4) problems and record which styles fail.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Climbing shoes (e.g. La Sportiva Tarantulace / Scarpa Origin class, or used on Mercari) + chalk bag",
+     "learn": "Owning shoes beats rentals after ~6 visits."
+    },
+    {
+     "type": "place",
+     "title": "Kyoto bouldering gym (monthly pass ≈ ¥10,000–12,000; drop-in ≈ ¥1,500–2,000)",
+     "learn": "Japanese gym grades: 3級≈V4, 2級≈V5, 1級≈V6, 初段≈V7–8."
+    },
+    {
+     "type": "tool",
+     "title": "Climbing log (sends by grade, attempts, session RPE)",
+     "learn": "Every send and project attempt logged; review weekly which wall angles/hold types fail."
+    }
+   ],
+   "cost": 180
+  },
+  {
+   "id": "bld-{n}",
+   "track": "boulder",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "Bouldering {t}",
+   "outcome": "Complete session.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "{t}",
+     "learn": "Hips close to wall, precise toe placement, try each crux 3 different ways before resting."
+    },
+    {
+     "type": "book",
+     "title": "Dave MacLeod — Make or Break / 9 out of 10 Climbers Make the Same Mistakes",
+     "learn": "Finger-load management (max 2 hard finger days/week) and the 'try harder, rest longer' projecting method."
+    },
+    {
+     "type": "tool",
+     "title": "Climbing log (sends by grade, attempts, session RPE)",
+     "learn": "Every send and project attempt logged; review weekly which wall angles/hold types fail."
+    }
+   ],
+   "skipIf": {
+    "metric": "vgrade",
+    "gte": 6
+   },
+   "each": [
+    {
+     "id": "bld-w1-1",
+     "t": "Week 1 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w1-2",
+     "t": "Week 1 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w1-3",
+     "t": "Week 1 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w2-1",
+     "t": "Week 2 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w2-2",
+     "t": "Week 2 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w2-3",
+     "t": "Week 2 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w3-1",
+     "t": "Week 3 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w3-2",
+     "t": "Week 3 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w3-3",
+     "t": "Week 3 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w4-1",
+     "t": "Week 4 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w4-2",
+     "t": "Week 4 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w4-3",
+     "t": "Week 4 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w5-1",
+     "t": "Week 5 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point. (renew monthly pass)",
+     "cost": 75
+    },
+    {
+     "id": "bld-w5-2",
+     "t": "Week 5 — 4×4s + footwork",
+     "outcome": "Deload: 30 min volume on 5級–4級 only, focus perfect footwork; no max hangs."
+    },
+    {
+     "id": "bld-w5-3",
+     "t": "Week 5 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w6-1",
+     "t": "Week 6 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w6-2",
+     "t": "Week 6 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w6-3",
+     "t": "Week 6 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w7-1",
+     "t": "Week 7 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w7-2",
+     "t": "Week 7 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w7-3",
+     "t": "Week 7 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w8-1",
+     "t": "Week 8 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w8-2",
+     "t": "Week 8 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w8-3",
+     "t": "Week 8 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w9-1",
+     "t": "Week 9 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point. (renew monthly pass)",
+     "cost": 75
+    },
+    {
+     "id": "bld-w9-2",
+     "t": "Week 9 — 4×4s + footwork",
+     "outcome": "Silent-feet drill on 6 easy problems; 4×4s (4 problems at 4級, back-to-back, 4 rounds, 4 min rest); 2 sets 10s max hangs on gym 20 mm edge (half-crimp, bodyweight or assisted)."
+    },
+    {
+     "id": "bld-w9-3",
+     "t": "Week 9 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    },
+    {
+     "id": "bld-w10-1",
+     "t": "Week 10 — Limit bouldering",
+     "outcome": "Warm up on 5級–4級 ×8; then 45 min on 3 problems one grade above your max (2級), max 4 tries each with 3 min rest; log high point."
+    },
+    {
+     "id": "bld-w10-2",
+     "t": "Week 10 — 4×4s + footwork",
+     "outcome": "Deload: 30 min volume on 5級–4級 only, focus perfect footwork; no max hangs."
+    },
+    {
+     "id": "bld-w10-3",
+     "t": "Week 10 — Project + technique",
+     "outcome": "Warm up; drill flagging/drop-knee on 4 problems; 40 min projecting one 2級; 3×5 hanging leg raises."
+    }
+   ]
+  },
+  {
+   "id": "bld-kasagi",
+   "track": "boulder",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 420,
+   "title": "Outdoor bouldering day at Kasagiyama (Kyoto pref.)",
+   "outcome": "With crash pad partner(s) from the gym: send ≥5 problems 5級–3級 on granite and project one 2級/1級; log grades. Leave no chalk/tick marks, pack out all trash.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Kasagiyama bouldering area (JR Kasagi station) — topo book or local guide",
+     "learn": "Granite friction and outdoor grades; borrow a pad from gym friends or rent one."
+    },
+    {
+     "type": "kit",
+     "title": "Train fare + share of pad rental",
+     "learn": "≈ ¥2,500 round trip from Kyoto."
+    }
+   ],
+   "cost": 25,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "bld-t3-test",
+   "track": "boulder",
+   "tier": 3,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 75,
+   "title": "Tier 3 test: send three different V6 (1級) problems",
+   "outcome": "Video of 3 different gym 1級 (≈V6) problems sent clean (start to top hold matched, no dabs), or 1 outdoor V6 at Kasagi. Update vgrade metric to 6.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Filmed sends",
+     "learn": "Evidence clips; note the setter's grade."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "bld-t4-{n}",
+   "track": "boulder",
+   "tier": 4,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "V8 phase: board + max hangs {n}/16",
+   "outcome": "Max hangs 6×10s on 20 mm edge with +load (track kg), then 45 min on the gym board (Kilter/Moon if available) at 初段; log added load and highest board grade.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Max hangs + board limit bouldering",
+     "learn": "Finger strength is the V6→V8 limiter; never two max-hang days in a row."
+    },
+    {
+     "type": "tool",
+     "title": "Climbing log (sends by grade, attempts, session RPE)",
+     "learn": "Every send and project attempt logged; review weekly which wall angles/hold types fail."
+    }
+   ],
+   "repeat": 16
+  },
+  {
+   "id": "spt-course",
+   "track": "sport",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "learn",
+   "min": 180,
+   "title": "Top-rope + belay course at a Kyoto/Osaka rope gym",
+   "outcome": "Pass the gym's belay check: figure-8 follow-through tied and checked by staff, PBUS/brake-hand belay with ATC/GriGri, lower a partner smoothly. Get the gym's TR licence card.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Rope (lead) gym in Kyoto or Osaka — search リードクライミング ジム 京都 / 大阪",
+     "learn": "Most offer a 1-day 初心者講習 incl. rental gear."
+    },
+    {
+     "type": "drill",
+     "title": "Partner check: harness buckles, knot, carabiner locked, belay device threaded",
+     "learn": "Never skip; the #1 rope-gym accident is an unfinished knot."
+    }
+   ],
+   "cost": 40
+  },
+  {
+   "id": "spt-tr-{n}",
+   "track": "sport",
+   "tier": 1,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "Top-rope session {n}/4",
+   "outcome": "Climb 6 routes 5.9–5.10b; send a 5.10a clean (no falls, no hangs). Log grades.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Straight arms, rest on jugs, clip-position stances",
+     "learn": "Rope endurance = efficiency."
+    },
+    {
+     "type": "tool",
+     "title": "Climbing log (sends by grade, attempts, session RPE)",
+     "learn": "Every send and project attempt logged; review weekly which wall angles/hold types fail."
+    }
+   ],
+   "cost": 15,
+   "repeat": 4
+  },
+  {
+   "id": "spt-t1-test",
+   "track": "sport",
+   "tier": 1,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 75,
+   "title": "Tier 1 test: 5.10a clean",
+   "outcome": "Send a 5.10a route clean on top-rope or lead, filmed or witnessed by partner; set ydsgrade = 10.1.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Clean ascent of a 5.10a",
+     "learn": "Evidence clip."
+    }
+   ],
+   "cost": 20,
+   "grants": 1
+  },
+  {
+   "id": "spt-lead-course",
+   "track": "sport",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "learn",
+   "min": 180,
+   "title": "Lead climbing course (clipping, falls, soft catch)",
+   "outcome": "Pass the gym lead check: clip from a stable stance with no z-clip/back-clip, take 3 practice falls, give 3 soft catches to a partner.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Rope gym lead course (リード講習)",
+     "learn": "Fall practice is the point: learn to fall straight, feet on wall, no rope behind leg."
+    },
+    {
+     "type": "kit",
+     "title": "Harness + locking carabiner + ATC/assisted belay (used on Mercari/Yahoo Auctions; inspect stitching)",
+     "learn": "Own harness and belay device; ropes are borrowed/gym-provided."
+    }
+   ],
+   "cost": 130
+  },
+  {
+   "id": "spt-lead-{n}",
+   "track": "sport",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "Lead session {n}/8: 5.10 volume → 5.11a redpoint",
+   "outcome": "Lead 5 routes; sessions 1–4: on-sight 5.10b–5.10d; sessions 5–8: redpoint attempts on one 5.11a. Log falls/hangs.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Redpoint tactics: work moves on TR/hangdog, then link sections",
+     "learn": "Pre-clip plan and rest stances memorised."
+    },
+    {
+     "type": "tool",
+     "title": "Climbing log (sends by grade, attempts, session RPE)",
+     "learn": "Every send and project attempt logged; review weekly which wall angles/hold types fail."
+    }
+   ],
+   "cost": 15,
+   "repeat": 8
+  },
+  {
+   "id": "spt-outdoor",
+   "track": "sport",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 480,
+   "title": "Outdoor sport day with an experienced partner (Kansai crag, e.g. Rokko area)",
+   "outcome": "With a partner who owns a rope and quickdraws: lead 3 routes 5.9–5.10c, clean the anchor and lower under supervision.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Kansai sport crag (ask gym staff / local topo; e.g. Rokko area)",
+     "learn": "Anchor cleaning procedure, rock-fall awareness, helmet always."
+    },
+    {
+     "type": "kit",
+     "title": "Climbing helmet (used OK if no cracks, <10 yrs)",
+     "learn": "Mandatory outdoors."
+    }
+   ],
+   "cost": 60,
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "spt-t2-test",
+   "track": "sport",
+   "tier": 2,
+   "mode": "body",
+   "kind": "milestone",
+   "min": 75,
+   "title": "Tier 2 test: lead 5.11a redpoint",
+   "outcome": "Video: lead 5.11a clean (all clips, no falls/hangs). Set ydsgrade = 11.1.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Redpoint ascent",
+     "learn": "Evidence clip."
+    }
+   ],
+   "cost": 20,
+   "grants": 2
+  },
+  {
+   "id": "spt-t3-{n}",
+   "track": "sport",
+   "tier": 3,
+   "mode": "body",
+   "kind": "practice",
+   "min": 75,
+   "title": "5.12a phase {n}/10: power-endurance",
+   "outcome": "Linked circuits: 4×(3 min on/3 min off) on 5.10 terrain, then redpoint burns on a 5.11c–5.12a. Log high point.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Power-endurance circuits",
+     "learn": "Shake-out technique; climb through pump."
+    },
+    {
+     "type": "tool",
+     "title": "Climbing log (sends by grade, attempts, session RPE)",
+     "learn": "Every send and project attempt logged; review weekly which wall angles/hold types fail."
+    }
+   ],
+   "cost": 20,
+   "repeat": 10
+  },
+  {
+   "id": "mtn-kit",
+   "track": "mountain",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 300,
+   "title": "Hiking kit + Daimonji–Hiei shakedown hike",
+   "outcome": "Buy/borrow trail shoes, rain shell, headlamp; hike Ginkakuji → Daimonji → Hieizan (~18 km, ~900 m gain) with 1.5 L water, map on phone (YAMAP or Geographica).",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Trail shoes, waterproof shell (Workman / used from 2nd Street / Mercari), headlamp, 20–30 L pack",
+     "learn": "Minimum safe kit for Japanese mountains."
+    },
+    {
+     "type": "tool",
+     "title": "YAMAP app with offline map + submit a 登山届 (climbing plan)",
+     "learn": "Offline GPS and a filed plan on every hike."
+    }
+   ],
+   "cost": 120
+  },
+  {
+   "id": "mtn-t1-atago",
+   "track": "mountain",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 420,
+   "title": "Tier 1: Atagoyama full-day hike (924 m, Kiyotaki trailhead) + back via Mizuo",
+   "outcome": "Complete Kiyotaki → Atago summit → Mizuo → Hozukyō station (~7 h incl. breaks), log GPS track, time and elevation.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Atagoyama, Kyoto",
+     "learn": "Steady 900 m climb; pace check: summit in ≤2.5 h."
+    }
+   ],
+   "cost": 15,
+   "grants": 1
+  },
+  {
+   "id": "mtn-hike-{n}",
+   "track": "mountain",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 540,
+   "title": "Conditioning hike: {t}",
+   "outcome": "Complete.",
+   "items": [
+    {
+     "type": "place",
+     "title": "{t}",
+     "learn": "Pace, pack weight and navigation; turn back by a fixed time regardless of summit."
+    },
+    {
+     "type": "tool",
+     "title": "YAMAP + 登山届"
+    }
+   ],
+   "cost": 25,
+   "each": [
+    {
+     "t": "Bunagatake (Hira range) via Bodaiji",
+     "outcome": "Bunagatake 1,214 m round trip, ~1,000 m gain, ~6 h; carry 10 kg pack for conditioning.",
+     "months": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Ibukiyama (1,377 m) from Ibuki trailhead",
+     "outcome": "Summit and back, 1,150 m gain, ≤5.5 h moving; 12 kg pack.",
+     "months": [
+      4,
+      5,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Ōdaigahara loop (Nara) + Kyoto–Ōdaigahara travel",
+     "outcome": "Loop Hidegatake–Daijagura in ≤4 h; practice map-and-compass resection at 3 points.",
+     "months": [
+      5,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "t": "Hira range traverse (Bunagatake → Horai)",
+     "outcome": "Ridge traverse ~20 km, ~1,600 m gain, ≤9 h; 12 kg pack; navigation practice in cloud.",
+     "months": [
+      5,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mtn-theory-{n}",
+   "track": "mountain",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Mountain theory: {t}",
+   "outcome": "Pass.",
+   "items": [
+    {
+     "type": "book",
+     "title": "{learn}",
+     "learn": "Extract the rule-of-thumb numbers and checklists into a one-page note."
+    }
+   ],
+   "each": [
+    {
+     "t": "Avalanche basics I: terrain",
+     "outcome": "Explain the avalanche triangle (terrain, snowpack, weather), identify 30–45° slopes on a map, list 5 red flags.",
+     "learn": "Know Before You Go (Avalanche.org) + Bruce Tremper — Avalanche Essentials ch.1–3"
+    },
+    {
+     "t": "Avalanche basics II: rescue",
+     "outcome": "Write the companion rescue sequence (signal, coarse, fine, pinpoint, strategic shovelling) and the 15-minute survival window from memory.",
+     "learn": "Bruce Tremper — Avalanche Essentials, rescue chapters"
+    },
+    {
+     "t": "Crevasse & glacier travel",
+     "outcome": "Draw a 3-person rope team layout, explain prusik self-rescue and a Z-pulley (3:1) step by step.",
+     "learn": "Freedom of the Hills — glacier travel and crevasse rescue chapter"
+    },
+    {
+     "t": "Altitude physiology",
+     "outcome": "State AMS/HAPE/HACE symptoms and treatment; plan an ascent profile (≤500 m sleeping-altitude gain/day above 3,000 m).",
+     "learn": "Freedom of the Hills — mountain health; Lake Louise AMS score"
+    },
+    {
+     "t": "Knots & ropework",
+     "outcome": "Tie from memory, timed: figure-8 follow-through, clove hitch, munter, prusik, butterfly — each <30 s.",
+     "learn": "Animated Knots (animatedknots.com) climbing section"
+    },
+    {
+     "t": "Ice axe & crampons theory",
+     "outcome": "Explain self-arrest in 4 body positions, French vs front-pointing, when to wear/not wear crampons.",
+     "learn": "Freedom of the Hills — snow travel chapter"
+    }
+   ]
+  },
+  {
+   "id": "mtn-nim-apply",
+   "track": "mountain",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Apply for NIM Uttarkashi Basic Mountaineering Course (book 6–12 months ahead)",
+   "outcome": "Choose a BMC batch inside the India window, send application + medical certificate + fee per NIM instructions; confirmation email/letter saved.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Nehru Institute of Mountaineering — Basic Mountaineering Course (28 days)",
+     "url": "https://nimindia.net",
+     "learn": "Course calendar, eligibility (age, medical), fee for Indian vs foreign nationals, kit list."
+    }
+   ],
+   "months": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "mtn-nim-prep-{n}",
+   "track": "mountain",
+   "tier": 2,
+   "mode": "body",
+   "kind": "practice",
+   "min": 60,
+   "title": "NIM fitness prep {n}/8: loaded step-ups + run",
+   "outcome": "20 min step-ups on a 40 cm box with 12–15 kg pack (log total steps) + 5 km run at easy pace; target: 5 km < 28 min by week 8 (NIM runs a fitness test).",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Weighted step-ups + 5 km run",
+     "learn": "Course days start with runs and long loaded approaches."
+    },
+    {
+     "type": "tool",
+     "title": "Run tracker"
+    }
+   ],
+   "repeat": 8
+  },
+  {
+   "id": "mtn-nim-{n}",
+   "track": "mountain",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 540,
+   "title": "NIM BMC {t}",
+   "outcome": "Complete day.",
+   "items": [
+    {
+     "type": "course",
+     "title": "NIM Uttarkashi Basic Mountaineering Course",
+     "url": "https://nimindia.net",
+     "learn": "Ice axe, crampons, rope team travel and a snow peak under instructors."
+    }
+   ],
+   "where": "india",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "each": [
+    {
+     "t": "Day 1: Acclimatisation, PT, rock craft at NIM campus (knots, belay, rappel)",
+     "outcome": "Complete day 1 of the BMC programme; log the skill drilled, altitude and instructor feedback. Fee paid on arrival (Indian-national rate; foreign nationals pay much more — check NIM).",
+     "cost": 300
+    },
+    {
+     "t": "Day 2: Acclimatisation, PT, rock craft at NIM campus (knots, belay, rappel)",
+     "outcome": "Complete day 2 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 3: Acclimatisation, PT, rock craft at NIM campus (knots, belay, rappel)",
+     "outcome": "Complete day 3 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 4: Acclimatisation, PT, rock craft at NIM campus (knots, belay, rappel)",
+     "outcome": "Complete day 4 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 5: Approach trek to base camp, load ferry",
+     "outcome": "Complete day 5 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 6: Approach trek to base camp, load ferry",
+     "outcome": "Complete day 6 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 7: Approach trek to base camp, load ferry",
+     "outcome": "Complete day 7 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 8: Approach trek to base camp, load ferry",
+     "outcome": "Complete day 8 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 9: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 9 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 10: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 10 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 11: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 11 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 12: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 12 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 13: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 13 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 14: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 14 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 15: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 15 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 16: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 16 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 17: Snow and ice craft: self-arrest, crampon technique, fixed ropes, jumar, crevasse rescue",
+     "outcome": "Complete day 17 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 18: Advance base, height gain and training-peak summit attempt",
+     "outcome": "Complete day 18 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 19: Advance base, height gain and training-peak summit attempt",
+     "outcome": "Complete day 19 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 20: Advance base, height gain and training-peak summit attempt",
+     "outcome": "Complete day 20 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 21: Advance base, height gain and training-peak summit attempt",
+     "outcome": "Complete day 21 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 22: Advance base, height gain and training-peak summit attempt",
+     "outcome": "Complete day 22 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 23: Advance base, height gain and training-peak summit attempt",
+     "outcome": "Complete day 23 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 24: Return, rappel test, written test and grading",
+     "outcome": "Complete day 24 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 25: Return, rappel test, written test and grading",
+     "outcome": "Complete day 25 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 26: Return, rappel test, written test and grading",
+     "outcome": "Complete day 26 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 27: Return, rappel test, written test and grading",
+     "outcome": "Complete day 27 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    },
+    {
+     "t": "Day 28: Return, rappel test, written test and grading",
+     "outcome": "Complete day 28 of the BMC programme; log the skill drilled, altitude and instructor feedback."
+    }
+   ]
+  },
+  {
+   "id": "mtn-t2-nim",
+   "track": "mountain",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 240,
+   "title": "Tier 2: NIM BMC graduation (snow climb with axe and crampons)",
+   "outcome": "BMC certificate with 'A' or 'B' grade, having reached the course's training summit on snow with axe and crampons. Scan the certificate.",
+   "items": [
+    {
+     "type": "course",
+     "title": "NIM BMC certificate",
+     "url": "https://nimindia.net",
+     "learn": "A grade makes you eligible for the Advanced course (tier 3–4 path)."
+    }
+   ],
+   "where": "india",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "grants": 2
+  },
+  {
+   "id": "mtn-alps-yari",
+   "track": "mountain",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 600,
+   "title": "Japan Alps 3-day loop, day 1–2: Kamikochi → Yarisawa → Yarigatake summit",
+   "outcome": "Day 1 Kamikochi → Yarisawa → Yarigatake-sansō hut; day 2 summit ladders/chains at dawn, continue to Minami-dake hut. If Yari felt shaky, descend via Yarisawa instead of doing the Daikiretto. Partner, helmet, 登山届, weather go/no-go at 05:00 (no thunderstorm risk).",
+   "items": [
+    {
+     "type": "place",
+     "title": "Yarigatake (3,180 m), Northern Alps",
+     "learn": "Exposure on chains/ladders, hut logistics, afternoon thunderstorm discipline."
+    },
+    {
+     "type": "kit",
+     "title": "Bus to Kamikochi + 2 hut nights (≈ ¥12,000 each with dinner)"
+    }
+   ],
+   "cost": 250,
+   "months": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "mtn-t3-daikiretto",
+   "track": "mountain",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "milestone",
+   "min": 600,
+   "title": "Tier 3: Yari–Hotaka Daikiretto traverse with a partner, no guide",
+   "outcome": "With a partner of equal experience: Minami-dake → Daikiretto → Kita-hotaka → Hotaka-dake sansō in good weather, helmets on, retreat plan written beforehand. GPS track + summit photos as proof.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Daikiretto, Northern Alps (exposed grade-III scramble, day 3 of the loop)",
+     "learn": "Do it only after Yarigatake felt comfortable; abort if wet rock or cloud with wind."
+    },
+    {
+     "type": "kit",
+     "title": "Third hut night (Hotaka-dake sansō) + return bus"
+    }
+   ],
+   "cost": 100,
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "grants": 3
+  },
+  {
+   "id": "mtn-t4-nim-amc",
+   "track": "mountain",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 540,
+   "title": "NIM Advanced Mountaineering Course (backlog, needs BMC A grade)",
+   "outcome": "Graduate the 28-day Advanced course with lead-climbing on rock/ice and a technical summit.",
+   "items": [
+    {
+     "type": "course",
+     "title": "NIM Advanced Mountaineering Course",
+     "url": "https://nimindia.net",
+     "learn": "Lead technical alpine terrain under instruction."
+    }
+   ],
+   "where": "india",
+   "cost": 350
+  },
+  {
+   "id": "mtn-winter-yatsu",
+   "track": "mountain",
+   "tier": 4,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 600,
+   "title": "Guided winter ascent in Yatsugatake (alternative/backup to NIM)",
+   "outcome": "Guided Akadake winter ascent with axe and crampons; self-arrest drill on a safe slope first.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Mountain-guide winter course, Yatsugatake (search 八ヶ岳 冬山講習)",
+     "learn": "Japanese winter conditions; only if the NIM batch falls through."
+    }
+   ],
+   "cost": 350,
+   "months": [
+    1,
+    2,
+    3
+   ]
+  }
+ ]
+}

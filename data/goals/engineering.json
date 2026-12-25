@@ -1,0 +1,2089 @@
+{
+ "id": "engineering",
+ "name": "Applied core engineering",
+ "group": "Intellectual",
+ "glyph": "⚙",
+ "comparison": "Compared with people who study or practise that branch, including hobbyists.",
+ "combine": "mean",
+ "summary": "Five branches advanced in parallel through cheap, safe proxies that still produce a measured result: national exams (第二種電気工事士 written + practical, 第四級アマチュア無線技士) as the EE/ECE credentials, a 12 V motor-starter rig instead of mains, a junk small engine and a two-wheeler under an Uttarakhand mechanic instead of a car, a load-tested bench and balcony PVC run instead of a shed and house plumbing, and Flite Test foam planes with XFLR5 predictions checked against filmed flights. Every tier closes with a predicted-vs-measured table.",
+ "tracks": [
+  {
+   "id": "ee",
+   "name": "Electrical (power, motors, wiring)",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Use Ohm's and Kirchhoff's laws to solve a circuit, and measure voltage, current and resistance safely",
+     "proof": "Solve 10 unseen DC problems (series-parallel, node/mesh, Thevenin) with ≥9 correct in 40 min, then measure V, I and R on a breadboard circuit with every reading within 5% of your calculation — current measured in series, meter range chosen before connecting."
+    },
+    {
+     "tier": 2,
+     "text": "Build a regulated low-voltage power supply and explain how a home's breakers, earthing and circuits work",
+     "proof": "An LM317 adjustable bench supply (fed from a certified 12 V AC adapter) holds its setpoint within 2% from 0 to 500 mA; AND pass Japan's 第二種電気工事士 written exam (学科試験); AND a 5-minute explanation of your own apartment's 分電盤 (main breaker, 漏電遮断器, branch breakers, D種接地) recorded.",
+     "workaround": "No mains is opened: the supply input is a PSE-marked wall adapter. Home-wiring knowledge is proven by the national Second-class Electrician written exam, which examines exactly Japanese residential breakers, earthing, cables and inspection — a real, cheap (≈¥9,300) credential instead of poking at live wiring."
+    },
+    {
+     "tier": 3,
+     "text": "Wire a motor with starter, protection and speed control, and find a fault in it",
+     "proof": "12 V motor rig with relay self-holding start/stop (the same ladder logic as a DOL starter), fuse + PTC overload protection and PWM speed control works; a fault injected by someone else is found with a multimeter in ≤15 min; AND pass the 第二種電気工事士 practical exam (技能試験).",
+     "workaround": "A real 200 V three-phase starter is mains work that needs a licence. The 12 V rig uses identical control logic and fault-finding method, and the practical exam (wiring an unpowered circuit to a published candidate drawing in 40 min) is the official proof of wiring skill — passing both exams makes you eligible for the licence."
+    },
+    {
+     "tier": 4,
+     "text": "Size a complete solar, battery and inverter system, with cables and protection, that passes inspection",
+     "proof": "Full design pack for an off-grid or grid-tie system (load calc, panel/battery/inverter sizing, cable sizing, breakers/fuses/SPD) reviewed and approved by a licensed electrician or passing local inspection."
+    },
+    {
+     "tier": 5,
+     "text": "Hold a professional engineer or electrician licence and sign off real installations",
+     "proof": "Hold 第一種電気工事士 or 電験三種 (or equivalent PE) and have signed off ≥3 real installations."
+    },
+    {
+     "tier": 6,
+     "text": "Lead the design of a substation, grid section or electric vehicle drivetrain",
+     "proof": "Named design lead on a commissioned substation, grid section or production EV drivetrain."
+    },
+    {
+     "tier": 7,
+     "text": "Create power technology that becomes an industry standard",
+     "proof": "Inventor of a power technology adopted in an IEC/IEEE standard or industry-wide."
+    }
+   ]
+  },
+  {
+   "id": "ece",
+   "name": "Electronics & comms (signals, embedded, networks)",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Program a microcontroller to read a sensor, and set up a home router from scratch",
+     "proof": "ESP32 reads a BME280 over I²C and serves live readings to your phone over Wi-Fi for 24 h without crashing (temperature within 1 °C of a reference thermometer); AND a factory-reset router is configured from zero (admin password, LAN subnet, DHCP range + one reservation, WPA2/WPA3 SSID, isolated guest SSID, firmware update) and verified from phone and Mac.",
+     "workaround": "Resetting the household router risks the flat's internet; a ¥330 Hard Off junk router gives the identical from-scratch exercise."
+    },
+    {
+     "tier": 2,
+     "text": "Design amplifiers and filters, and check them on an oscilloscope",
+     "proof": "An op-amp gain-10 amplifier and a 2nd-order Sallen-Key low-pass (fc = 1 kHz, Butterworth) designed by hand, simulated in LTspice, built, and swept at ≥10 frequencies on a cheap DSO: gain within 10%, −3 dB point within 10%. Bonus signal: pass 第四級アマチュア無線技士.",
+     "workaround": "A $35 handheld DSO plus a phone tone-generator app replaces a lab scope and function generator for audio-range work."
+    },
+    {
+     "tier": 3,
+     "text": "Build a custom circuit board with firmware and wireless, and debug it at component level",
+     "proof": "Own KiCad board around a 技適-certified ESP32-C3 module, fabricated by JLCPCB, hand-assembled, running your firmware that sends sensor data over Wi-Fi/BLE and deep-sleeps < 1 mA; one real bring-up fault documented and fixed with meter/scope at component level.",
+     "workaround": "Using a pre-certified module keeps the radio legal in Japan (電波法) while every other part of the board is yours."
+    },
+    {
+     "tier": 4,
+     "text": "Build a working software-defined radio link, and design a segmented network for an office",
+     "proof": "RTL-SDR + GNU Radio receiver decodes a known signal and a transmit/receive link (within amateur licence privileges) passes data; plus a VLAN-segmented office network design reviewed by a network engineer."
+    },
+    {
+     "tier": 5,
+     "text": "Take an electronic product through radio certification and into production",
+     "proof": "A product you designed obtains 技適/FCC/CE radio certification and ships ≥100 units."
+    },
+    {
+     "tier": 6,
+     "text": "Lead the design of a widely used radio, chip or network system",
+     "proof": "Named design lead of a radio, RF chip or network system with ≥1M deployed units."
+    },
+    {
+     "tier": 7,
+     "text": "Invent a technique used in global standards such as 5G or Wi-Fi",
+     "proof": "Named inventor on a technique adopted in a 3GPP/IEEE 802 standard."
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "name": "Mechanical (engines, machines, heat, fluids)",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Explain a four-stroke engine, gears and bearings, and service a bicycle completely",
+     "proof": "Whiteboard the four strokes with valve positions and crank angles, gear ratio/torque trade-off and bearing types (10-question self-quiz ≥9); AND a full bicycle service (chain wear measured + cleaned/lubed, brakes adjusted, gears indexed, wheel trued to ≤1 mm, hub play checked, puncture fixed) with before/after photos and a test ride where every gear and brake works."
+    },
+    {
+     "tier": 2,
+     "text": "Model a part in CAD, 3D print or machine it to fit, and do a car's oil and brake service",
+     "proof": "An Onshape part designed from caliper measurements of a real object, printed at a Kyoto makerspace, fits on the first or second print (clearance within ±0.2 mm of design); AND a supervised hands-on oil change and brake-shoe/pad job on a two-wheeler plus a written car oil-and-brake procedure with torque specs from a service manual, scored ≥9/10 against a mechanic's video.",
+     "workaround": "No car is owned. The skills are rehearsed on a two-wheeler under a roadside mechanic in Uttarakhand (tip ₹500) and on the junk small engine's oil change; the car-specific steps are proven by procedure + video diagnosis rather than buying or renting a car."
+    },
+    {
+     "tier": 3,
+     "text": "Rebuild a small engine and get it running, and calculate the stress in a loaded part",
+     "proof": "A junk 4-stroke small engine (brush-cutter/lawnmower class) torn down, carb cleaned, valve clearance set, reassembled with new gaskets, starts in ≤5 pulls and idles 2 min (video, compression reading before/after); AND a hand calculation of bending stress in your printed bracket agrees with a FreeCAD FEM run within 20%.",
+     "workaround": "A ¥2,000–5,000 junk engine is the cheapest real internal-combustion rebuild; a car engine rebuild is out of budget and space. Test-runs happen outdoors only, with ear protection, < 1 L of fuel in an approved can."
+    },
+    {
+     "tier": 4,
+     "text": "Design and build a working machine, such as a gearbox or CNC router, from your own drawings",
+     "proof": "A gearbox or small CNC built from your own dimensioned drawings performs to its spec (ratio/accuracy measured)."
+    },
+    {
+     "tier": 5,
+     "text": "Hold a professional engineer licence, or take a machine you designed into production",
+     "proof": "PE/技術士 (mechanical) or a machine of your design produced in ≥50 units."
+    },
+    {
+     "tier": 6,
+     "text": "Lead the design of a production engine, turbine or robot",
+     "proof": "Named design lead of a production engine, turbine or robot."
+    },
+    {
+     "tier": 7,
+     "text": "Create a mechanism or machine that changes an industry",
+     "proof": "Inventor of a widely adopted mechanism or machine."
+    }
+   ]
+  },
+  {
+   "id": "civil",
+   "name": "Civil (structures, water, ground)",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Explain loads, beams, columns and foundations, and why concrete needs steel",
+     "proof": "A 5-minute recorded explanation (no notes) of load types, load paths, beams vs columns (incl. buckling), foundation types and reinforced concrete, plus a 10-question self-quiz ≥9; and an annotated photo walk of 10 structural elements in Kyoto."
+    },
+    {
+     "tier": 2,
+     "text": "Calculate the bending and shear in a simple beam, and fit and pressure-test a run of pipe",
+     "proof": "Draw correct shear-force and bending-moment diagrams for 5 unseen beams (≥4 correct vs a beam calculator); predict the failing member and load of a popsicle-stick truss within 30%; AND a solvent-welded PVC run (≥3 elbows, a tee, a valve) holds mains-water pressure for 30 min with no gauge drop and dry paper towels at every joint.",
+     "workaround": "No house to re-plumb: a free-standing PVC run on the balcony, hydrostatically tested from the tap, exercises the identical cutting, deburring, solvent-welding and testing skills. Never pressure-test PVC with air (it shatters)."
+    },
+    {
+     "tier": 3,
+     "text": "Design a small timber or steel structure to code, and build a shed or deck that lasts",
+     "proof": "A timber bench/shelf designed with a calculation sheet (bending, deflection ≤ L/300, leg buckling, screw shear) for a stated load, built, and load-tested to 1.5× design load with measured midspan deflection within 25% of prediction and no permanent set.",
+     "workaround": "A Kyoto apartment has no room for a shed or deck; a load-tested bench runs the same design-to-code → build → verify chain at furniture scale."
+    },
+    {
+     "tier": 4,
+     "text": "Design a reinforced concrete frame with foundations and drainage that a licensed engineer approves",
+     "proof": "RC frame + foundation + drainage design pack approved in writing by a licensed structural engineer."
+    },
+    {
+     "tier": 5,
+     "text": "Hold a professional licence and sign off real buildings",
+     "proof": "一級建築士 / structural PE and ≥3 signed-off buildings."
+    },
+    {
+     "tier": 6,
+     "text": "Lead the structural design of a major bridge, tunnel or tower",
+     "proof": "Named structural lead of a major bridge, tunnel or tower."
+    },
+    {
+     "tier": 7,
+     "text": "Design a landmark that changes how structures are built",
+     "proof": "Designer of a landmark structure cited as changing structural practice."
+    }
+   ]
+  },
+  {
+   "id": "aero",
+   "name": "Aerospace (flight, propulsion, control)",
+   "levels": [
+    {
+     "tier": 1,
+     "text": "Explain lift, drag, stall, stability and how a jet engine works",
+     "proof": "10-minute whiteboard explanation (lift equation, induced vs parasite drag, critical angle of attack, CG vs neutral point, turbofan stations and bypass) with a ≥9/10 self-quiz from FAA PHAK chapters 4–5 and 7, plus a FlightGear stall test logged."
+    },
+    {
+     "tier": 2,
+     "text": "Build and fly a radio-controlled plane from a kit, and calculate its stall speed",
+     "proof": "A foam-board plane built from free Flite Test plans flies 5 flights and lands intact at a legal RC field; predicted stall speed (from weight, wing area and an XFLR5 CLmax) within 25% of the slowest controllable speed measured from video over marked distance.",
+     "workaround": "Instead of a $150+ ARF kit: free FT plans on ¥110 Daiso foam board, a used 技適-marked transmitter, simulator practice first, and an RC club field outside DID airspace so the flight is legal under Japan's drone rules."
+    },
+    {
+     "tier": 3,
+     "text": "Design, build and fly your own fixed-wing drone, with predicted and measured performance compared",
+     "proof": "Your own airframe designed in XFLR5 (airfoil polars, static margin 5–15%) and built from foam board, flies; a table compares predicted vs measured stall speed, cruise speed and glide ratio, each within 25% or explained.",
+     "workaround": "Reuses the tier-2 electronics so a second airframe costs ≈$5 of foam."
+    },
+    {
+     "tier": 4,
+     "text": "Write a flight controller that keeps your own aircraft stable, and check its wing with CFD or a wind tunnel",
+     "proof": "Own PID attitude controller (on an ESP32/STM32 with IMU) stabilises your aircraft in flight; wing checked with OpenFOAM/SU2 CFD against XFLR5."
+    },
+    {
+     "tier": 5,
+     "text": "Work as an engineer on a certified aircraft, or build a full-size kit plane that is approved to fly",
+     "proof": "Employment on a type-certified aircraft programme, or a kit plane with an airworthiness certificate."
+    },
+    {
+     "tier": 6,
+     "text": "Lead a major system on a commercial aircraft or launch vehicle",
+     "proof": "Named lead of a major system on a commercial aircraft or launch vehicle."
+    },
+    {
+     "tier": 7,
+     "text": "Be chief designer of an aircraft or rocket that defines an era",
+     "proof": "Chief designer of an era-defining aircraft or rocket."
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "ee-dc-{n}",
+   "track": "ee",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "DC analysis drill {n}: {t}",
+   "outcome": "Solve 10 problems in 40 min with ≥9 correct, checked by building each in Falstad.",
+   "items": [
+    {
+     "type": "course",
+     "title": "Khan Academy — Electrical engineering: Circuit analysis",
+     "url": "https://www.khanacademy.org/science/electrical-engineering",
+     "learn": "{learn}"
+    },
+    {
+     "type": "tool",
+     "title": "Falstad Circuit Simulator",
+     "url": "https://www.falstad.com/circuit/",
+     "learn": "Check every answer numerically."
+    }
+   ],
+   "each": [
+    {
+     "t": "series-parallel, dividers, power",
+     "learn": "Reduce networks systematically; P = VI = I²R; spot when a resistor dissipates more than its ¼ W rating."
+    },
+    {
+     "t": "node voltage and mesh current methods + Thevenin",
+     "learn": "Set up and solve 2–3 equation systems by hand; Thevenin by open-circuit voltage / short-circuit current."
+    }
+   ]
+  },
+  {
+   "id": "ece-esp-{n}",
+   "track": "ece",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "ESP32 {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Arduino IDE 2 / PlatformIO with the ESP32 core",
+     "learn": "Board setup, serial monitor, libraries."
+    },
+    {
+     "type": "kit",
+     "title": "ESP32 DevKitC + BME280 breakout + jumpers",
+     "learn": "I²C on GPIO21/22."
+    }
+   ],
+   "each": [
+    {
+     "t": "setup, blink and serial",
+     "learn": "Buy the ESP32 + BME280; blink an LED at exactly 2 Hz and print uptime over serial.",
+     "cost": 12
+    },
+    {
+     "t": "read a sensor over I²C",
+     "learn": "Scan the I²C bus, read BME280 temperature/humidity/pressure every 2 s; temperature within 1 °C of a reference thermometer."
+    },
+    {
+     "t": "Wi-Fi web dashboard",
+     "learn": "Serve an auto-refreshing page with live readings to your phone; run 24 h and log uptime/reconnects."
+    }
+   ]
+  },
+  {
+   "id": "me-engine-basics",
+   "track": "me",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "The four-stroke (and two-stroke) engine",
+   "outcome": "Whiteboard intake–compression–power–exhaust with valve states and crank angles (720° per cycle) and how a two-stroke does it in 360°; 10-question self-quiz ≥9.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Animagraffs — 'How a car engine works'",
+     "url": "https://animagraffs.com/",
+     "learn": "Valve train, cam timing, crank/piston relationship."
+    },
+    {
+     "type": "topic",
+     "title": "Otto cycle and compression ratio",
+     "learn": "Why higher compression raises efficiency and what knock is."
+    }
+   ]
+  },
+  {
+   "id": "civ-concepts-{n}",
+   "track": "civil",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Structures {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "J.E. Gordon — Structures: Or Why Things Don't Fall Down",
+     "learn": "Chapters on {t}."
+    },
+    {
+     "type": "video",
+     "title": "Practical Engineering (Grady Hillhouse, YouTube) — episode on {t}",
+     "learn": "One real-world failure or design story to remember."
+    }
+   ],
+   "each": [
+    {
+     "t": "loads and load paths",
+     "learn": "Classify dead/live/wind/snow/seismic loads and trace the load path roof→foundation for your own building; 5-question quiz ≥4."
+    },
+    {
+     "t": "beams, columns and buckling",
+     "learn": "Why beams are deep not wide; Euler buckling P = π²EI/(KL)² and why slenderness matters; demo with a ruler."
+    },
+    {
+     "t": "foundations and soil",
+     "learn": "Spread footing vs pile; bearing capacity; why Kyoto's basin soils and earthquakes matter."
+    },
+    {
+     "t": "concrete and why it needs steel",
+     "learn": "Concrete strong in compression, weak in tension; where rebar goes in a beam and why cover protects it; prestressing in one paragraph."
+    }
+   ]
+  },
+  {
+   "id": "phak-{n}",
+   "track": "aero",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "FAA PHAK {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "book",
+     "title": "FAA — Pilot's Handbook of Aeronautical Knowledge (free PDF), {t}",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+     "learn": "Read and summarise the section in 10 bullet points."
+    }
+   ],
+   "each": [
+    {
+     "t": "Ch. 4 Principles of Flight",
+     "learn": "Explain Bernoulli + Newton accounts of lift without the equal-transit-time myth; airfoil terms; 5-question quiz ≥4."
+    },
+    {
+     "t": "Ch. 5 Aerodynamics of Flight (forces, lift equation, drag)",
+     "learn": "L = ½ρv²SC_L; induced vs parasite drag and the L/D-max speed; compute stall speed change when weight rises 20% (≈+10%)."
+    },
+    {
+     "t": "Ch. 5 Aerodynamics of Flight (stall, stability)",
+     "learn": "Critical AoA, static vs dynamic stability, CG ahead of neutral point, dihedral; 5-question quiz ≥4."
+    }
+   ]
+  },
+  {
+   "id": "ee-meter-safety",
+   "track": "ee",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Measuring safely: meter CAT ratings, fuses and the classic mistakes",
+   "outcome": "Answer 8 scenario questions correctly (e.g. why a meter left on the 10 A jack across a battery blows its fuse; what CAT II/III mean; why we never probe mains in this plan).",
+   "items": [
+    {
+     "type": "article",
+     "title": "Fluke — 'ABCs of multimeter safety' (application note)",
+     "learn": "Measurement categories, fused inputs, the 'one hand' habit."
+    },
+    {
+     "type": "drill",
+     "title": "Meter routine card",
+     "learn": "Write your own 5-step routine: select function → range → leads in right jacks → connect → read."
+    }
+   ]
+  },
+  {
+   "id": "ece-net",
+   "track": "ece",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Home networking: IP, subnets, DHCP, NAT, DNS, Wi-Fi security",
+   "outcome": "Solve 10 subnetting questions (network/broadcast/host range for /24–/28) with ≥9 correct and explain what a router's NAT and DHCP do in 5 sentences.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "IPv4 addressing, CIDR, private ranges, NAT, DHCP lease/reservation, DNS resolution",
+     "learn": "Enough to configure and debug a home router."
+    },
+    {
+     "type": "topic",
+     "title": "Wi-Fi: 2.4 vs 5 GHz, channels, WPA2-PSK vs WPA3-SAE, guest network isolation",
+     "learn": "Why channel 1/6/11 only on 2.4 GHz."
+    }
+   ]
+  },
+  {
+   "id": "me-gears",
+   "track": "me",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Gears, torque and bearings — using your bicycle",
+   "outcome": "Compute gear ratios and gear-inches for every chainring × cog on your bike (spreadsheet), explain the torque/speed trade-off, and identify the bearing type in the hubs, headset and bottom bracket.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Sheldon Brown — gear theory / gear-inches pages",
+     "url": "https://www.sheldonbrown.com/",
+     "learn": "Gear inches = wheel diameter × chainring / cog."
+    },
+    {
+     "type": "topic",
+     "title": "Bearing types: ball, roller, needle, plain; cup-and-cone vs cartridge",
+     "learn": "Load direction each handles; why preload matters."
+    }
+   ]
+  },
+  {
+   "id": "civ-walk",
+   "track": "civil",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "practice",
+   "min": 150,
+   "title": "Kyoto structures photo walk",
+   "outcome": "Photograph and annotate 10 structural elements with their load path: a Kamo River bridge (girders, piers, bearings), Kiyomizu-dera's 懸造 timber stage frame, a temple's bracket set, a steel-braced car park, a retaining wall with weep holes.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Kamo River bridges + Kiyomizu-dera area",
+     "learn": "Free/cheap; go early to avoid crowds."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "aero-jet",
+   "track": "aero",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "How a jet engine works",
+   "outcome": "Draw a two-spool turbofan with stations (fan, LPC, HPC, combustor, HPT, LPT, nozzle) and explain the Brayton cycle and why high bypass ratio is efficient at subsonic speed; 5-question quiz ≥4.",
+   "items": [
+    {
+     "type": "book",
+     "title": "FAA PHAK ch. 7 Aircraft Systems — turbine engines section",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+     "learn": "Turbojet vs turbofan vs turboprop."
+    },
+    {
+     "type": "book",
+     "title": "Rolls-Royce — The Jet Engine (classic reference, library/used)",
+     "learn": "Cutaway diagrams of compressor and turbine stages."
+    }
+   ]
+  },
+  {
+   "id": "ee-t1-proof",
+   "track": "ee",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "EE tier 1 proof",
+   "outcome": "10 fresh DC problems (Khan Academy practice set) ≥9 correct in 40 min; then a 4-resistor breadboard circuit's V, I, R all within 5% of calculation.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Timed problem set + bench check",
+     "learn": "Pass/fail as stated."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "ece-router",
+   "track": "ece",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Configure a junk router from factory reset",
+   "outcome": "Buy a ¥330 Hard Off junk Buffalo/NEC/TP-Link router; factory reset; set admin password, LAN 192.168.50.0/24, DHCP .100–.199, a reservation for the ESP32, WPA2/WPA3 SSID, isolated guest SSID, latest firmware; verify with `ipconfig getifaddr en0`, `nslookup`, and an Android Wi-Fi analyzer app.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Hard Off ジャンク network corner",
+     "learn": "Any router with its power adapter."
+    },
+    {
+     "type": "tool",
+     "title": "Android Wi-Fi analyzer app",
+     "learn": "Confirm channel and signal; pick the least congested channel."
+    }
+   ],
+   "cost": 3,
+   "where": "japan"
+  },
+  {
+   "id": "me-bike-tools",
+   "track": "me",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Bike service prep: tools and Park Tool procedures",
+   "outcome": "Buy the minimum tool set (tyre levers, 4/5/6 mm hex, chain checker, patch kit, degreaser, chain lube); read the Park Tool procedures for your exact derailleur/brake type and write a 12-step service checklist.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Park Tool — Repair Help (derailleur adjustment, brake adjustment, wheel truing, chain wear)",
+     "url": "https://www.parktool.com/",
+     "learn": "Exact steps and limit-screw logic."
+    },
+    {
+     "type": "kit",
+     "title": "Basic bicycle tool set",
+     "learn": "Daiso/Cainz/Amazon.co.jp."
+    }
+   ],
+   "cost": 15
+  },
+  {
+   "id": "civ-t1-proof",
+   "track": "civil",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Civil tier 1 proof",
+   "outcome": "5-minute no-notes recording + 10-question quiz ≥9 + annotated photo walk.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Recording + quiz",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "aero-flightgear",
+   "track": "aero",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Stall test in FlightGear",
+   "outcome": "In FlightGear (free, macOS) fly the Cessna 172P: slow at idle until stall clean and with full flaps, note indicated stall speeds and compare with the published C172 values; record the wing-drop behaviour.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "FlightGear flight simulator",
+     "url": "https://www.flightgear.org/",
+     "learn": "Use keyboard/mouse or the RC transmitter as a USB joystick later."
+    }
+   ]
+  },
+  {
+   "id": "ece-t1-proof",
+   "track": "ece",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "ECE tier 1 proof",
+   "outcome": "ESP32 dashboard ran 24 h on the junk router's network with its DHCP reservation; screenshots of every router setting; phone on the guest SSID cannot reach the ESP32 (isolation verified).",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "Screenshots + 24 h log."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "me-bike-service",
+   "track": "me",
+   "tier": 1,
+   "mode": "outing",
+   "kind": "project",
+   "min": 240,
+   "title": "Full bicycle service",
+   "outcome": "On your own bike (or a ¥1,000–3,000 used mamachari): chain wear measured and chain cleaned/lubed, brake pads/cable adjusted, gears indexed (or internal hub adjusted), wheel trued to ≤1 mm with a zip-tie gauge, hub/headset play checked, a puncture repaired; before/after photos; test ride with every gear and both brakes working.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Your 12-step checklist",
+     "learn": "Tick each step with a photo."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "aero-t1-proof",
+   "track": "aero",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Aero tier 1 proof",
+   "outcome": "10-minute whiteboard recording + combined quiz ≥9/10 + FlightGear stall log.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Recording + quiz",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "me-t1-proof",
+   "track": "me",
+   "tier": 1,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "ME tier 1 proof",
+   "outcome": "Engine/gears/bearings quiz ≥9/10 recorded on video + completed service checklist with photos.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Recorded whiteboard explanation",
+     "learn": "No notes."
+    }
+   ],
+   "grants": 1
+  },
+  {
+   "id": "ee-denki-apply",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "第二種電気工事士: read the exam guide and apply",
+   "outcome": "Read the current 受験案内, choose the 上期 or 下期 sitting and CBT vs paper written exam, apply online and pay (≈¥9,300 covers written + practical); calendar the written, practical and result dates.",
+   "items": [
+    {
+     "type": "article",
+     "title": "一般財団法人 電気技術者試験センター — 第二種電気工事士試験 受験案内",
+     "url": "https://www.shiken.or.jp/",
+     "learn": "Application window, CBT booking, exam format (50 multiple-choice questions, 120 min, pass ≈60%)."
+    }
+   ],
+   "cost": 63,
+   "months": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "ece-opamp-ac",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Op-amps beyond DC: gain-bandwidth, slew rate, single supply",
+   "outcome": "For an LM358 (GBW ≈ 1 MHz) compute the −3 dB bandwidth at gain 10 and 100, then confirm in LTspice within 20%.",
+   "items": [
+    {
+     "type": "book",
+     "title": "TI — Op Amps for Everyone (Mancini), chapters on op-amp frequency response",
+     "learn": "GBW product, phase margin intuition, why gain costs bandwidth."
+    },
+    {
+     "type": "tool",
+     "title": "LTspice",
+     "learn": ".ac sweep and reading the Bode plot."
+    }
+   ]
+  },
+  {
+   "id": "onshape-{n}",
+   "track": "me",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Onshape {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "course",
+     "title": "Onshape Learning Center — {t}",
+     "url": "https://learn.onshape.com/",
+     "learn": "Do the course exercises in a free Onshape account."
+    },
+    {
+     "type": "tool",
+     "title": "Onshape (browser, free plan)",
+     "url": "https://www.onshape.com/",
+     "learn": "Fully constrained sketches only."
+    }
+   ],
+   "each": [
+    {
+     "t": "Introduction to Part Studios: sketches and constraints",
+     "learn": "Model 3 exercise parts with fully constrained (black) sketches."
+    },
+    {
+     "t": "Features: extrude, revolve, fillet, shell, patterns",
+     "learn": "Model a flanged bracket with holes and fillets from a dimensioned drawing, matching every dimension."
+    },
+    {
+     "t": "Drawings and tolerances for FDM printing",
+     "learn": "Produce a dimensioned drawing; choose 0.2–0.3 mm clearance for press/slip fits."
+    }
+   ]
+  },
+  {
+   "id": "civ-beam-{n}",
+   "track": "civil",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Beam analysis {n}: {t}",
+   "outcome": "Solve 5 problems by hand (reactions, shear-force and bending-moment diagrams, max M) with ≥4 correct, checked in a free online beam calculator.",
+   "items": [
+    {
+     "type": "video",
+     "title": "The Efficient Engineer — 'Understanding Shear Force and Bending Moment Diagrams'",
+     "learn": "{learn}"
+    },
+    {
+     "type": "tool",
+     "title": "SkyCiv free beam calculator (or ClearCalcs free)",
+     "learn": "Check reactions, SFD, BMD."
+    }
+   ],
+   "each": [
+    {
+     "t": "simply supported: point loads and UDL",
+     "learn": "dM/dx = V; max M = wL²/8 and PL/4."
+    },
+    {
+     "t": "cantilevers and overhangs",
+     "learn": "Fixed-end moment; where the moment changes sign."
+    },
+    {
+     "t": "bending stress and deflection",
+     "learn": "σ = Mc/I; δ = 5wL⁴/384EI; size a timber joist for a span."
+    }
+   ]
+  },
+  {
+   "id": "aero-gear",
+   "track": "aero",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Buy a used 技適 transmitter and learn its setup",
+   "outcome": "Buy a used 2.4 GHz transmitter + receiver with a Japanese 技適 mark (Futaba/JR or a Japan-certified unit) on Mercari/Yahoo; bind, set a new model, reverse a channel, set dual rates; connect to the Mac as a USB/simulator controller.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Used 技適-marked transmitter + receiver",
+     "learn": "Only 技適-marked radios are legal to transmit in Japan."
+    }
+   ],
+   "cost": 40
+  },
+  {
+   "id": "ee-denki-{n}",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "電工二種 学科 {n}: {t}",
+   "outcome": "Answer the 15–20 matching questions from the last 3 years' past papers with ≥80% correct.",
+   "items": [
+    {
+     "type": "book",
+     "title": "ぜんぶ絵で見て覚える 第2種電気工事士 学科試験 すい～っと合格 (latest edition)",
+     "learn": "Chapter on {t}: {learn}"
+    },
+    {
+     "type": "problem",
+     "title": "Past papers and official answers (過去問題) — 電気技術者試験センター",
+     "url": "https://www.shiken.or.jp/",
+     "learn": "Topic-filtered questions from the last 3 years."
+    }
+   ],
+   "each": [
+    {
+     "t": "電気理論 (DC, AC, power factor)",
+     "learn": "Reactance X = 2πfL, impedance, power factor, three-phase power basics."
+    },
+    {
+     "t": "配電理論・配線設計",
+     "learn": "単相3線式 100/200 V, voltage drop, 許容電流 and breaker/cable matching rules."
+    },
+    {
+     "t": "電気機器・配線器具・材料・工具",
+     "learn": "Identify breakers, 漏電遮断器, VVF/VVR/CV cables, outlets and tools from photos."
+    },
+    {
+     "t": "電気工事の施工方法",
+     "learn": "Which wiring method (金属管, 合成樹脂管, ケーブル) is allowed where, and installation limits."
+    },
+    {
+     "t": "接地工事 and 検査方法",
+     "learn": "D種接地 100 Ω / 500 Ω rule; 絶縁抵抗 0.1/0.2/0.4 MΩ; 接地抵抗計 and 検電器 usage."
+    },
+    {
+     "t": "法令 (電気工事士法, 電気用品安全法, 電気事業法)",
+     "learn": "What a 第二種 holder may and may not do; PSE marks."
+    },
+    {
+     "t": "配線図・図記号 and 複線図",
+     "learn": "Read the exam's single-line diagrams; name every symbol; count wires and ring sleeves."
+    }
+   ]
+  },
+  {
+   "id": "ece-filter-{n}",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Filters {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "topic",
+     "title": "{t}",
+     "learn": "Hand calculation first, then LTspice."
+    },
+    {
+     "type": "tool",
+     "title": "Analog Devices Filter Wizard (web) or Okawa Electric filter calculator",
+     "learn": "Cross-check component values."
+    }
+   ],
+   "each": [
+    {
+     "t": "first-order RC low-pass and high-pass, Bode plots and decibels",
+     "learn": "Design fc = 1 kHz RC low-pass; hand-sketch magnitude (−20 dB/decade) and phase; LTspice agrees within 5%."
+    },
+    {
+     "t": "2nd-order Sallen-Key low-pass (Butterworth, Q = 0.707)",
+     "learn": "Choose R and C for fc = 1 kHz with standard E12/E6 values; LTspice −3 dB within 5% and −40 dB/decade roll-off."
+    }
+   ]
+  },
+  {
+   "id": "me-part-design",
+   "track": "me",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Design a real part from caliper measurements",
+   "outcome": "Buy digital calipers; measure your handlebar (22.2/25.4/31.8 mm) and phone; model a clamp-on phone mount (or a replacement part for something you own) with a stated clearance; dimensioned drawing exported.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Digital calipers (≈$10)",
+     "learn": "Measure 3× and average; note ±0.02 mm resolution vs real accuracy."
+    }
+   ],
+   "cost": 10
+  },
+  {
+   "id": "civ-truss",
+   "track": "civil",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Design a popsicle-stick truss and predict failure",
+   "outcome": "Method of joints on a 40 cm Pratt or Warren truss; identify the most-loaded member and predict the failure load from a tested single-stick tension/buckling value.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Method of joints; tension vs compression members; buckling of slender sticks",
+     "learn": "Compression members fail first by buckling."
+    }
+   ]
+  },
+  {
+   "id": "aero-rcsim-{n}",
+   "track": "aero",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 30,
+   "title": "RC simulator session {n}",
+   "outcome": "Trainer plane in a free RC simulator (e.g. PicaSim) with your transmitter: goal for the session = 10 consecutive takeoff–circuit–landings without a crash (track best streak).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "PicaSim (free RC flight simulator) or equivalent",
+     "learn": "Practise orientation reversal (plane flying towards you)."
+    }
+   ],
+   "repeat": 4
+  },
+  {
+   "id": "ee-panel",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 40,
+   "title": "Map your own 分電盤 (covers stay on)",
+   "outcome": "Labelled photo of your apartment's distribution board: contract ampere breaker, main/漏電遮断器 rating and sensitivity (e.g. 30 mA), each branch breaker; switch branches off one at a time to build a circuit-to-room table; press the ELCB test button once and note it trips.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "Japanese residential distribution boards: アンペアブレーカー, 漏電遮断器, 配線用遮断器",
+     "learn": "What each protects against (overload, earth leakage, short)."
+    },
+    {
+     "type": "drill",
+     "title": "Circuit map",
+     "learn": "A table you could hand to an electrician. No covers removed, nothing touched inside."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "ece-amp-filter-build",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 45,
+   "title": "Build the gain-10 amplifier + Sallen-Key filter",
+   "outcome": "Both stages built on the breadboard from a single 9 V supply with a mid-rail reference; DC operating points checked with the meter before applying signal.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "LM358, resistors, film/ceramic caps from the parts kit",
+     "learn": "Use C0G/film caps in the filter if available."
+    }
+   ]
+  },
+  {
+   "id": "me-print",
+   "track": "me",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "project",
+   "min": 150,
+   "title": "Print at a Kyoto makerspace and test fit",
+   "outcome": "Print the part on an FDM printer at a makerspace (e.g. FabCafe Kyoto or another Kyoto fab space); measure the printed critical dimension; fits on print 1 or 2 within ±0.2 mm of design.",
+   "items": [
+    {
+     "type": "place",
+     "title": "FabCafe Kyoto (or other Kyoto makerspace / fab lab)",
+     "learn": "Book the printer; PLA/PETG, 0.2 mm layers."
+    }
+   ],
+   "cost": 8,
+   "where": "japan"
+  },
+  {
+   "id": "civ-truss-test",
+   "track": "civil",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "test",
+   "min": 150,
+   "title": "Build and break the truss",
+   "outcome": "Build with popsicle sticks + wood glue, load with water bottles in a bag at midspan until failure; failure load within 30% of prediction and the predicted member fails (slow-mo video).",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Popsicle sticks (Daiso), wood glue, 2 L bottles, kitchen scale",
+     "learn": "Measure added water mass."
+    }
+   ],
+   "cost": 5,
+   "where": "japan"
+  },
+  {
+   "id": "aero-rules",
+   "track": "aero",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Japan's drone/RC rules and finding a legal field",
+   "outcome": "Write a one-page compliance note: ≥100 g aircraft registration (DIPS 2.0), Remote ID exemptions at designated flying areas, DID and airport restrictions, 150 m limit; identify an RC club field near Kyoto outside DID and contact the club; register the plane if ≥100 g.",
+   "items": [
+    {
+     "type": "article",
+     "title": "MLIT — 無人航空機 (drone) rules and DIPS 2.0 registration",
+     "learn": "Registration, flight-permission categories, DID map."
+    }
+   ],
+   "cost": 7
+  },
+  {
+   "id": "ee-psu-build",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 60,
+   "title": "Build an LM317 bench supply from a 12 V adapter",
+   "outcome": "Adjustable 1.25–10 V supply on perfboard with heatsink, input fuse, reverse-polarity diode and panel voltmeter, fed by a PSE-marked 12 V adapter (Hard Off junk bin); load regulation from 0 to 500 mA ≤ 2%; heatsink temperature after 10 min at 5 V/0.5 A noted and below 60 °C.",
+   "items": [
+    {
+     "type": "article",
+     "title": "LM317 datasheet — adjustable regulator application",
+     "learn": "Vout = 1.25(1 + R2/R1); dissipation (Vin − Vout)·I and heatsink sizing."
+    },
+    {
+     "type": "kit",
+     "title": "Junk 12 V adapter + LM317 + heatsink + panel meter",
+     "learn": "Adapter is never opened."
+    }
+   ],
+   "cost": 8,
+   "where": "japan"
+  },
+  {
+   "id": "ece-sweep",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 45,
+   "title": "Frequency sweep on the scope",
+   "outcome": "Phone tone generator via a 100:1 divider; measure Vin and Vout on the DSO at ≥10 frequencies 100 Hz–10 kHz; plot measured vs LTspice Bode in Python (matplotlib); gain within 10% and −3 dB point within 10%.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "Cheap DSO (bought in Hardware) + Android tone-generator app",
+     "learn": "Use Vpp measurements, same probe setting throughout."
+    },
+    {
+     "type": "tool",
+     "title": "Python + matplotlib on the Mac",
+     "learn": "Overlay measured points on the simulated curve."
+    }
+   ]
+  },
+  {
+   "id": "me-car-procedure",
+   "track": "me",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Car oil and brake service — procedure mastery (no car)",
+   "outcome": "Watch the two ChrisFix guides, then write the full procedure for one named car (e.g. a Toyota Prius) with drain-plug/caliper-bracket/wheel torque specs taken from a service manual or owner forum; pause-and-predict quiz (what's the next step?) ≥9/10.",
+   "items": [
+    {
+     "type": "video",
+     "title": "ChrisFix — 'How to Change Your Oil (COMPLETE Guide)'",
+     "learn": "Drain, filter, fill to spec, check level; the 3 mistakes that cause leaks."
+    },
+    {
+     "type": "video",
+     "title": "ChrisFix — brake pad and rotor replacement guide",
+     "learn": "Caliper removal, pushing the piston, pad hardware, bedding-in."
+    },
+    {
+     "type": "topic",
+     "title": "Torque specs and why they matter (thread stretch, warped rotors)",
+     "learn": "Use a torque table, never 'tight enough'."
+    }
+   ]
+  },
+  {
+   "id": "civ-pipe-learn",
+   "track": "civil",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "PVC pipework and hydrostatic testing",
+   "outcome": "Write the procedure: cut square, deburr, chamfer, dry-fit, mark, solvent-cement TS joint, cure time, thread-seal tape on threaded adapters; hydrostatic test steps and why air tests of PVC are dangerous.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "VP vs VU 塩ビ管, TS joints, 塩ビ用接着剤 cure times",
+     "learn": "Japanese home-centre parts names so you can shop."
+    },
+    {
+     "type": "topic",
+     "title": "Hydrostatic pressure test: fill, purge air, pressurise, hold, inspect",
+     "learn": "Pressure gauge reading and acceptance criterion."
+    }
+   ]
+  },
+  {
+   "id": "aero-plans",
+   "track": "aero",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Choose Flite Test plans and the power system",
+   "outcome": "Pick the FT Simple Cub or FT Tiny Trainer; download and tile-print the free plans; order motor (2204–2212 class), 20 A ESC, 3–4 × 9 g servos, prop, 2S/3S 1000–1300 mAh LiPo + balance charger; estimate all-up weight and wing loading.",
+   "items": [
+    {
+     "type": "article",
+     "title": "Flite Test — free foam-board plans and build videos",
+     "url": "https://www.flitetest.com/",
+     "learn": "Build sequence, CG location, control throws."
+    },
+    {
+     "type": "topic",
+     "title": "LiPo safety: balance charging, never unattended, store at 3.8 V/cell in a LiPo bag",
+     "learn": "Battery fire prevention in an apartment."
+    }
+   ],
+   "cost": 45
+  },
+  {
+   "id": "ee-mock-{n}",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "電工二種 past paper drill {n}: {t}",
+   "outcome": "Timed (40 min) section of a real past paper; ≥70% correct (pass mark ≈60%); log every wrong answer's topic.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "電気技術者試験センター past paper: {t}",
+     "url": "https://www.shiken.or.jp/",
+     "learn": "Timed conditions, then mark with the official answers."
+    }
+   ],
+   "each": [
+    {
+     "t": "latest year, Q1–30 (theory + rules)"
+    },
+    {
+     "t": "latest year, Q31–50 (wiring diagram)"
+    },
+    {
+     "t": "previous year, Q1–30"
+    },
+    {
+     "t": "previous year, Q31–50"
+    }
+   ]
+  },
+  {
+   "id": "ham-{n}",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "第四級アマチュア無線技士 {n}: {t}",
+   "outcome": "≥80% on the matching section of 2 past papers.",
+   "items": [
+    {
+     "type": "problem",
+     "title": "第四級アマチュア無線技士 past exam questions (日本無線協会 publishes the question pool/past papers)",
+     "url": "https://www.nichimu.or.jp/",
+     "learn": "{learn}"
+    }
+   ],
+   "each": [
+    {
+     "t": "無線工学 (radio engineering)",
+     "learn": "AM/FM/SSB, receivers (superheterodyne), antennas and λ/2 dipoles, propagation, basic electrical theory."
+    },
+    {
+     "t": "法規 (radio law)",
+     "learn": "Licence privileges (power limits, bands), call procedures, station operation rules."
+    },
+    {
+     "t": "full past papers ×2",
+     "learn": "Timed; both sections above the pass mark with margin."
+    }
+   ]
+  },
+  {
+   "id": "me-india-twowheeler",
+   "track": "me",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Hands-on oil change + brake job on a two-wheeler (Uttarakhand)",
+   "outcome": "Under a roadside mechanic's supervision (agree a ₹500 tip), drain and refill the engine oil and replace/adjust the drum-brake shoes on a scooter/motorbike yourself; photos; mechanic confirms work OK; test ride brakes.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Local two-wheeler workshop in Uttarakhand",
+     "learn": "Ask to do the work with your own hands while he checks."
+    },
+    {
+     "type": "drill",
+     "title": "Before/after log",
+     "learn": "Oil grade and quantity, shoe thickness before/after."
+    }
+   ],
+   "cost": 6,
+   "where": "india"
+  },
+  {
+   "id": "civ-pipe-test",
+   "track": "civil",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Build and pressure-test a PVC run on the balcony",
+   "outcome": "VP13/VP16 run with ≥3 elbows, a tee, a ball valve, end cap, hose adapter and a 0–1 MPa gauge; fill from the tap, purge air, hold at tap pressure for 30 min: no gauge drop, paper towel dry at every joint (photos).",
+   "items": [
+    {
+     "type": "place",
+     "title": "Home centre (Cainz / Konan / Kohnan) plumbing aisle",
+     "learn": "Buy pipe, fittings, cement, gauge, hose adapter."
+    },
+    {
+     "type": "drill",
+     "title": "Test log",
+     "learn": "Start pressure, end pressure, ambient temperature, photos."
+    }
+   ],
+   "cost": 20,
+   "where": "japan"
+  },
+  {
+   "id": "aero-build-{n}",
+   "track": "aero",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Foam-board build {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Daiso foam board (¥110/sheet ×6), hot glue, packing tape, plans",
+     "learn": "Cut with a fresh blade, score for folds."
+    }
+   ],
+   "each": [
+    {
+     "t": "airframe",
+     "learn": "Wing, fuselage and tail cut, folded and glued; wing straight with no twist (sight down the span).",
+     "cost": 5
+    },
+    {
+     "t": "electronics, CG and throws",
+     "learn": "Motor, ESC, servos, linkages installed; CG within 5 mm of plan; control throws and directions correct; range check passed."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "ee-denki-written",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 120,
+   "title": "Sit the 第二種電気工事士 written exam",
+   "outcome": "Take the CBT or paper written exam; pass = official result ≥ pass mark.",
+   "items": [
+    {
+     "type": "place",
+     "title": "CBT test centre in Kyoto or the paper-exam venue",
+     "learn": "Bring ID and the admission ticket."
+    }
+   ],
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "ham-exam",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Sit the 第四級アマチュア無線技士 exam (CBT)",
+   "outcome": "Pass the national exam; licence application optional.",
+   "items": [
+    {
+     "type": "place",
+     "title": "日本無線協会 CBT exam booking",
+     "url": "https://www.nichimu.or.jp/",
+     "learn": "CBT sittings run frequently; book online."
+    }
+   ],
+   "cost": 35,
+   "where": "japan"
+  },
+  {
+   "id": "me-t2-proof",
+   "track": "me",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "ME tier 2 proof",
+   "outcome": "Printed part fitted (photo with calipers) + two-wheeler service log + car procedure quiz score.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "civ-t2-proof",
+   "track": "civil",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Civil tier 2 proof",
+   "outcome": "5 unseen beams (SFD/BMD) ≥4 correct in 40 min + truss predicted-vs-measured + pipe test log.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Timed beam set + bundle",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "aero-stall-calc",
+   "track": "aero",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Predict your plane's stall speed",
+   "outcome": "Weigh the plane, measure wing area; run the airfoil (flat-bottom / FT-style approximated) in XFLR5 at Re ≈ 100k to get CLmax; V_stall = √(2W/(ρS·CLmax)); write predicted value with an uncertainty range.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "XFLR5 (free; runs on macOS)",
+     "learn": "XFoil direct analysis: Cl vs α, read CLmax."
+    },
+    {
+     "type": "topic",
+     "title": "Reynolds number for small models",
+     "learn": "Why small planes have lower CLmax than full-size data suggests."
+    }
+   ]
+  },
+  {
+   "id": "ee-t2-proof",
+   "track": "ee",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "EE tier 2 proof",
+   "outcome": "Written exam pass + PSU regulation table + a 5-minute recording explaining your 分電盤, earth leakage protection and D種接地 using your circuit map.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Record the explanation",
+     "learn": "No notes beyond your own panel photo."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "ece-t2-proof",
+   "track": "ece",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "ECE tier 2 proof",
+   "outcome": "Bode overlay plot (measured vs LTspice) for amplifier and filter within tolerance, plus scope screenshots at 100 Hz, 1 kHz and 5 kHz.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "Plots + design calculations."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "aero-fly",
+   "track": "aero",
+   "tier": 2,
+   "mode": "outing",
+   "kind": "test",
+   "min": 240,
+   "title": "Maiden flights and measured stall speed",
+   "outcome": "At the RC club field with an experienced flyer present: 5 flights landed intact; slowest controllable pass filmed side-on past two cones 20 m apart in calm air; measured speed within 25% of prediction.",
+   "items": [
+    {
+     "type": "place",
+     "title": "RC club flying field near Kyoto (outside DID)",
+     "learn": "Ask for a buddy-box or a check flight by a club member."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "aero-t2-proof",
+   "track": "aero",
+   "tier": 2,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Aero tier 2 proof",
+   "outcome": "Flight videos + stall prediction sheet vs measurement.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 2
+  },
+  {
+   "id": "ee-ladder",
+   "track": "ee",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Motor control logic: self-holding start/stop, overload and interlocks",
+   "outcome": "Draw from memory a DOL starter ladder (stop NC, start NO, self-holding contact, overload contact) and simulate a 12 V relay version in Falstad; it latches and drops out correctly.",
+   "items": [
+    {
+     "type": "topic",
+     "title": "自己保持回路 / DOL starter ladder diagram, thermal overload relay",
+     "learn": "Why stop buttons are normally-closed and fail-safe."
+    },
+    {
+     "type": "tool",
+     "title": "Falstad (has relays and switches)",
+     "url": "https://www.falstad.com/circuit/",
+     "learn": "Simulate before building."
+    }
+   ]
+  },
+  {
+   "id": "ece-board-{n}",
+   "track": "ece",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "ESP32-C3 sensor board {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "article",
+     "title": "Espressif — ESP32-C3 Hardware Design Guidelines",
+     "learn": "Power, strapping pins, EN RC delay, antenna keep-out."
+    },
+    {
+     "type": "tool",
+     "title": "KiCad",
+     "url": "https://www.kicad.org/",
+     "learn": "Use the ESP32-C3-MINI-1 footprint from the official library."
+    }
+   ],
+   "each": [
+    {
+     "t": "schematic",
+     "learn": "ESP32-C3-MINI-1 module (技適 certified), 3.3 V LDO, USB-C 5 V input (or 2-pin header), BOOT/EN buttons, BME280 header, LED, test points; ERC clean."
+    },
+    {
+     "t": "layout",
+     "learn": "Antenna keep-out respected, decoupling caps adjacent, ground pour; DRC clean against JLCPCB rules."
+    },
+    {
+     "t": "review + order",
+     "learn": "1:1 paper fit check, then order 5 boards and parts; DFM screenshot saved.",
+     "cost": 12
+    }
+   ]
+  },
+  {
+   "id": "me-engine-buy",
+   "track": "me",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 120,
+   "title": "Buy a junk 4-stroke small engine",
+   "outcome": "Buy a junk 4-stroke brush cutter / lawnmower / generator engine (Honda GX25/GX35 class ideal: shop manual available) from Yahoo Auctions, Mercari or a Hard Off garden-tools junk shelf, ≤¥5,000; plus spark plug, carb gasket/rebuild kit and a cheap compression gauge.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Yahoo Auctions / Mercari / Hard Off (エンジン ジャンク)",
+     "learn": "Prefer 'turns over, won't start' over 'seized'."
+    }
+   ],
+   "cost": 48,
+   "where": "japan"
+  },
+  {
+   "id": "civ-timber-learn",
+   "track": "civil",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Timber design basics",
+   "outcome": "Compute allowable bending moment and deflection for an SPF 2×4 and a 38×89 on edge over 1.2 m using published allowable stresses and E; state your safety factor and load duration assumptions.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "American Wood Council span calculator / NDS design values (free)",
+     "learn": "Allowable Fb and E for SPF No.2."
+    },
+    {
+     "type": "topic",
+     "title": "Screw/bolt connection capacity in shear; deflection limit L/300",
+     "learn": "Connections fail first in amateur builds."
+    }
+   ]
+  },
+  {
+   "id": "xflr5-{n}",
+   "track": "aero",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "XFLR5 {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "tool",
+     "title": "XFLR5",
+     "learn": "{t}"
+    },
+    {
+     "type": "video",
+     "title": "XFLR5 tutorial series (search 'XFLR5 tutorial stability')",
+     "learn": "Follow along on your own design."
+    }
+   ],
+   "each": [
+    {
+     "t": "airfoil batch analysis",
+     "learn": "Polars for 3 candidate airfoils (e.g. Clark Y, SD7062, MH32) at Re 50k–150k; pick one and justify with L/D and CLmax."
+    },
+    {
+     "t": "wing and plane definition, VLM analysis",
+     "learn": "Define wing + tail; find neutral point; set CG for 10% static margin; Cm vs α slope negative."
+    },
+    {
+     "t": "performance prediction",
+     "learn": "Predict stall speed, best-L/D cruise speed and glide ratio for your planned weight."
+    }
+   ]
+  },
+  {
+   "id": "ee-motor-rig",
+   "track": "ee",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 180,
+   "title": "Build the 12 V motor starter rig",
+   "outcome": "12 V DC motor with relay self-holding start/stop buttons, inline fuse + PTC resettable overload, flyback diode, and 555 PWM speed control; motor current measured at 3 speeds and at stall (briefly) — PTC trips at stall within 30 s.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "12 V relay, 2 push buttons, PTC fuse, blade fuse holder, 555 + MOSFET, small DC motor",
+     "learn": "Powered from your LM317 supply or the 12 V adapter."
+    }
+   ],
+   "cost": 4,
+   "where": "japan"
+  },
+  {
+   "id": "ece-board-assemble",
+   "track": "ece",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 150,
+   "title": "Assemble the ESP32-C3 board",
+   "outcome": "Module castellations and passives hand-soldered; no shorts 3V3→GND; board enumerates over USB and prints the ROM boot log.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Iron with fine tip, flux, braid",
+     "learn": "Solder the LDO and check 3.3 V before fitting the module."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "me-small-engine-theory",
+   "track": "me",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Small-engine systems: fuel, spark, compression",
+   "outcome": "Write the diagnosis tree (spark? fuel? compression?) and, from the shop manual, the spec for plug gap, valve clearance and carb float/jet layout for your engine.",
+   "items": [
+    {
+     "type": "book",
+     "title": "Honda GX25/GX35 (or your engine's) Shop Manual",
+     "learn": "Valve clearance spec, torque table, carb exploded view."
+    },
+    {
+     "type": "topic",
+     "title": "Magneto ignition and coil air gap; float-bowl carburettor circuits (idle vs main jet)",
+     "learn": "Why varnished fuel blocks the idle jet first."
+    }
+   ]
+  },
+  {
+   "id": "civ-bench-design",
+   "track": "civil",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Design a bench to a stated load",
+   "outcome": "Calculation sheet for a 1.2 m bench carrying 150 kg design load: rail bending and deflection, leg buckling, screw shear, racking brace; dimensioned drawing and cut list.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "One-page calc sheet",
+     "learn": "Every assumption written down."
+    }
+   ]
+  },
+  {
+   "id": "aero-own-design",
+   "track": "aero",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Own airframe drawings",
+   "outcome": "Dimensioned foam-board drawings of your own design (span ~1 m), reusing the tier-2 electronics; weight budget per component ≤ planned AUW.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Design sheet",
+     "learn": "Predicted numbers + drawings in one PDF."
+    }
+   ]
+  },
+  {
+   "id": "ee-fault",
+   "track": "ee",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Blind fault-finding on the motor rig",
+   "outcome": "A friend (or random draw from 8 written fault cards: open wire, blown fuse, welded contact, reversed diode, dead button, loose ground, PWM pot open, relay coil open) injects a fault; find it with the meter in ≤15 min, twice in a row.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Half-split method",
+     "learn": "Measure at the midpoint of the signal/power path and halve the search space each time."
+    }
+   ]
+  },
+  {
+   "id": "ece-firmware",
+   "track": "ece",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "Firmware: sense → send → deep sleep",
+   "outcome": "Wake every 60 s, read BME280, publish over Wi-Fi (HTTP/MQTT to the Mac) or BLE advertisement, deep-sleep; average current measured on the meter's mA/µA range < 1 mA during sleep.",
+   "items": [
+    {
+     "type": "tool",
+     "title": "ESP-IDF or Arduino-ESP32",
+     "learn": "esp_deep_sleep_start(), RTC timer wake."
+    },
+    {
+     "type": "tool",
+     "title": "Mosquitto MQTT broker on the Mac (Homebrew)",
+     "learn": "Log 24 h of readings."
+    }
+   ]
+  },
+  {
+   "id": "me-engine-teardown",
+   "track": "me",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 240,
+   "title": "Diagnose and tear down",
+   "outcome": "Record compression and spark before teardown; disassemble with photos; clean carb jets; inspect piston/cylinder; set valve clearance with feeler gauges; reassemble with new gaskets to the manual's torque values.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Teardown photo log",
+     "learn": "Every fastener bagged and labelled."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "civ-bench-build",
+   "track": "civil",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 300,
+   "title": "Build the bench",
+   "outcome": "Build from SPF 2×4s (home-centre cut service), screws and glue per drawing; dimensions within ±3 mm.",
+   "items": [
+    {
+     "type": "place",
+     "title": "Home centre cut service + makerspace tools if needed",
+     "learn": "Drill/driver can be borrowed or rented."
+    }
+   ],
+   "cost": 25,
+   "where": "japan"
+  },
+  {
+   "id": "aero-own-build",
+   "track": "aero",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "project",
+   "min": 240,
+   "title": "Build your own design",
+   "outcome": "Airframe built, electronics moved over, CG at the XFLR5 position ±5 mm, AUW within 10% of budget.",
+   "items": [
+    {
+     "type": "kit",
+     "title": "Foam board, glue, tier-2 electronics",
+     "learn": "≈$5 of new material."
+    }
+   ],
+   "cost": 5,
+   "where": "japan"
+  },
+  {
+   "id": "ee-gino-{n}",
+   "track": "ee",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "practice",
+   "min": 60,
+   "title": "電工二種 技能 {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "article",
+     "title": "電気技術者試験センター — 技能試験 候補問題 (published each year) and 欠陥の判断基準",
+     "url": "https://www.shiken.or.jp/",
+     "learn": "The 13 candidate drawings and what counts as a defect."
+    },
+    {
+     "type": "kit",
+     "title": "Practice set: VVF 1.6/2.0 cable, outlets, switches, pilot lamp, ring sleeves, VVF stripper, リングスリーブ crimper",
+     "learn": "Unpowered practice wiring — no live work."
+    }
+   ],
+   "each": [
+    {
+     "t": "tools and basic terminations",
+     "learn": "Strip VVF without nicking, loop under a screw terminal, crimp ring sleeves with the correct ○/小/中 mark; 10 terminations with zero defects.",
+     "cost": 70
+    },
+    {
+     "t": "複線図 for all 13 candidate problems",
+     "learn": "Draw every candidate's multi-wire diagram from the single-line drawing in ≤5 min each, wire colours and sleeve sizes correct."
+    },
+    {
+     "t": "full build: candidates with 3-way switches",
+     "learn": "Complete one candidate within 40 min, then self-inspect against the defect criteria: zero defects."
+    },
+    {
+     "t": "full build: candidates with pilot lamp / 200 V outlet",
+     "learn": "Same pass criteria on a different candidate."
+    },
+    {
+     "t": "full build: timed mock",
+     "learn": "Random candidate, 40 min hard stop, zero defects."
+    }
+   ]
+  },
+  {
+   "id": "ece-debug",
+   "track": "ece",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 40,
+   "title": "Component-level debugging log",
+   "outcome": "Document one real bring-up issue (or, if none, an injected one: lifted LDO pin, missing EN cap, swapped I²C lines) with measurements at each step and the fix; scope capture of the EN/3V3 power-up sequence.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Debug write-up template",
+     "learn": "Symptom → hypothesis → measurement → conclusion, repeated until fixed."
+    }
+   ]
+  },
+  {
+   "id": "me-engine-run",
+   "track": "me",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "test",
+   "min": 120,
+   "title": "Get it running (outdoors, safely)",
+   "outcome": "Starts in ≤5 pulls, idles 2 min, revs cleanly; compression reading after; run outdoors at a friend's garden/permitted open space, ear protection, fire extinguisher nearby, < 1 L fuel in an approved can.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Run video + before/after compression",
+     "learn": "Proof of a working rebuild."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "civ-bench-test",
+   "track": "civil",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "test",
+   "min": 120,
+   "title": "Load-test the bench to 1.5× design load",
+   "outcome": "Load to 225 kg in steps (water bottles / people), measure midspan deflection with a ruler + dial reference at each step; final deflection within 25% of prediction; no permanent set after unloading.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Load-deflection table and plot",
+     "learn": "Compare with δ = 5wL⁴/384EI (or point-load formula)."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "aero-own-fly",
+   "track": "aero",
+   "tier": 3,
+   "mode": "outing",
+   "kind": "test",
+   "min": 240,
+   "title": "Fly it and compare prediction vs measurement",
+   "outcome": "Fly at the club field: measure stall (cone pass), cruise speed (cone pass at cruise throttle) and motor-off glide ratio (height from video vs distance); each within 25% of XFLR5 prediction or explained.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Predicted vs measured table",
+     "learn": "The core engineering deliverable."
+    }
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "ee-gino-exam",
+   "track": "ee",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "test",
+   "min": 60,
+   "title": "Sit the 第二種電気工事士 practical exam",
+   "outcome": "Complete the exam task in 40 min; pass = official result.",
+   "items": [
+    {
+     "type": "place",
+     "title": "技能試験 venue (Kyoto/Osaka)",
+     "learn": "Bring your own tools; arrive with a spare stripper blade."
+    }
+   ],
+   "months": [
+    7,
+    12
+   ],
+   "where": "japan"
+  },
+  {
+   "id": "ece-t3-proof",
+   "track": "ece",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "ECE tier 3 proof",
+   "outcome": "Board running 24 h sending data wirelessly, sleep current reading, debug log and public KiCad + firmware repo.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Demo video + repo",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "me-stress-{n}",
+   "track": "me",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "learn",
+   "min": 40,
+   "title": "Mechanics of materials {n}: {t}",
+   "outcome": "{learn}",
+   "items": [
+    {
+     "type": "video",
+     "title": "The Efficient Engineer — {t}",
+     "learn": "Concepts and worked example."
+    },
+    {
+     "type": "problem",
+     "title": "Hibbeler — Mechanics of Materials, matching chapter problems (any edition)",
+     "learn": "3 problems checked against the answer key."
+    }
+   ],
+   "each": [
+    {
+     "t": "Understanding stress and strain",
+     "learn": "Normal/shear stress, Young's modulus, factor of safety; 3 problems ≥2 correct."
+    },
+    {
+     "t": "Understanding stresses in beams",
+     "learn": "σ = My/I and second moment of area for a rectangle; compute stress in your bracket's root under a 10 N load."
+    }
+   ]
+  },
+  {
+   "id": "civ-t3-proof",
+   "track": "civil",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Civil tier 3 proof",
+   "outcome": "Calc sheet + build photos + load-test plot vs prediction.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "aero-t3-proof",
+   "track": "aero",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "Aero tier 3 proof",
+   "outcome": "Design PDF + flight video + predicted-vs-measured table.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "ee-t3-proof",
+   "track": "ee",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "EE tier 3 proof",
+   "outcome": "Practical exam pass + motor rig demo video + two blind fault-finds logged ≤15 min each.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Demo video",
+     "learn": "Start, speed sweep, stop, overload trip, fault found."
+    }
+   ],
+   "grants": 3
+  },
+  {
+   "id": "me-fem",
+   "track": "me",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "project",
+   "min": 40,
+   "title": "FreeCAD FEM check of your bracket",
+   "outcome": "Import the bracket (STEP from Onshape) into FreeCAD FEM, apply the same load and PLA properties; max von Mises within 20% of your hand calc, or the discrepancy explained (stress concentration at fillet).",
+   "items": [
+    {
+     "type": "tool",
+     "title": "FreeCAD FEM workbench (CalculiX)",
+     "url": "https://www.freecad.org/",
+     "learn": "Mesh, constraints, load, results."
+    }
+   ]
+  },
+  {
+   "id": "me-t3-proof",
+   "track": "me",
+   "tier": 3,
+   "mode": "mind",
+   "kind": "milestone",
+   "min": 40,
+   "title": "ME tier 3 proof",
+   "outcome": "Engine run video + compression log + hand-calc vs FEM comparison sheet.",
+   "items": [
+    {
+     "type": "drill",
+     "title": "Proof bundle",
+     "learn": "As stated."
+    }
+   ],
+   "grants": 3
+  }
+ ]
+}
