@@ -1,12 +1,10 @@
 {
- "fetched": "2026-12-29T03:43:32Z",
+ "fetched": "2026-12-30T01:53:45Z",
  "values": {
   "chesscom:chess_rapid": 1543,
   "leetcode:solved": 159,
   "leetcode:easy": 76,
   "leetcode:medium": 70,
-  "leetcode:hard": 13,
-  "github:public_repos": 8,
-  "github:followers": 1
+  "leetcode:hard": 13
  }
 }
